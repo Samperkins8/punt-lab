@@ -340,7 +340,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910047",
-  "athlete_id": "4433287"
+  "athlete_id": "4433287",
+  "late_checked": "8:45am",
+  "late_was": null
  },
  {
   "why": "Predicted 5.8 rebounds tonight, needs 4+. This season 6.6 a game over 18 games; last season 5.3 over 71. Plays a bit worse at home: 0.4 rebounds fewer predicted. Expected minutes 25.5 vs his usual 26.8.",
@@ -438,7 +440,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910047",
-  "athlete_id": "4602025"
+  "athlete_id": "4602025",
+  "late_checked": "8:45am",
+  "late_was": null
  },
  {
   "why": "Predicted 8.3 rebounds tonight, needs 6+. This season 8.8 a game over 17 games; last season 7.4 over 80. Carter averaged 8.0 in the 9 games with Suggs (8.8 across all 17), so he's predicted 0.5 rebounds fewer tonight. Tonight's line is 13 points easier than his team's usual (favourites by 6.5), so they're expected to score more (+1%). WSH gives up more to his position than average (+6%).",
@@ -744,7 +748,9 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910047",
-  "athlete_id": "4278104"
+  "athlete_id": "4278104",
+  "late_checked": "8:45am",
+  "late_was": null
  },
  {
   "why": "Predicted 1.3 threes tonight, needs 1+. This season 1.2 a game over 18 games; last season 1.0 over 48. Tonight's line is 5 points tougher than his team's usual (underdogs by 6.5), so they're expected to score less (-3%). ORL gives up less to his position than average (-5%).",
@@ -1056,7 +1062,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910047",
-  "athlete_id": "4396971"
+  "athlete_id": "4396971",
+  "late_checked": "8:45am",
+  "late_was": null
  },
  {
   "why": "Predicted 24.6 points tonight, needs 20+. This season 22.3 a game over 18 games; last season 23.4 over 64. Siakam averaged 23.2 in the 14 games with Zubac (22.3 across all 18), so he's predicted 0.7 points more tonight. Plays better on the road: 0.6 points more predicted. Faster game expected (+2% for pace). Tonight's line is 8 points easier than his team's usual (favourites by 1.5), so they're expected to score more (+2%). CHI gives up more to his position than average (+2%). Expected minutes 30.5 vs his usual 32.1.",
@@ -1203,7 +1211,9 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910047",
-  "athlete_id": "4278104"
+  "athlete_id": "4278104",
+  "late_checked": "8:45am",
+  "late_was": null
  },
  {
   "why": "Predicted 7.9 rebounds tonight, needs 6+. This season 7.1 a game over 18 games; last season 7.8 over 79. Thompson averaged 7.5 in the 16 games with Sengun (7.1 across all 18), so he's predicted 0.3 rebounds more tonight.",
@@ -1454,7 +1464,9 @@
   "step_up": true,
   "note": "",
   "event_id": "401910047",
-  "athlete_id": "4433287"
+  "athlete_id": "4433287",
+  "late_checked": "8:45am",
+  "late_was": null
  },
  {
   "why": "Predicted 2.8 threes tonight, needs 3+. This season 2.5 a game over 17 games; last season 2.1 over 77. Slower game expected (-2% for pace). Tonight's line is 12 points easier than his team's usual (favourites by 6.5), so they're expected to score more (+6%). BKN gives up more to his position than average (+11%).",
@@ -1503,7 +1515,9 @@
   "step_up": true,
   "note": "",
   "event_id": "401910047",
-  "athlete_id": "4396971"
+  "athlete_id": "4396971",
+  "late_checked": "8:45am",
+  "late_was": null
  },
  {
   "why": "Predicted 5.3 assists tonight, needs 6+. This season 4.7 a game over 18 games; last season 6.6 over 68. Plays a bit worse on the road: 0.4 assists fewer predicted. Tonight's line is 13 points easier than his team's usual (favourites by 12.5), so they're expected to score more (+3%). MIL gives up more to his position than average (+4%).",
