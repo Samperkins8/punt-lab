@@ -3,21 +3,21 @@
   "game": "ORL @ WSH",
   "tip": "9:00am",
   "start": "2026-11-29T09:00:00+11:00",
-  "favourite": "ORL",
-  "spread": -6.5,
-  "total": 217.5,
-  "fav_win_prob": 0.706,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "BKN @ CHA",
   "tip": "10:00am",
   "start": "2026-11-29T10:00:00+11:00",
-  "favourite": "CHA",
-  "spread": -6.5,
-  "total": 212.5,
-  "fav_win_prob": 0.706,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "IND @ CHI",
@@ -25,7 +25,7 @@
   "start": "2026-11-29T12:00:00+11:00",
   "favourite": "IND",
   "spread": -1.5,
-  "total": 231.5,
+  "total": null,
   "fav_win_prob": 0.55,
   "status": "Analysed"
  },
@@ -34,9 +34,9 @@
   "tip": "12:00pm",
   "start": "2026-11-29T12:00:00+11:00",
   "favourite": "OKC",
-  "spread": -12.5,
+  "spread": -13.5,
   "total": 222.5,
-  "fav_win_prob": 0.851,
+  "fav_win_prob": 0.87,
   "status": "Analysed"
  },
  {
@@ -45,7 +45,7 @@
   "start": "2026-11-29T12:30:00+11:00",
   "favourite": "HOU",
   "spread": -13.5,
-  "total": 219.5,
+  "total": 220.5,
   "fav_win_prob": 0.87,
   "status": "Analysed"
  }

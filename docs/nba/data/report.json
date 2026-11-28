@@ -1,19 +1,19 @@
 {
  "slate_date": "2026-11-29",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Top pick on TAB $2.52 (needs $2.58). Note: only 2 legs are 80%+ likely at $1.15+, not enough for a long multi; the one-per-game multi only pays about $1.87, under $2, so it's left out; 3-leg value includes legs without a confirmed worth-it price; spread the legs around so one miss can't sink most multis: Best value, 3-leg value, 4-leg $4+.",
- "injuries": "Moritz Wagner (Out), Nolan Traore (Out), Grayson Allen (Out), Dennis Schroder (Out), Kon Knueppel (Out), Norman Powell (Out), Caleb Wilson (Out), Steven Adams (Out), Quenton Jackson (Out), T.J. Mcconnell (Out), Tyrese Haliburton (Out), Ben Sheppard (Out) and others",
- "graded": "Yesterday: 35 of 45 legs landed; 4-leg $2+ landed, 3-leg $2+ missed, 2-leg $2+ missed, 4-leg $3+ missed, 4-leg $4+ missed, Best value missed, Safest landed, 3-leg value landed, One per game landed, Mid-range $8+ missed, Long shot $50 missed, Top pick missed, Second pick landed.",
- "next_run": "Late check 8:45am — BKN @ CHA: no new outs",
+ "headline": "3-leg $2+: Myles Turner 4+ rebounds; Fred VanVleet 10+ points; Alperen Sengun 8+ rebounds — about 42% to land, est. price $2.00. No app prices every leg yet: worth it at $2.39+. Note: only 3 legs are 80%+ likely at $1.15+, not enough for a long multi; the one-per-game multi only pays about $1.42, under $2, so it's left out; 3-leg value includes legs without a confirmed worth-it price; spread the legs around so one miss can't sink most multis: Best value, 3-leg value, 4-leg $4+.",
+ "injuries": "Moritz Wagner (Out), Nolan Traore (Out), Dennis Schroder (Out), Kon Knueppel (Out), Norman Powell (Out), Caleb Wilson (Out), Steven Adams (Out), Johnny Furphy (Out), Quenton Jackson (Out), T.J. Mcconnell (Out), Tyrese Haliburton (Out), Ben Sheppard (Out) and others",
+ "graded": "",
+ "next_run": "Re-checked 10:18am: 12 multi(s) changed: 4-leg $2+, 3-leg $2+, 2-leg $2+, 4-leg $3+, 4-leg $4+, Best value, Safest, 3-leg value, Mid-range $8+, Long shot $50, Top pick, Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (4 games, 48 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-11-29T08:28:00.609243+11:00",
+ "updated_at": "2026-11-29T10:18:21.563199+11:00",
  "inj_snapshot": {
   "moritz wagner": "Out",
   "nolan traore": "Out",
-  "grayson allen": "Out",
+  "moussa diabate": "Day-To-Day",
   "michael ajayi": "Day-To-Day",
   "dennis schroder": "Out",
   "kon knueppel": "Out",
@@ -23,6 +23,7 @@
   "jalen smith": "Day-To-Day",
   "caleb wilson": "Out",
   "steven adams": "Out",
+  "johnny furphy": "Out",
   "quenton jackson": "Out",
   "t.j. mcconnell": "Out",
   "tyrese haliburton": "Out",
@@ -31,9 +32,9 @@
   "jaime jaquez jr.": "Out",
   "tyler herro": "Out",
   "kyle kuzma": "Out",
+  "jaylin williams": "Out",
   "nikola topic": "Out",
   "aday mara": "Out",
-  "jaylin williams": "Out",
   "jalen williams": "Out",
   "thomas sorber": "Out",
   "cason wallace": "Out",
@@ -63,7 +64,7 @@
   "SAME_GAME_OTHER": 0.041,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-11-29T09:38:00+11:00",
+ "rechecked_at": "2026-11-29T10:18:21.563199+11:00",
  "late_checked": [
   "BKN @ CHA"
  ],
