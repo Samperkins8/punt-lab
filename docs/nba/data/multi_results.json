@@ -2238,5 +2238,122 @@
   "landed": false,
   "verdict": "value",
   "price": 2.43
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "4-leg $2+",
+  "legs": "Jayson Tatum 1+ threes; Paul George 1+ threes; Saddiq Bey 2+ assists; Christian Braun 10+ points",
+  "est_hit": 0.4454,
+  "landed": true,
+  "verdict": "check",
+  "price": 2.01
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "3-leg $2+",
+  "legs": "Jayson Tatum 1+ threes; Christian Braun 10+ points; Egor Demin 2+ assists",
+  "est_hit": 0.4814,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.02
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "2-leg $2+",
+  "legs": "Egor Demin 2+ assists; Tyrese Maxey 25+ points",
+  "est_hit": 0.4462,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.04
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "4-leg $3+",
+  "legs": "Jayson Tatum 1+ threes; Christian Braun 10+ points; Cameron Johnson 10+ points; Jeremiah Fears 6+ assists",
+  "est_hit": 0.298,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.02
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "4-leg $4+",
+  "legs": "Egor Demin 2+ assists; Cameron Johnson 10+ points; Devin Booker 25+ points; Scottie Barnes 25+ points",
+  "est_hit": 0.2098,
+  "landed": false,
+  "verdict": "check",
+  "price": 4.08
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "Best value",
+  "legs": "Jayson Tatum 1+ threes; Paul George 1+ threes; Egor Demin 2+ assists; Cameron Johnson 10+ points",
+  "est_hit": 0.4372,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.16
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "Safest",
+  "legs": "Jayson Tatum 1+ threes; Paul George 1+ threes; Saddiq Bey 2+ assists; Christian Braun 10+ points",
+  "est_hit": 0.4454,
+  "landed": true,
+  "verdict": "check",
+  "price": 2.01
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "3-leg value",
+  "legs": "Paul George 1+ threes; Christian Braun 10+ points; Cameron Johnson 10+ points",
+  "est_hit": 0.4683,
+  "landed": true,
+  "verdict": "check",
+  "price": 2.09
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "One per game",
+  "legs": "Jayson Tatum 1+ threes; Devin Booker 4+ assists; Jaime Jaquez Jr. 10+ points; Jeremiah Fears 4+ assists; Austin Reaves 15+ points; Jalen Brunson 4+ assists; Cedric Coward 2+ assists; Christian Braun 2+ assists",
+  "est_hit": 0.2196,
+  "landed": true,
+  "verdict": "check",
+  "price": 2.49
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "Mid-range $8+",
+  "legs": "Jamal Murray 1+ threes; Egor Demin 2+ assists; Cameron Johnson 10+ points; Christian Braun 10+ points; San Antonio Spurs San Antonio Spurs to win; Jaime Jaquez Jr. 2+ threes",
+  "est_hit": 0.111,
+  "landed": false,
+  "verdict": "check",
+  "price": 8.04
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "Long shot $50",
+  "legs": "Jayson Tatum 1+ threes; Paul George 1+ threes; Jamal Murray 1+ threes; Nikola Jokic 1+ threes; Toronto Raptors Toronto Raptors to win; Boston Celtics Boston Celtics to win; Portland Trail Blazers Portland Trail Blazers to win; Christian Braun 10+ points; Jeremiah Fears 20+ points; Jaime Jaquez Jr. 2+ threes; Cedric Coward 2+ threes",
+  "est_hit": 0.014,
+  "landed": false,
+  "verdict": "check",
+  "price": 50.19
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "Top pick",
+  "legs": "Egor Demin 2+ assists; Cameron Johnson 10+ points; Christian Braun 10+ points",
+  "est_hit": 0.4141,
+  "landed": false,
+  "verdict": "marginal",
+  "price": 2.49
+ },
+ {
+  "slate_date": "2026-11-28",
+  "multi": "Second pick",
+  "legs": "Detroit Pistons Detroit Pistons to win; Scottie Barnes 25+ points",
+  "est_hit": 0.4466,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.05
  }
 ]
