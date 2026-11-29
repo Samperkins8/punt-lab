@@ -3,7 +3,7 @@
  "headline": "3-leg $2+: Myles Turner 4+ rebounds; Fred VanVleet 10+ points; Alperen Sengun 8+ rebounds — about 42% to land, est. price $2.00. No app prices every leg yet: worth it at $2.39+. Note: only 3 legs are 80%+ likely at $1.15+, not enough for a long multi; the one-per-game multi only pays about $1.42, under $2, so it's left out; 3-leg value includes legs without a confirmed worth-it price; spread the legs around so one miss can't sink most multis: Best value, 3-leg value, 4-leg $4+.",
  "injuries": "Moritz Wagner (Out), Nolan Traore (Out), Dennis Schroder (Out), Kon Knueppel (Out), Norman Powell (Out), Caleb Wilson (Out), Steven Adams (Out), Johnny Furphy (Out), Quenton Jackson (Out), T.J. Mcconnell (Out), Tyrese Haliburton (Out), Ben Sheppard (Out) and others",
  "graded": "",
- "next_run": "Re-checked 10:18am: 12 multi(s) changed: 4-leg $2+, 3-leg $2+, 2-leg $2+, 4-leg $3+, 4-leg $4+, Best value, Safest, 3-leg value, Mid-range $8+, Long shot $50, Top pick, Second pick",
+ "next_run": "Late check 12:05pm — PHI @ HOU: no new outs; 2 new legs worth a look",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
@@ -66,9 +66,14 @@
  },
  "rechecked_at": "2026-11-29T10:18:21.563199+11:00",
  "late_checked": [
-  "BKN @ CHA"
+  "BKN @ CHA",
+  "PHI @ HOU"
  ],
  "late_log": [
-  "8:45am BKN @ CHA: no new outs"
+  "8:45am BKN @ CHA: no new outs",
+  "12:05pm PHI @ HOU: no new outs; 2 new legs worth a look"
+ ],
+ "final_games": [
+  "ORL @ WSH"
  ]
 }
