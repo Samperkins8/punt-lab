@@ -1,15 +1,15 @@
 {
  "slate_date": "2026-11-30",
- "headline": "Value today: 2-leg $2+ on Neds $2.10 (needs $1.88); Top pick on Neds $2.74 (needs $2.28); 3-leg value on Neds $2.44 (needs $2.30). Note: only 7 legs are 80%+ likely at $1.15+, so the long multi is short; spread the legs around so one miss can't sink most multis: 3-leg value.",
+ "headline": "Value today: Long shot $50 on Neds $51.03 (needs $45.40). Note: only 2 legs are 80%+ likely at $1.15+, not enough for a long multi; only 2 games with legs left, not enough for one per game; 3-leg value includes legs without a confirmed worth-it price; spread the legs around so one miss can't sink most multis: 2-leg $2+, 3-leg value.",
  "injuries": "Jock Landale (Out), Asa Newell (Out), Cj Mccollum (Out), Mouhamed Gueye (Out), Henri Veesaar (Out), Mitchell Robinson (Out), Nae'Qwan Tomlin (Out), Evan Mobley (Out), Duncan Robinson (Out), Jalen Duren (Out), Cade Cunningham (Out), Ebuka Okorie (Out) and others",
- "graded": "Yesterday: 19 of 30 legs landed; 4-leg $2+ missed, 3-leg $2+ missed, 2-leg $2+ missed, 4-leg $3+ missed, 4-leg $4+ missed, Best value missed, Safest missed, 3-leg value missed, Mid-range $8+ missed, Long shot $50 missed, Top pick landed, Second pick landed.",
- "next_run": "Late check 8:48am — ORL @ DET, ATL @ NY, DEN @ TOR, NO @ POR: no new outs; prices refreshed",
+ "graded": "",
+ "next_run": "Re-checked 10:21am: 12 multi(s) changed: 4-leg $2+, 3-leg $2+, 2-leg $2+, 4-leg $3+, 4-leg $4+, Best value, Safest, 3-leg value, Mid-range $8+, Long shot $50, Top pick, Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (5 games, 32 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-11-30T08:30:10.921215+11:00",
+ "updated_at": "2026-11-30T10:21:30.410494+11:00",
  "inj_snapshot": {
   "jock landale": "Out",
   "asa newell": "Out",
@@ -44,7 +44,7 @@
   "lamelo ball": "Out",
   "donte divincenzo": "Out",
   "anthony edwards": "Out",
-  "zion williamson": "Day-To-Day",
+  "zion williamson": "Out",
   "bennedict mathurin": "Out",
   "julian reese": "Day-To-Day",
   "dejounte murray": "Out",
@@ -55,8 +55,8 @@
   "jonathan isaac": "Out",
   "noah penda": "Out",
   "kevin porter jr.": "Out",
-  "anthony black": "Day-To-Day",
   "mark williams": "Out",
+  "robert williams iii": "Out",
   "chris youngblood": "Out",
   "yang hansen": "Out",
   "damian lillard": "Out",
@@ -67,7 +67,6 @@
   "ben simmons": "Out",
   "tobias harris": "Out",
   "jayden quaintance": "Out",
-  "immanuel quickley": "Day-To-Day",
   "kawhi leonard": "Out",
   "rj barrett": "Out",
   "svi mykhailiuk": "Out",
@@ -80,14 +79,14 @@
   "SAME_GAME_OTHER": 0.041,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-11-30T09:38:00+11:00",
- "late_refreshes": 1,
+ "rechecked_at": "2026-11-30T10:21:30.410494+11:00",
  "late_checked": [
   "ATL @ NY",
   "DEN @ TOR",
   "NO @ POR",
   "ORL @ DET"
  ],
+ "late_refreshes": 1,
  "late_log": [
   "8:48am ORL @ DET, ATL @ NY, DEN @ TOR, NO @ POR: no new outs; prices refreshed"
  ]
