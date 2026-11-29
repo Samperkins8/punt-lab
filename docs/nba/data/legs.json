@@ -102,7 +102,12 @@
   "event_id": "401910050",
   "athlete_id": "4432639",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 17.0,
+  "landed": true,
+  "minutes_played": 27,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 6.1 rebounds tonight, needs 4+. This season 5.6 a game over 19 games; last season 5.3 over 81. Plays better at home: 0.4 rebounds more predicted. Slower game expected (-1% for pace).",
@@ -153,7 +158,12 @@
   "event_id": "401910050",
   "athlete_id": "3202",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 2.0,
+  "landed": false,
+  "minutes_played": 25,
+  "expected_minutes": 34,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 34.9 points tonight, needs 25+. This season 32.1 a game over 18 games; last season 31.1 over 68. Gilgeous-Alexander averaged 32.9 in the 15 games without Holmgren (32.1 across all 18), so he's predicted 0.7 points more tonight. Slower game expected (-1% for pace). Tonight's line is 14 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+5%). MIL gives up more to his position than average (+2%).",
@@ -630,7 +640,12 @@
   "event_id": "401910050",
   "athlete_id": "4684740",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 5.0,
+  "landed": false,
+  "minutes_played": 26,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 24.2 points tonight, needs 20+. This season 22.3 a game over 18 games; last season 23.4 over 64. Siakam averaged 23.2 in the 14 games with Zubac (22.3 across all 18), so he's predicted 0.7 points more tonight. Plays better on the road: 0.6 points more predicted. Tonight's line is 8 points easier than his team's usual (favourites by 1.5), so they're expected to score more (+2%). CHI gives up more to his position than average (+3%). Expected minutes 30.5 vs his usual 32.1.",
@@ -735,7 +750,12 @@
   "event_id": "401910050",
   "athlete_id": "4431678",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 7.0,
+  "landed": true,
+  "minutes_played": 26,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.1 assists tonight, needs 4+. This season 5.6 a game over 16 games. Slower game expected (-2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+1%).",
@@ -786,7 +806,12 @@
   "event_id": "401910050",
   "athlete_id": "2991230",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 3.0,
+  "landed": false,
+  "minutes_played": 23,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 18.2 points tonight, needs 15+. This season 15.6 a game over 18 games; last season 16.3 over 77. Buzelis averaged 18.2 in the 8 games without Wilson (15.6 across all 18), so he's predicted 1.6 points more tonight.",
@@ -897,7 +922,12 @@
   "event_id": "401910050",
   "athlete_id": "2991230",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 13.0,
+  "landed": true,
+  "minutes_played": 23,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 9.8 rebounds tonight, needs 8+. This season 9.3 a game over 17 games; last season 8.7 over 74. Plays better at home: 0.5 rebounds more predicted. Slower game expected (-1% for pace).",
@@ -948,7 +978,12 @@
   "event_id": "401910050",
   "athlete_id": "4871144",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 7.0,
+  "landed": false,
+  "minutes_played": 31,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 7.4 assists tonight, needs 6+. This season 7.2 a game over 17 games; last season 6.1 over 74. Plays better at home: 0.6 assists more predicted. Slower game expected (-2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+1%). PHI gives up more to his position than average (+3%).",
@@ -999,7 +1034,12 @@
   "event_id": "401910050",
   "athlete_id": "4871144",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 4.0,
+  "landed": false,
+  "minutes_played": 31,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 6.2 rebounds tonight, needs 6+. This season 7.5 a game over 15 games; last season 6.7 over 53. Smith averaged 5.5 in the 4 games without Powell (7.5 across all 15), so he's predicted 0.9 rebounds fewer tonight. Plays a bit worse at home: 0.3 rebounds fewer predicted. IND gives up more to his position than average (+5%).",
@@ -1482,7 +1522,12 @@
   "event_id": "401910050",
   "athlete_id": "4432639",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 17.0,
+  "landed": true,
+  "minutes_played": 27,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 7.4 assists tonight, needs 8+. This season 7.2 a game over 17 games; last season 6.1 over 74. Plays better at home: 0.6 assists more predicted. Slower game expected (-2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+1%). PHI gives up more to his position than average (+3%).",
@@ -1533,7 +1578,12 @@
   "event_id": "401910050",
   "athlete_id": "4871144",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 4.0,
+  "landed": false,
+  "minutes_played": 31,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 7.8 rebounds tonight, needs 8+. This season 7.1 a game over 18 games; last season 7.8 over 79. Thompson averaged 7.5 in the 16 games with Sengun (7.1 across all 18), so he's predicted 0.3 rebounds more tonight. Slower game expected (-1% for pace).",
@@ -1584,7 +1634,12 @@
   "event_id": "401910050",
   "athlete_id": "4684740",
   "late_checked": "12:05pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 5.0,
+  "landed": false,
+  "minutes_played": 26,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 21.6 points tonight, needs 15+. This season 21.5 a game over 19 games; last season 25.2 over 81. Slower game expected (-2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+2%). PHI gives up more to his position than average (+2%). Bookies' line: 20.5.",
@@ -1641,7 +1696,12 @@
   "event_id": "401910050",
   "athlete_id": "3202",
   "late_new": true,
-  "late_checked": "12:05pm"
+  "late_checked": "12:05pm",
+  "actual": 16.0,
+  "landed": true,
+  "minutes_played": 25,
+  "expected_minutes": 34,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.6 threes tonight, needs 1+. This season 1.6 a game over 19 games; last season 2.0 over 76. Slower game expected (-2% for pace). Tonight's line is 14 points tougher than his team's usual (underdogs by 13.5), so they're expected to score less (-6%). Expected minutes 31.9 vs his usual 34.3. Bookies' line: 1.5.",
@@ -1698,6 +1758,11 @@
   "event_id": "401910050",
   "athlete_id": "5124612",
   "late_new": true,
-  "late_checked": "12:05pm"
+  "late_checked": "12:05pm",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 31,
+  "expected_minutes": 32,
+  "minutes_flag": null
  }
 ]
