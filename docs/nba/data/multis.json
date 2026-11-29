@@ -19,7 +19,8 @@
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null
+  "value": null,
+  "landed": null
  },
  {
   "multi": "3-leg $2+",
@@ -42,7 +43,8 @@
   "best_book": "neds",
   "best_book_price": 2.03,
   "verdict": "skip",
-  "value": -0.0558
+  "value": -0.0558,
+  "landed": null
  },
  {
   "multi": "2-leg $2+",
@@ -64,7 +66,8 @@
   "best_book": "neds",
   "best_book_price": 2.04,
   "verdict": "skip",
-  "value": -0.0957
+  "value": -0.0957,
+  "landed": null
  },
  {
   "multi": "4-leg $3+",
@@ -86,7 +89,8 @@
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null
+  "value": null,
+  "landed": null
  },
  {
   "multi": "4-leg $4+",
@@ -110,7 +114,8 @@
   "best_book": "neds",
   "best_book_price": 4.02,
   "verdict": "skip",
-  "value": -0.0461
+  "value": -0.0461,
+  "landed": null
  },
  {
   "multi": "Best value",
@@ -134,7 +139,8 @@
   "best_book": "neds",
   "best_book_price": 2.72,
   "verdict": "skip",
-  "value": -0.0741
+  "value": -0.0741,
+  "landed": null
  },
  {
   "multi": "Safest",
@@ -156,7 +162,8 @@
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null
+  "value": null,
+  "landed": null
  },
  {
   "multi": "3-leg value",
@@ -179,7 +186,8 @@
   "best_book": "neds",
   "best_book_price": 2.06,
   "verdict": "skip",
-  "value": -0.0707
+  "value": -0.0707,
+  "landed": null
  },
  {
   "multi": "Mid-range $8+",
@@ -205,7 +213,8 @@
   "best_book": "neds",
   "best_book_price": 8.08,
   "verdict": "skip",
-  "value": -0.0417
+  "value": -0.0417,
+  "landed": null
  },
  {
   "multi": "Long shot $50",
@@ -232,7 +241,8 @@
   "best_book": "neds",
   "best_book_price": 51.03,
   "verdict": "value",
-  "value": 0.1227
+  "value": 0.1227,
+  "landed": null
  },
  {
   "multi": "Top pick",
@@ -254,7 +264,8 @@
   "best_book": "neds",
   "best_book_price": 2.42,
   "verdict": "marginal",
-  "value": 0.0031
+  "value": 0.0031,
+  "landed": null
  },
  {
   "multi": "Second pick",
@@ -276,6 +287,7 @@
   "best_book": "neds",
   "best_book_price": 2.18,
   "verdict": "skip",
-  "value": -0.0417
+  "value": -0.0417,
+  "landed": null
  }
 ]

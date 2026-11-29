@@ -89,5 +89,10 @@
  "late_refreshes": 1,
  "late_log": [
   "8:48am ORL @ DET, ATL @ NY, DEN @ TOR, NO @ POR: no new outs; prices refreshed"
+ ],
+ "final_games": [
+  "BOS @ SA",
+  "LAL @ MEM",
+  "MIA @ CLE"
  ]
 }
