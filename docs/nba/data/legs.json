@@ -46,7 +46,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910048",
-  "athlete_id": "4017837"
+  "athlete_id": "4017837",
+  "actual": 16.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 24,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 14.9 points tonight, needs 10+. This season 15.4 a game over 19 games; last season 15.8 over 77. Smith averaged 14.9 in the 16 games with VanVleet (15.4 across all 19), so he's predicted 0.3 points fewer tonight. Plays better at home: 0.4 points more predicted. Slower game expected (-2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+2%).",
@@ -197,7 +202,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910049",
-  "athlete_id": "4278073"
+  "athlete_id": "4278073",
+  "actual": 31.0,
+  "landed": true,
+  "minutes_played": 35,
+  "expected_minutes": 34,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 9.1 rebounds tonight, needs 6+. This season 6.4 a game over 18 games; last season 8.3 over 54. Giddey averaged 8.6 in the 8 games without Wilson (6.4 across all 18), so he's predicted 1.4 rebounds more tonight. Plays better at home: 0.4 rebounds more predicted.",
@@ -246,7 +256,9 @@
   "step_up": false,
   "note": "Day-To-Day: Giddey is listed as questionable for Saturday's game against the Pacers due to r",
   "event_id": "401910048",
-  "athlete_id": "4871145"
+  "athlete_id": "4871145",
+  "actual": null,
+  "landed": null
  },
  {
   "why": "Predicted 6.2 rebounds tonight, needs 4+. This season 7.5 a game over 15 games; last season 6.7 over 53. Smith averaged 5.5 in the 4 games without Powell (7.5 across all 15), so he's predicted 0.9 rebounds fewer tonight. Plays a bit worse at home: 0.3 rebounds fewer predicted. IND gives up more to his position than average (+5%).",
@@ -295,7 +307,12 @@
   "step_up": false,
   "note": "Day-To-Day: Smith (illness) is listed as probable for Saturday's game against Indiana.",
   "event_id": "401910048",
-  "athlete_id": "4397189"
+  "athlete_id": "4397189",
+  "actual": 12.0,
+  "landed": true,
+  "minutes_played": 30,
+  "expected_minutes": 25,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 12.2 assists tonight, needs 8+. This season 9.2 a game over 18 games; last season 9.1 over 54. Giddey averaged 12.4 in the 5 games without Powell (9.2 across all 18), so he's predicted 1.6 assists more tonight. Plays better at home: 1.4 assists more predicted. IND gives up less to his position than average (-4%).",
@@ -344,7 +361,9 @@
   "step_up": false,
   "note": "Day-To-Day: Giddey is listed as questionable for Saturday's game against the Pacers due to r",
   "event_id": "401910048",
-  "athlete_id": "4871145"
+  "athlete_id": "4871145",
+  "actual": null,
+  "landed": null
  },
  {
   "why": "Predicted 5.6 rebounds tonight, needs 4+. This season 6.6 a game over 18 games; last season 5.3 over 71. Plays a bit worse at home: 0.4 rebounds fewer predicted. OKC gives up less to his position than average (-2%). Expected minutes 25.5 vs his usual 26.8.",
@@ -393,7 +412,12 @@
   "step_up": false,
   "note": "second night of a back-to-back; blowout risk (OKC -13.5, he is on the underdog)",
   "event_id": "401910049",
-  "athlete_id": "3133628"
+  "athlete_id": "3133628",
+  "actual": 3.0,
+  "landed": false,
+  "minutes_played": 15,
+  "expected_minutes": 26,
+  "minutes_flag": "low"
  },
  {
   "why": "Predicted 11.2 rebounds tonight, needs 8+. This season 10.8 a game over 19 games; last season 9.4 over 47. Hartenstein averaged 11.6 in the 16 games without Holmgren (10.8 across all 19), so he's predicted 0.5 rebounds more tonight. Plays a bit worse on the road: 0.6 rebounds fewer predicted. Tonight's line is 14 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+2%). MIL gives up more to his position than average (+3%).",
@@ -442,7 +466,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910049",
-  "athlete_id": "4222252"
+  "athlete_id": "4222252",
+  "actual": 12.0,
+  "landed": true,
+  "minutes_played": 32,
+  "expected_minutes": 26,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.3 assists tonight, needs 4+. This season 4.7 a game over 18 games; last season 6.6 over 68. Plays a bit worse on the road: 0.4 assists fewer predicted. Slower game expected (-1% for pace). Tonight's line is 14 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+3%). MIL gives up more to his position than average (+4%).",
@@ -491,7 +520,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910049",
-  "athlete_id": "4278073"
+  "athlete_id": "4278073",
+  "actual": 8.0,
+  "landed": true,
+  "minutes_played": 35,
+  "expected_minutes": 34,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.5 rebounds tonight, needs 4+. This season 6.0 a game over 18 games; last season 6.5 over 64. Siakam averaged 5.3 in the 14 games with Zubac (6.0 across all 18), so he's predicted 0.5 rebounds fewer tonight. Plays better on the road: 0.5 rebounds more predicted. Expected minutes 30.5 vs his usual 32.1.",
@@ -540,7 +574,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910048",
-  "athlete_id": "3149673"
+  "athlete_id": "3149673",
+  "actual": 5.0,
+  "landed": true,
+  "minutes_played": 30,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 7.8 rebounds tonight, needs 6+. This season 7.1 a game over 18 games; last season 7.8 over 79. Thompson averaged 7.5 in the 16 games with Sengun (7.1 across all 18), so he's predicted 0.3 rebounds more tonight. Slower game expected (-1% for pace).",
@@ -640,7 +679,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910048",
-  "athlete_id": "3149673"
+  "athlete_id": "3149673",
+  "actual": 14.0,
+  "landed": false,
+  "minutes_played": 30,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.0 assists tonight, needs 4+. This season 5.7 a game over 19 games; last season 6.4 over 74. Maxey averaged 4.7 in the 3 games without Brown (5.7 across all 19), so he's predicted 0.4 assists fewer tonight. Slower game expected (-2% for pace). Tonight's line is 14 points tougher than his team's usual (underdogs by 13.5), so they're expected to score less (-3%). Expected minutes 33.3 vs his usual 35.7.",
@@ -791,7 +835,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910048",
-  "athlete_id": "4711294"
+  "athlete_id": "4711294",
+  "actual": 22.0,
+  "landed": true,
+  "minutes_played": 35,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 12.5 points tonight, needs 10+. This season 13.8 a game over 16 games. VanVleet averaged 12.9 in the 14 games with Sengun (13.8 across all 16), so he's predicted 0.7 points fewer tonight. Plays a bit worse at home: 1.2 points fewer predicted. Slower game expected (-2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+2%). Bookies' line: 12.5.",
@@ -999,7 +1048,12 @@
   "step_up": true,
   "note": "Day-To-Day: Smith (illness) is listed as probable for Saturday's game against Indiana.",
   "event_id": "401910048",
-  "athlete_id": "4397189"
+  "athlete_id": "4397189",
+  "actual": 12.0,
+  "landed": true,
+  "minutes_played": 30,
+  "expected_minutes": 25,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 18.2 points tonight, needs 20+. This season 15.6 a game over 18 games; last season 16.3 over 77. Buzelis averaged 18.2 in the 8 games without Wilson (15.6 across all 18), so he's predicted 1.6 points more tonight.",
@@ -1048,7 +1102,12 @@
   "step_up": true,
   "note": "",
   "event_id": "401910048",
-  "athlete_id": "4711294"
+  "athlete_id": "4711294",
+  "actual": 22.0,
+  "landed": true,
+  "minutes_played": 35,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 24.2 points tonight, needs 25+. This season 22.3 a game over 18 games; last season 23.4 over 64. Siakam averaged 23.2 in the 14 games with Zubac (22.3 across all 18), so he's predicted 0.7 points more tonight. Plays better on the road: 0.6 points more predicted. Tonight's line is 8 points easier than his team's usual (favourites by 1.5), so they're expected to score more (+2%). CHI gives up more to his position than average (+3%). Expected minutes 30.5 vs his usual 32.1.",
@@ -1097,7 +1156,12 @@
   "step_up": true,
   "note": "second night of a back-to-back",
   "event_id": "401910048",
-  "athlete_id": "3149673"
+  "athlete_id": "3149673",
+  "actual": 14.0,
+  "landed": false,
+  "minutes_played": 30,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 9.9 rebounds tonight, needs 8+. This season 9.6 a game over 14 games; last season 10.6 over 48. Zubac averaged 10.5 in the 12 games with Nembhard (9.6 across all 14), so he's predicted 0.7 rebounds more tonight. Plays a bit worse on the road: 1.0 rebounds fewer predicted. CHI gives up more to his position than average (+3%). Expected minutes 23.7 vs his usual 24.4.",
@@ -1146,7 +1210,12 @@
   "step_up": true,
   "note": "second night of a back-to-back",
   "event_id": "401910048",
-  "athlete_id": "4017837"
+  "athlete_id": "4017837",
+  "actual": 16.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 24,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.6 rebounds tonight, needs 6+. This season 6.6 a game over 18 games; last season 5.3 over 71. Plays a bit worse at home: 0.4 rebounds fewer predicted. OKC gives up less to his position than average (-2%). Expected minutes 25.5 vs his usual 26.8.",
@@ -1195,7 +1264,12 @@
   "step_up": true,
   "note": "second night of a back-to-back; blowout risk (OKC -13.5, he is on the underdog)",
   "event_id": "401910049",
-  "athlete_id": "3133628"
+  "athlete_id": "3133628",
+  "actual": 3.0,
+  "landed": false,
+  "minutes_played": 15,
+  "expected_minutes": 26,
+  "minutes_flag": "low"
  },
  {
   "why": "Predicted 11.2 rebounds tonight, needs 10+. This season 10.8 a game over 19 games; last season 9.4 over 47. Hartenstein averaged 11.6 in the 16 games without Holmgren (10.8 across all 19), so he's predicted 0.5 rebounds more tonight. Plays a bit worse on the road: 0.6 rebounds fewer predicted. Tonight's line is 14 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+2%). MIL gives up more to his position than average (+3%).",
@@ -1244,7 +1318,12 @@
   "step_up": true,
   "note": "",
   "event_id": "401910049",
-  "athlete_id": "4222252"
+  "athlete_id": "4222252",
+  "actual": 12.0,
+  "landed": true,
+  "minutes_played": 32,
+  "expected_minutes": 26,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 34.9 points tonight, needs 30+. This season 32.1 a game over 18 games; last season 31.1 over 68. Gilgeous-Alexander averaged 32.9 in the 15 games without Holmgren (32.1 across all 18), so he's predicted 0.7 points more tonight. Slower game expected (-1% for pace). Tonight's line is 14 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+5%). MIL gives up more to his position than average (+2%).",
@@ -1293,7 +1372,12 @@
   "step_up": true,
   "note": "",
   "event_id": "401910049",
-  "athlete_id": "4278073"
+  "athlete_id": "4278073",
+  "actual": 31.0,
+  "landed": true,
+  "minutes_played": 35,
+  "expected_minutes": 34,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.3 assists tonight, needs 6+. This season 4.7 a game over 18 games; last season 6.6 over 68. Plays a bit worse on the road: 0.4 assists fewer predicted. Slower game expected (-1% for pace). Tonight's line is 14 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+3%). MIL gives up more to his position than average (+4%).",
@@ -1342,7 +1426,12 @@
   "step_up": true,
   "note": "",
   "event_id": "401910049",
-  "athlete_id": "4278073"
+  "athlete_id": "4278073",
+  "actual": 8.0,
+  "landed": true,
+  "minutes_played": 35,
+  "expected_minutes": 34,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 14.9 points tonight, needs 15+. This season 15.4 a game over 19 games; last season 15.8 over 77. Smith averaged 14.9 in the 16 games with VanVleet (15.4 across all 19), so he's predicted 0.3 points fewer tonight. Plays better at home: 0.4 points more predicted. Slower game expected (-2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 13.5), so they're expected to score more (+2%).",
