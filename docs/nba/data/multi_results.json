@@ -2355,5 +2355,113 @@
   "landed": true,
   "verdict": "skip",
   "price": 2.05
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "4-leg $2+",
+  "legs": "Jabari Smith Jr. 10+ points; Shai Gilgeous-Alexander 25+ points; Myles Turner 4+ rebounds; Fred VanVleet 10+ points",
+  "est_hit": 0.3841,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.02
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "3-leg $2+",
+  "legs": "Myles Turner 4+ rebounds; Fred VanVleet 10+ points; Alperen Sengun 8+ rebounds",
+  "est_hit": 0.4184,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.0
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "2-leg $2+",
+  "legs": "Amen Thompson 6+ rebounds; Jabari Smith Jr. 15+ points",
+  "est_hit": 0.4271,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.02
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "4-leg $3+",
+  "legs": "Jabari Smith Jr. 10+ points; Pascal Siakam 20+ points; Fred VanVleet 10+ points; Jalen Smith 6+ rebounds",
+  "est_hit": 0.2564,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.05
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "4-leg $4+",
+  "legs": "Alperen Sengun 6+ assists; Shai Gilgeous-Alexander 30+ points; Isaiah Hartenstein 10+ rebounds; Jalen Smith 6+ rebounds",
+  "est_hit": 0.182,
+  "landed": false,
+  "verdict": "check",
+  "price": 4.02
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "Best value",
+  "legs": "Pascal Siakam 4+ rebounds; Tyrese Maxey 4+ assists; Matas Buzelis 15+ points; Alperen Sengun 8+ rebounds",
+  "est_hit": 0.3021,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.44
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "Safest",
+  "legs": "Jabari Smith Jr. 10+ points; Shai Gilgeous-Alexander 25+ points; Myles Turner 4+ rebounds; Fred VanVleet 10+ points",
+  "est_hit": 0.3841,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.02
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "3-leg value",
+  "legs": "Pascal Siakam 20+ points; Tyrese Maxey 4+ assists; Alperen Sengun 6+ assists",
+  "est_hit": 0.392,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.02
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "Mid-range $8+",
+  "legs": "Shai Gilgeous-Alexander 25+ points; Isaiah Hartenstein 8+ rebounds; Pascal Siakam 4+ rebounds; Fred VanVleet 10+ points; Amen Thompson 8+ rebounds; Alperen Sengun 8+ assists",
+  "est_hit": 0.0891,
+  "landed": false,
+  "verdict": "check",
+  "price": 8.01
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "Long shot $50",
+  "legs": "Amen Thompson 6+ rebounds; Fred VanVleet 10+ points; Ivica Zubac 8+ rebounds; Jabari Smith Jr. 15+ points; Pascal Siakam 25+ points; Myles Turner 6+ rebounds; Matas Buzelis 20+ points; Shai Gilgeous-Alexander 6+ assists",
+  "est_hit": 0.0131,
+  "landed": false,
+  "verdict": "check",
+  "price": 50.58
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "Top pick",
+  "legs": "Fred VanVleet 10+ points; Jabari Smith Jr. 15+ points",
+  "est_hit": 0.4149,
+  "landed": true,
+  "verdict": "check",
+  "price": 2.2
+ },
+ {
+  "slate_date": "2026-11-29",
+  "multi": "Second pick",
+  "legs": "Matas Buzelis 15+ points; Jalen Smith 6+ rebounds",
+  "est_hit": 0.4214,
+  "landed": true,
+  "verdict": "check",
+  "price": 2.05
  }
 ]
