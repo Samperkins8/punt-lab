@@ -3,18 +3,18 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "tyler_herro_points15",
+   "stephon_castle_threes1",
    "zion_williamson_rebounds4",
-   "payton_pritchard_points10",
+   "jeremiah_fears_points15",
    "jared_mccain_points15"
   ],
-  "legs_text": "Tyler Herro 15+ points; Zion Williamson 4+ rebounds; Payton Pritchard 10+ points; Jared McCain 15+ points",
-  "est_hit": 0.2772,
-  "break_even": 3.61,
+  "legs_text": "Stephon Castle 1+ threes; Zion Williamson 4+ rebounds; Jeremiah Fears 15+ points; Jared McCain 15+ points",
+  "est_hit": 0.2921,
+  "break_even": 3.42,
   "priced_legs": "3 of 4",
-  "known_price": 2.64,
-  "fair_multi": null,
-  "est_price": 3.0,
+  "known_price": 2.71,
+  "fair_multi": 4.0,
+  "est_price": 3.03,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
@@ -25,25 +25,24 @@
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
+   "zion_williamson_rebounds4",
    "alperen_sengun_points15",
-   "kyrie_irving_points15",
-   "shai_gilgeous-alexander_points25"
+   "naz_reid_points15"
   ],
-  "legs_text": "Alperen Sengun 15+ points; Kyrie Irving 15+ points; Shai Gilgeous-Alexander 25+ points",
-  "est_hit": 0.4753,
+  "legs_text": "Zion Williamson 4+ rebounds; Alperen Sengun 15+ points; Naz Reid 15+ points",
+  "est_hit": 0.4762,
   "break_even": 2.1,
   "priced_legs": "3 of 3",
-  "known_price": 1.77,
-  "fair_multi": 2.74,
-  "est_price": 2.0,
+  "known_price": 1.83,
+  "fair_multi": 2.54,
+  "est_price": 2.03,
   "book_prices": {
-   "neds": 2.0,
-   "tab": 1.57
+   "neds": 2.03
   },
   "best_book": "neds",
-  "best_book_price": 2.0,
+  "best_book_price": 2.03,
   "verdict": "skip",
-  "value": -0.0494
+  "value": -0.0333
  },
  {
   "multi": "Long multi 8+",
@@ -53,16 +52,16 @@
    "amen_thompson_points10",
    "brandon_miller_assists2",
    "julius_randle_rebounds4",
-   "kyshawn_george_points10",
+   "aj_dybantsa_assists2",
    "kevin_durant_points15",
    "zion_williamson_rebounds4"
   ],
-  "legs_text": "Grayson Allen 2+ assists; Amen Thompson 10+ points; Brandon Miller 2+ assists; Julius Randle 4+ rebounds; Kyshawn George 10+ points; Kevin Durant 15+ points; Zion Williamson 4+ rebounds",
+  "legs_text": "Grayson Allen 2+ assists; Amen Thompson 10+ points; Brandon Miller 2+ assists; Julius Randle 4+ rebounds; AJ Dybantsa 2+ assists; Kevin Durant 15+ points; Zion Williamson 4+ rebounds",
   "est_hit": 0.2688,
   "break_even": 3.72,
   "priced_legs": "7 of 7",
   "known_price": 2.95,
-  "fair_multi": 3.91,
+  "fair_multi": 3.71,
   "est_price": 2.92,
   "book_prices": {
    "neds": 2.92
@@ -77,23 +76,23 @@
   "rank": 4,
   "leg_ids": [
    "alperen_sengun_points15",
-   "kyrie_irving_points15",
-   "shai_gilgeous-alexander_points25"
+   "shai_gilgeous-alexander_points25",
+   "naz_reid_points15"
   ],
-  "legs_text": "Alperen Sengun 15+ points; Kyrie Irving 15+ points; Shai Gilgeous-Alexander 25+ points",
-  "est_hit": 0.4753,
-  "break_even": 2.1,
+  "legs_text": "Alperen Sengun 15+ points; Shai Gilgeous-Alexander 25+ points; Naz Reid 15+ points",
+  "est_hit": 0.4588,
+  "break_even": 2.18,
   "priced_legs": "3 of 3",
-  "known_price": 1.77,
-  "fair_multi": 2.74,
-  "est_price": 2.0,
+  "known_price": 1.86,
+  "fair_multi": 2.87,
+  "est_price": 2.16,
   "book_prices": {
-   "neds": 2.0,
-   "tab": 1.57
+   "neds": 2.16,
+   "tab": 1.6
   },
   "best_book": "neds",
-  "best_book_price": 2.0,
-  "verdict": "skip",
-  "value": -0.0494
+  "best_book_price": 2.16,
+  "verdict": "marginal",
+  "value": -0.009
  }
 ]
