@@ -1,293 +1,99 @@
 [
  {
-  "multi": "4-leg $2+",
+  "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "darius_acuff_jr_assists4",
-   "domantas_sabonis_points10",
-   "rui_hachimura_points10",
-   "brandon_ingram_points15"
+   "tyler_herro_points15",
+   "zion_williamson_rebounds4",
+   "payton_pritchard_points10",
+   "jared_mccain_points15"
   ],
-  "legs_text": "Darius Acuff Jr. 4+ assists; Domantas Sabonis 10+ points; Rui Hachimura 10+ points; Brandon Ingram 15+ points",
-  "est_hit": 0.3938,
-  "break_even": 2.54,
+  "legs_text": "Tyler Herro 15+ points; Zion Williamson 4+ rebounds; Payton Pritchard 10+ points; Jared McCain 15+ points",
+  "est_hit": 0.2772,
+  "break_even": 3.61,
   "priced_legs": "3 of 4",
-  "known_price": 1.94,
+  "known_price": 2.64,
   "fair_multi": null,
-  "est_price": 2.15,
+  "est_price": 3.0,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": false
+  "value": null
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "domantas_sabonis_points10",
-   "rui_hachimura_points10",
-   "brook_lopez_threes1"
+   "alperen_sengun_points15",
+   "kyrie_irving_points15",
+   "shai_gilgeous-alexander_points25"
   ],
-  "legs_text": "Domantas Sabonis 10+ points; Rui Hachimura 10+ points; Brook Lopez 1+ threes",
-  "est_hit": 0.4651,
-  "break_even": 2.15,
+  "legs_text": "Alperen Sengun 15+ points; Kyrie Irving 15+ points; Shai Gilgeous-Alexander 25+ points",
+  "est_hit": 0.4753,
+  "break_even": 2.1,
   "priced_legs": "3 of 3",
-  "known_price": 2.03,
-  "fair_multi": null,
-  "est_price": 2.03,
+  "known_price": 1.77,
+  "fair_multi": 2.74,
+  "est_price": 2.0,
   "book_prices": {
-   "neds": 2.03
+   "neds": 2.0,
+   "tab": 1.57
   },
   "best_book": "neds",
-  "best_book_price": 2.03,
+  "best_book_price": 2.0,
   "verdict": "skip",
-  "value": -0.0558,
-  "landed": true
+  "value": -0.0494
  },
  {
-  "multi": "2-leg $2+",
+  "multi": "Long multi 8+",
   "rank": 3,
   "leg_ids": [
-   "de'andre_hunter_points10",
-   "jaden_mcdaniels_points20"
+   "grayson_allen_assists2",
+   "amen_thompson_points10",
+   "brandon_miller_assists2",
+   "julius_randle_rebounds4",
+   "kyshawn_george_points10",
+   "kevin_durant_points15",
+   "zion_williamson_rebounds4"
   ],
-  "legs_text": "De'Andre Hunter 10+ points; Jaden McDaniels 20+ points",
-  "est_hit": 0.4433,
-  "break_even": 2.26,
-  "priced_legs": "2 of 2",
-  "known_price": 2.04,
-  "fair_multi": 2.32,
-  "est_price": 2.04,
-  "book_prices": {
-   "neds": 2.04
-  },
-  "best_book": "neds",
-  "best_book_price": 2.04,
-  "verdict": "skip",
-  "value": -0.0957,
-  "landed": false
- },
- {
-  "multi": "4-leg $3+",
-  "rank": 4,
-  "leg_ids": [
-   "domantas_sabonis_points10",
-   "rui_hachimura_points10",
-   "brook_lopez_threes1",
-   "darius_acuff_jr_assists6"
-  ],
-  "legs_text": "Domantas Sabonis 10+ points; Rui Hachimura 10+ points; Brook Lopez 1+ threes; Darius Acuff Jr. 6+ assists",
-  "est_hit": 0.2911,
-  "break_even": 3.44,
-  "priced_legs": "3 of 4",
-  "known_price": 2.03,
-  "fair_multi": null,
-  "est_price": 3.03,
-  "book_prices": null,
-  "best_book": null,
-  "best_book_price": null,
-  "verdict": "check",
-  "value": null,
-  "landed": false
- },
- {
-  "multi": "4-leg $4+",
-  "rank": 5,
-  "leg_ids": [
-   "jonathan_kuminga_assists2",
-   "brook_lopez_threes1",
-   "brandon_ingram_rebounds4",
-   "domantas_sabonis_points15"
-  ],
-  "legs_text": "Jonathan Kuminga 2+ assists; Brook Lopez 1+ threes; Brandon Ingram 4+ rebounds; Domantas Sabonis 15+ points",
-  "est_hit": 0.2373,
-  "break_even": 4.21,
-  "priced_legs": "4 of 4",
-  "known_price": 4.02,
-  "fair_multi": null,
-  "est_price": 4.02,
-  "book_prices": {
-   "neds": 4.02
-  },
-  "best_book": "neds",
-  "best_book_price": 4.02,
-  "verdict": "skip",
-  "value": -0.0461,
-  "landed": false
- },
- {
-  "multi": "Best value",
-  "rank": 6,
-  "leg_ids": [
-   "min_win",
-   "rui_hachimura_points10",
-   "jonathan_kuminga_assists2",
-   "brook_lopez_threes1"
-  ],
-  "legs_text": "Minnesota Timberwolves Minnesota Timberwolves to win; Rui Hachimura 10+ points; Jonathan Kuminga 2+ assists; Brook Lopez 1+ threes",
-  "est_hit": 0.3404,
-  "break_even": 2.94,
-  "priced_legs": "4 of 4",
-  "known_price": 2.7,
-  "fair_multi": null,
-  "est_price": 2.72,
-  "book_prices": {
-   "neds": 2.72
-  },
-  "best_book": "neds",
-  "best_book_price": 2.72,
-  "verdict": "skip",
-  "value": -0.0741,
-  "landed": true
- },
- {
-  "multi": "Safest",
-  "rank": 7,
-  "leg_ids": [
-   "darius_acuff_jr_assists4",
-   "domantas_sabonis_points10",
-   "rui_hachimura_points10",
-   "brandon_ingram_points15"
-  ],
-  "legs_text": "Darius Acuff Jr. 4+ assists; Domantas Sabonis 10+ points; Rui Hachimura 10+ points; Brandon Ingram 15+ points",
-  "est_hit": 0.3938,
-  "break_even": 2.54,
-  "priced_legs": "3 of 4",
-  "known_price": 1.94,
-  "fair_multi": null,
-  "est_price": 2.15,
-  "book_prices": null,
-  "best_book": null,
-  "best_book_price": null,
-  "verdict": "check",
-  "value": null,
-  "landed": false
- },
- {
-  "multi": "3-leg value",
-  "rank": 8,
-  "leg_ids": [
-   "jaden_mcdaniels_points15",
-   "min_win",
-   "brook_lopez_threes1"
-  ],
-  "legs_text": "Jaden McDaniels 15+ points; Minnesota Timberwolves Minnesota Timberwolves to win; Brook Lopez 1+ threes",
-  "est_hit": 0.4511,
-  "break_even": 2.22,
-  "priced_legs": "3 of 3",
-  "known_price": 2.05,
-  "fair_multi": null,
-  "est_price": 2.06,
-  "book_prices": {
-   "neds": 2.06
-  },
-  "best_book": "neds",
-  "best_book_price": 2.06,
-  "verdict": "skip",
-  "value": -0.0707,
-  "landed": false
- },
- {
-  "multi": "Mid-range $8+",
-  "rank": 10,
-  "leg_ids": [
-   "ayo_dosunmu_points15",
-   "rui_hachimura_points10",
-   "jonathan_kuminga_assists2",
-   "brook_lopez_threes1",
-   "jaden_mcdaniels_points20",
-   "domantas_sabonis_points15"
-  ],
-  "legs_text": "Ayo Dosunmu 15+ points; Rui Hachimura 10+ points; Jonathan Kuminga 2+ assists; Brook Lopez 1+ threes; Jaden McDaniels 20+ points; Domantas Sabonis 15+ points",
-  "est_hit": 0.1186,
-  "break_even": 8.43,
-  "priced_legs": "6 of 6",
-  "known_price": 8.08,
-  "fair_multi": null,
-  "est_price": 8.08,
-  "book_prices": {
-   "neds": 8.08
-  },
-  "best_book": "neds",
-  "best_book_price": 8.08,
-  "verdict": "skip",
-  "value": -0.0417,
-  "landed": false
- },
- {
-  "multi": "Long shot $50",
-  "rank": 12,
-  "leg_ids": [
-   "jonathan_kuminga_threes1",
-   "min_win",
-   "jaden_mcdaniels_points20",
-   "brandon_ingram_points20",
-   "rui_hachimura_points15",
-   "draymond_green_assists6",
-   "brook_lopez_threes2"
-  ],
-  "legs_text": "Jonathan Kuminga 1+ threes; Minnesota Timberwolves Minnesota Timberwolves to win; Jaden McDaniels 20+ points; Brandon Ingram 20+ points; Rui Hachimura 15+ points; Draymond Green 6+ assists; Brook Lopez 2+ threes",
-  "est_hit": 0.022,
-  "break_even": 45.4,
+  "legs_text": "Grayson Allen 2+ assists; Amen Thompson 10+ points; Brandon Miller 2+ assists; Julius Randle 4+ rebounds; Kyshawn George 10+ points; Kevin Durant 15+ points; Zion Williamson 4+ rebounds",
+  "est_hit": 0.2688,
+  "break_even": 3.72,
   "priced_legs": "7 of 7",
-  "known_price": 50.63,
-  "fair_multi": null,
-  "est_price": 51.03,
+  "known_price": 2.95,
+  "fair_multi": 3.91,
+  "est_price": 2.92,
   "book_prices": {
-   "neds": 51.03
+   "neds": 2.92
   },
   "best_book": "neds",
-  "best_book_price": 51.03,
-  "verdict": "value",
-  "value": 0.1227,
-  "landed": false
- },
- {
-  "multi": "Top pick",
-  "rank": 13,
-  "leg_ids": [
-   "brook_lopez_threes1",
-   "domantas_sabonis_points15"
-  ],
-  "legs_text": "Brook Lopez 1+ threes; Domantas Sabonis 15+ points",
-  "est_hit": 0.4145,
-  "break_even": 2.41,
-  "priced_legs": "2 of 2",
-  "known_price": 2.42,
-  "fair_multi": null,
-  "est_price": 2.42,
-  "book_prices": {
-   "neds": 2.42
-  },
-  "best_book": "neds",
-  "best_book_price": 2.42,
-  "verdict": "marginal",
-  "value": 0.0031,
-  "landed": false
+  "best_book_price": 2.92,
+  "verdict": "skip",
+  "value": -0.2151
  },
  {
   "multi": "Second pick",
-  "rank": 14,
+  "rank": 4,
   "leg_ids": [
-   "min_win",
-   "jaden_mcdaniels_points20"
+   "alperen_sengun_points15",
+   "kyrie_irving_points15",
+   "shai_gilgeous-alexander_points25"
   ],
-  "legs_text": "Minnesota Timberwolves Minnesota Timberwolves to win; Jaden McDaniels 20+ points",
-  "est_hit": 0.4396,
-  "break_even": 2.27,
-  "priced_legs": "2 of 2",
-  "known_price": 2.16,
-  "fair_multi": 2.41,
-  "est_price": 2.18,
+  "legs_text": "Alperen Sengun 15+ points; Kyrie Irving 15+ points; Shai Gilgeous-Alexander 25+ points",
+  "est_hit": 0.4753,
+  "break_even": 2.1,
+  "priced_legs": "3 of 3",
+  "known_price": 1.77,
+  "fair_multi": 2.74,
+  "est_price": 2.0,
   "book_prices": {
-   "neds": 2.18
+   "neds": 2.0,
+   "tab": 1.57
   },
   "best_book": "neds",
-  "best_book_price": 2.18,
+  "best_book_price": 2.0,
   "verdict": "skip",
-  "value": -0.0417,
-  "landed": false
+  "value": -0.0494
  }
 ]

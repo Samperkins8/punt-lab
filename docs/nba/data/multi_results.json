@@ -2463,5 +2463,113 @@
   "landed": true,
   "verdict": "check",
   "price": 2.05
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "4-leg $2+",
+  "legs": "Darius Acuff Jr. 4+ assists; Domantas Sabonis 10+ points; Rui Hachimura 10+ points; Brandon Ingram 15+ points",
+  "est_hit": 0.3938,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.15
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "3-leg $2+",
+  "legs": "Domantas Sabonis 10+ points; Rui Hachimura 10+ points; Brook Lopez 1+ threes",
+  "est_hit": 0.4651,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.03
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "2-leg $2+",
+  "legs": "De'Andre Hunter 10+ points; Jaden McDaniels 20+ points",
+  "est_hit": 0.4433,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.04
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "4-leg $3+",
+  "legs": "Domantas Sabonis 10+ points; Rui Hachimura 10+ points; Brook Lopez 1+ threes; Darius Acuff Jr. 6+ assists",
+  "est_hit": 0.2911,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.03
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "4-leg $4+",
+  "legs": "Jonathan Kuminga 2+ assists; Brook Lopez 1+ threes; Brandon Ingram 4+ rebounds; Domantas Sabonis 15+ points",
+  "est_hit": 0.2373,
+  "landed": false,
+  "verdict": "skip",
+  "price": 4.02
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "Best value",
+  "legs": "Minnesota Timberwolves Minnesota Timberwolves to win; Rui Hachimura 10+ points; Jonathan Kuminga 2+ assists; Brook Lopez 1+ threes",
+  "est_hit": 0.3404,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.72
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "Safest",
+  "legs": "Darius Acuff Jr. 4+ assists; Domantas Sabonis 10+ points; Rui Hachimura 10+ points; Brandon Ingram 15+ points",
+  "est_hit": 0.3938,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.15
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "3-leg value",
+  "legs": "Jaden McDaniels 15+ points; Minnesota Timberwolves Minnesota Timberwolves to win; Brook Lopez 1+ threes",
+  "est_hit": 0.4511,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.06
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "Mid-range $8+",
+  "legs": "Ayo Dosunmu 15+ points; Rui Hachimura 10+ points; Jonathan Kuminga 2+ assists; Brook Lopez 1+ threes; Jaden McDaniels 20+ points; Domantas Sabonis 15+ points",
+  "est_hit": 0.1186,
+  "landed": false,
+  "verdict": "skip",
+  "price": 8.08
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "Long shot $50",
+  "legs": "Jonathan Kuminga 1+ threes; Minnesota Timberwolves Minnesota Timberwolves to win; Jaden McDaniels 20+ points; Brandon Ingram 20+ points; Rui Hachimura 15+ points; Draymond Green 6+ assists; Brook Lopez 2+ threes",
+  "est_hit": 0.022,
+  "landed": false,
+  "verdict": "value",
+  "price": 51.03
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "Top pick",
+  "legs": "Brook Lopez 1+ threes; Domantas Sabonis 15+ points",
+  "est_hit": 0.4145,
+  "landed": false,
+  "verdict": "marginal",
+  "price": 2.42
+ },
+ {
+  "slate_date": "2026-11-30",
+  "multi": "Second pick",
+  "legs": "Minnesota Timberwolves Minnesota Timberwolves to win; Jaden McDaniels 20+ points",
+  "est_hit": 0.4396,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.18
  }
 ]
