@@ -44,7 +44,7 @@
   "best_book_price": 2.03,
   "verdict": "skip",
   "value": -0.0558,
-  "landed": null
+  "landed": true
  },
  {
   "multi": "2-leg $2+",
@@ -67,7 +67,7 @@
   "best_book_price": 2.04,
   "verdict": "skip",
   "value": -0.0957,
-  "landed": null
+  "landed": false
  },
  {
   "multi": "4-leg $3+",
@@ -90,7 +90,7 @@
   "best_book_price": null,
   "verdict": "check",
   "value": null,
-  "landed": null
+  "landed": false
  },
  {
   "multi": "4-leg $4+",
@@ -115,7 +115,7 @@
   "best_book_price": 4.02,
   "verdict": "skip",
   "value": -0.0461,
-  "landed": null
+  "landed": false
  },
  {
   "multi": "Best value",
@@ -140,7 +140,7 @@
   "best_book_price": 2.72,
   "verdict": "skip",
   "value": -0.0741,
-  "landed": null
+  "landed": true
  },
  {
   "multi": "Safest",
@@ -187,7 +187,7 @@
   "best_book_price": 2.06,
   "verdict": "skip",
   "value": -0.0707,
-  "landed": null
+  "landed": false
  },
  {
   "multi": "Mid-range $8+",
@@ -214,7 +214,7 @@
   "best_book_price": 8.08,
   "verdict": "skip",
   "value": -0.0417,
-  "landed": null
+  "landed": false
  },
  {
   "multi": "Long shot $50",
@@ -265,7 +265,7 @@
   "best_book_price": 2.42,
   "verdict": "marginal",
   "value": 0.0031,
-  "landed": null
+  "landed": false
  },
  {
   "multi": "Second pick",
@@ -288,6 +288,6 @@
   "best_book_price": 2.18,
   "verdict": "skip",
   "value": -0.0417,
-  "landed": null
+  "landed": false
  }
 ]
