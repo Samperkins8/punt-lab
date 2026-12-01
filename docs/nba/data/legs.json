@@ -1,8 +1,8 @@
 [
  {
-  "why": "Predicted 2.2 threes tonight, needs 1+. This season 2.4 a game over 21 games; last season 1.2 over 69. Castle averaged 3.2 in the 4 games without Harper (2.4 across all 21), so he's predicted 0.4 threes more tonight. Plays a bit worse on the road: 0.4 threes fewer predicted. Faster game expected (+1% for pace). MIL gives up more to his position than average (+6%). Expected minutes 28.9 vs his usual 30.4. Bookies' line: 2.5.",
+  "why": "Predicted 2.2 threes tonight, needs 1+. This season 2.4 a game over 21 games; last season 1.2 over 69. Castle averaged 3.2 in the 4 games without Harper (2.4 across all 21), so he's predicted 0.4 threes more tonight. Plays a bit worse on the road: 0.4 threes fewer predicted. Faster game expected (+1% for pace). MIL gives up more to his position than average (+5%). Expected minutes 28.9 vs his usual 30.4. Bookies' line: 2.5.",
   "venue_shift": -0.44,
-  "pace_factor": 1.014,
+  "pace_factor": 1.01,
   "side_factor": 1.005,
   "underdog": false,
   "roster_overlap": 0.5,
@@ -23,15 +23,15 @@
   "prior_games": 69,
   "context_label": "Dylan Harper out tonight",
   "context_detail": "Castle averaged 3.2 in the 4 games without Harper (2.4 across all 21), so he's predicted 0.4 threes more tonight.",
-  "matchup": 1.059,
+  "matchup": 1.049,
   "context_shift": 0.39,
   "minutes_factor": 0.951,
   "avg_minutes": 30.4,
   "proj_minutes": 28.9,
   "proj_mean": 2.2,
-  "model_prob": 0.8609,
-  "raw_prob": 0.8558,
-  "fair_price": 1.22,
+  "model_prob": 0.8637,
+  "raw_prob": 0.8572,
+  "fair_price": 1.21,
   "implied": null,
   "edge": null,
   "hit_rate": 0.8571,
@@ -46,7 +46,9 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910066",
-  "athlete_id": "4845367"
+  "athlete_id": "4845367",
+  "late_checked": "11:27am",
+  "late_was": null
  },
  {
   "why": "Predicted 6.5 assists tonight, needs 4+. This season 7.2 a game over 19 games. Acuff averaged 6.6 in the 12 games with Murray (7.2 across all 19), so he's predicted 0.4 assists fewer tonight. Faster game expected (+2% for pace). Tonight's line is 6 points easier than his team's usual (underdogs by 1.5), so they're expected to score more (+1%). Expected minutes 34.8 vs his usual 36.7.",
@@ -148,7 +150,12 @@
   "step_up": false,
   "note": "Day-To-Day: Jaquez (ankle) has been downgraded to questionable for Monday's game against the",
   "event_id": "401910066",
-  "athlete_id": "4432848"
+  "athlete_id": "4432848",
+  "late_out": "Out",
+  "late_checked": "11:27am",
+  "close_books": {
+   "neds": 1.22
+  }
  },
  {
   "why": "Predicted 14.7 points tonight, needs 10+. This season 15.4 a game over 20 games; last season 15.8 over 77. Smith averaged 15.1 in the 17 games with VanVleet (15.4 across all 20), so he's predicted 0.3 points fewer tonight. Plays better at home: 0.4 points more predicted. Tonight's line is 5 points tougher than his team's usual (favourites by 5.5), so they're expected to score less (-2%).",
@@ -361,9 +368,9 @@
   "athlete_id": "4395628"
  },
  {
-  "why": "Predicted 13.6 points tonight, needs 10+. This season 12.5 a game over 19 games; last season 16.5 over 77. White averaged 11.8 in the 18 games with Tatum (12.5 across all 19), so he's predicted 0.5 points fewer tonight. Expected minutes 29 vs his usual 29.9. Bookies' line: 14.5.",
+  "why": "Predicted 13.6 points tonight, needs 10+. This season 12.5 a game over 19 games; last season 16.5 over 77. White averaged 11.8 in the 18 games with Tatum (12.5 across all 19), so he's predicted 0.5 points fewer tonight. Slower game expected (-1% for pace). Expected minutes 29 vs his usual 29.9. Bookies' line: 14.5.",
   "venue_shift": -0.22,
-  "pace_factor": 0.991,
+  "pace_factor": 0.986,
   "side_factor": 0.997,
   "underdog": false,
   "roster_overlap": 0.76,
@@ -384,20 +391,20 @@
   "prior_games": 77,
   "context_label": "Jayson Tatum playing tonight",
   "context_detail": "White averaged 11.8 in the 18 games with Tatum (12.5 across all 19), so he's predicted 0.5 points fewer tonight.",
-  "matchup": 1.01,
+  "matchup": 1.005,
   "context_shift": -0.5,
   "minutes_factor": 0.97,
   "avg_minutes": 29.9,
   "proj_minutes": 29.0,
   "proj_mean": 13.6,
   "model_prob": 0.7895,
-  "raw_prob": 0.784,
+  "raw_prob": 0.7843,
   "fair_price": 1.19,
   "implied": 0.8264,
-  "edge": -0.037,
+  "edge": -0.0369,
   "hit_rate": 0.6316,
   "market_line": 14.5,
-  "market_p_over": 0.5,
+  "market_p_over": 0.5036019210245464,
   "books": {
    "neds": 1.22,
    "tab": 1.21
@@ -413,12 +420,17 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910065",
-  "athlete_id": "3078576"
+  "athlete_id": "3078576",
+  "late_checked": "11:27am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.2
+  }
  },
  {
-  "why": "Predicted 21.2 points tonight, needs 15+. This season 22.2 a game over 19 games; last season 20.6 over 34. Herro averaged 24.0 in the 17 games with Rollins (22.2 across all 19), so he's predicted 1.4 points more tonight. Plays a bit worse at home: 0.6 points fewer predicted. Faster game expected (+1% for pace). Bookies' line: 20.5.",
+  "why": "Predicted 21.1 points tonight, needs 15+. This season 22.2 a game over 19 games; last season 20.6 over 34. Herro averaged 24.0 in the 17 games with Rollins (22.2 across all 19), so he's predicted 1.4 points more tonight. Plays a bit worse at home: 0.6 points fewer predicted. Faster game expected (+1% for pace). Bookies' line: 20.5.",
   "venue_shift": -0.64,
-  "pace_factor": 1.014,
+  "pace_factor": 1.01,
   "side_factor": 0.995,
   "underdog": true,
   "roster_overlap": 1.0,
@@ -439,17 +451,17 @@
   "prior_games": 34,
   "context_label": "Ryan Rollins playing tonight",
   "context_detail": "Herro averaged 24.0 in the 17 games with Rollins (22.2 across all 19), so he's predicted 1.4 points more tonight.",
-  "matchup": 0.987,
+  "matchup": 0.982,
   "context_shift": 1.42,
   "minutes_factor": 1.0,
   "avg_minutes": 31.6,
   "proj_minutes": 31.6,
-  "proj_mean": 21.2,
-  "model_prob": 0.7862,
-  "raw_prob": 0.7565,
+  "proj_mean": 21.1,
+  "model_prob": 0.7857,
+  "raw_prob": 0.7559,
   "fair_price": 1.36,
   "implied": 0.8333,
-  "edge": -0.0472,
+  "edge": -0.0477,
   "hit_rate": 0.7895,
   "market_line": 20.5,
   "market_p_over": 0.49597207303974217,
@@ -466,7 +478,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910066",
-  "athlete_id": "4395725"
+  "athlete_id": "4395725",
+  "late_checked": "11:27am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.2
+  }
  },
  {
   "why": "Predicted 20.4 points tonight, needs 15+. This season 21.9 a game over 18 games; last season 19.8 over 74. Sengun averaged 22.9 in the 15 games with VanVleet (21.9 across all 18), so he's predicted 0.7 points more tonight. Plays better at home: 0.8 points more predicted. Tonight's line is 5 points tougher than his team's usual (favourites by 5.5), so they're expected to score less (-2%). LAL gives up less to his position than average (-4%). Bookies' line: 19.5.",
@@ -524,9 +541,9 @@
   "athlete_id": "4871144"
  },
  {
-  "why": "Predicted 2.8 assists tonight, needs 2+. This season 3.8 a game over 16 games; last season 3.3 over 74. Tonight's line is 6 points tougher than his team's usual (underdogs by 2.5), so they're expected to score less (-1%). Bookies' line: 2.5.",
+  "why": "Predicted 2.8 assists tonight, needs 2+. This season 3.8 a game over 16 games; last season 3.3 over 74. Slower game expected (-1% for pace). Tonight's line is 6 points tougher than his team's usual (underdogs by 2.5), so they're expected to score less (-1%). Bookies' line: 2.5.",
   "venue_shift": -0.18,
-  "pace_factor": 0.991,
+  "pace_factor": 0.986,
   "side_factor": 0.986,
   "underdog": true,
   "roster_overlap": 0.8,
@@ -553,14 +570,14 @@
   "avg_minutes": 24.6,
   "proj_minutes": 24.6,
   "proj_mean": 2.8,
-  "model_prob": 0.7819,
-  "raw_prob": 0.7896,
+  "model_prob": 0.7808,
+  "raw_prob": 0.7878,
   "fair_price": 1.28,
   "implied": 0.8264,
-  "edge": -0.0445,
+  "edge": -0.0456,
   "hit_rate": 0.9375,
   "market_line": 2.5,
-  "market_p_over": 0.5527043127692883,
+  "market_p_over": 0.549758398049088,
   "books": {
    "neds": 1.22,
    "tab": 1.2
@@ -576,12 +593,17 @@
   "step_up": false,
   "note": "",
   "event_id": "401910065",
-  "athlete_id": "4278594"
+  "athlete_id": "4278594",
+  "late_checked": "11:27am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.22
+  }
  },
  {
-  "why": "Predicted 20.1 points tonight, needs 15+. This season 21.3 a game over 15 games. Plays better at home: 0.9 points more predicted. Tonight's line is 6 points tougher than his team's usual (underdogs by 2.5), so they're expected to score less (-2%). BOS gives up less to his position than average (-4%). Bookies' line: 19.5.",
+  "why": "Predicted 20.0 points tonight, needs 15+. This season 21.3 a game over 15 games. Plays better at home: 0.9 points more predicted. Slower game expected (-1% for pace). Tonight's line is 6 points tougher than his team's usual (underdogs by 2.5), so they're expected to score less (-2%). BOS gives up less to his position than average (-4%). Bookies' line: 19.5.",
   "venue_shift": 0.88,
-  "pace_factor": 0.991,
+  "pace_factor": 0.986,
   "side_factor": 0.98,
   "underdog": true,
   "roster_overlap": null,
@@ -607,15 +629,15 @@
   "minutes_factor": 1.0,
   "avg_minutes": 30.9,
   "proj_minutes": 30.9,
-  "proj_mean": 20.1,
-  "model_prob": 0.7802,
-  "raw_prob": 0.7505,
-  "fair_price": 1.38,
+  "proj_mean": 20.0,
+  "model_prob": 0.7799,
+  "raw_prob": 0.7502,
+  "fair_price": 1.37,
   "implied": 0.8264,
-  "edge": -0.0462,
+  "edge": -0.0465,
   "hit_rate": 0.8,
   "market_line": 19.5,
-  "market_p_over": 0.5066666666666666,
+  "market_p_over": 0.5069352543578798,
   "books": {
    "neds": 1.25,
    "tab": 1.18
@@ -631,7 +653,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910065",
-  "athlete_id": "6442"
+  "athlete_id": "6442",
+  "late_checked": "11:27am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.24
+  }
  },
  {
   "why": "Predicted 25.8 points tonight, needs 20+. This season 24.8 a game over 19 games. Acuff averaged 26.3 in the 3 games without LaVine (24.8 across all 19), so he's predicted 0.6 points more tonight. Faster game expected (+2% for pace). Tonight's line is 6 points easier than his team's usual (underdogs by 1.5), so they're expected to score more (+2%). NO gives up more to his position than average (+3%). Expected minutes 34.8 vs his usual 36.7.",
@@ -734,7 +761,7 @@
  {
   "why": "Predicted 5.4 rebounds tonight, needs 4+. This season 5.5 a game over 21 games; last season 5.3 over 83. Johnson averaged 4.9 in the 18 games with Fox (5.5 across all 21), so he's predicted 0.4 rebounds fewer tonight. Plays better on the road: 0.8 rebounds more predicted. MIL gives up less to his position than average (-3%). Expected minutes 23.4 vs his usual 24.1.",
   "venue_shift": 0.75,
-  "pace_factor": 1.008,
+  "pace_factor": 1.006,
   "side_factor": 1.001,
   "underdog": false,
   "roster_overlap": 0.5,
@@ -761,8 +788,8 @@
   "avg_minutes": 24.1,
   "proj_minutes": 23.4,
   "proj_mean": 5.4,
-  "model_prob": 0.777,
-  "raw_prob": 0.7777,
+  "model_prob": 0.7735,
+  "raw_prob": 0.7764,
   "fair_price": null,
   "implied": null,
   "edge": null,
@@ -774,11 +801,13 @@
   "open_books": null,
   "best_price": null,
   "market_source": null,
-  "questionable": true,
+  "questionable": false,
   "step_up": false,
-  "note": "Day-To-Day: Johnson (knee) is questionable for Monday's game against Milwaukee due to left k; second night of a back-to-back",
+  "note": "second night of a back-to-back",
   "event_id": "401910066",
-  "athlete_id": "4395723"
+  "athlete_id": "4395723",
+  "late_checked": "11:27am",
+  "late_was": null
  },
  {
   "why": "Predicted 31.7 points tonight, needs 25+. This season 32.0 a game over 19 games; last season 31.1 over 68. Gilgeous-Alexander averaged 32.8 in the 16 games without Holmgren (32.0 across all 19), so he's predicted 0.6 points more tonight. Tonight's line is 9 points easier than his team's usual (favourites by 8.5), so they're expected to score more (+3%). BKN gives up less to his position than average (-3%). Bookies' line: 30.5.",
@@ -836,9 +865,9 @@
   "athlete_id": "4278073"
  },
  {
-  "why": "Predicted 13.2 points tonight, needs 10+. This season 12.7 a game over 20 games; last season 17.0 over 79. Pritchard averaged 7.7 in the 3 games without George (12.7 across all 20), so he's predicted 1.9 points fewer tonight. Plays a bit worse on the road: 0.8 points fewer predicted. DAL gives up more to his position than average (+5%). Expected minutes 27.2 vs his usual 28. Bookies' line: 14.5.",
+  "why": "Predicted 13.2 points tonight, needs 10+. This season 12.7 a game over 20 games; last season 17.0 over 79. Pritchard averaged 7.7 in the 3 games without George (12.7 across all 20), so he's predicted 1.9 points fewer tonight. Plays a bit worse on the road: 0.8 points fewer predicted. Slower game expected (-1% for pace). DAL gives up more to his position than average (+5%). Expected minutes 27.2 vs his usual 28. Bookies' line: 14.5.",
   "venue_shift": -0.79,
-  "pace_factor": 0.991,
+  "pace_factor": 0.986,
   "side_factor": 0.997,
   "underdog": false,
   "roster_overlap": 0.76,
@@ -859,20 +888,20 @@
   "prior_games": 79,
   "context_label": "Paul George out tonight",
   "context_detail": "Pritchard averaged 7.7 in the 3 games without George (12.7 across all 20), so he's predicted 1.9 points fewer tonight.",
-  "matchup": 1.055,
+  "matchup": 1.05,
   "context_shift": -1.87,
   "minutes_factor": 0.971,
   "avg_minutes": 28.0,
   "proj_minutes": 27.2,
   "proj_mean": 13.2,
-  "model_prob": 0.7738,
-  "raw_prob": 0.7497,
+  "model_prob": 0.7737,
+  "raw_prob": 0.7494,
   "fair_price": 1.24,
   "implied": 0.813,
-  "edge": -0.0392,
+  "edge": -0.0393,
   "hit_rate": 0.65,
   "market_line": 14.5,
-  "market_p_over": 0.5,
+  "market_p_over": 0.5020139634801288,
   "books": {
    "neds": 1.22,
    "tab": 1.24
@@ -888,7 +917,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910065",
-  "athlete_id": "4066354"
+  "athlete_id": "4066354",
+  "late_checked": "11:27am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.2
+  }
  },
  {
   "why": "Predicted 12.5 points tonight, needs 10+. This season 12.7 a game over 15 games; last season 12.2 over 54. Expected minutes 28.3 vs his usual 29.1.",
@@ -986,7 +1020,11 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910065",
-  "athlete_id": "4066354"
+  "athlete_id": "4066354",
+  "late_checked": "11:27am",
+  "close_books": {
+   "neds": 1.02
+  }
  },
  {
   "why": "Predicted 5.4 rebounds tonight, needs 4+. This season 7.2 a game over 19 games; last season 4.5 over 65. Reed averaged 6.0 in the 7 games without Robinson (7.2 across all 19), so he's predicted 0.7 rebounds fewer tonight. Expected minutes 25.2 vs his usual 25.9.",
@@ -1249,7 +1287,7 @@
  {
   "why": "Predicted 13.7 points tonight, needs 10+. This season 12.5 a game over 19 games; last season 13.0 over 69. Kuzma averaged 11.6 in the 17 games with Rollins (12.5 across all 19), so he's predicted 0.7 points fewer tonight. Plays better at home: 0.7 points more predicted. Faster game expected (+1% for pace).",
   "venue_shift": 0.72,
-  "pace_factor": 1.014,
+  "pace_factor": 1.01,
   "side_factor": 0.995,
   "underdog": true,
   "roster_overlap": 1.0,
@@ -1270,17 +1308,17 @@
   "prior_games": 69,
   "context_label": "Ryan Rollins playing tonight",
   "context_detail": "Kuzma averaged 11.6 in the 17 games with Rollins (12.5 across all 19), so he's predicted 0.7 points fewer tonight.",
-  "matchup": 1.001,
+  "matchup": 1.004,
   "context_shift": -0.68,
   "minutes_factor": 1.0,
   "avg_minutes": 28.1,
   "proj_minutes": 28.1,
   "proj_mean": 13.7,
   "model_prob": 0.7508,
-  "raw_prob": 0.7557,
+  "raw_prob": 0.7554,
   "fair_price": null,
   "implied": 0.7812,
-  "edge": -0.0304,
+  "edge": -0.0305,
   "hit_rate": 0.6842,
   "market_line": null,
   "market_p_over": null,
@@ -1297,7 +1335,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910066",
-  "athlete_id": "3134907"
+  "athlete_id": "3134907",
+  "late_checked": "11:27am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.28
+  }
  },
  {
   "why": "Predicted 16.2 points tonight, needs 15+. This season 13.7 a game over 20 games; last season 8.3 over 67. McCain averaged 14.5 in the 17 games without Holmgren (13.7 across all 20), so he's predicted 0.6 points more tonight. Plays better on the road: 0.6 points more predicted. Tonight's line is 9 points easier than his team's usual (favourites by 8.5), so they're expected to score more (+3%). BKN gives up more to his position than average (+22%). Expected minutes 29.5 vs his usual 28.1. Bookies' line: 14.5.",

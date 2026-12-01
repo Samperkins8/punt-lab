@@ -3,7 +3,7 @@
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.16 (needs $2.18). Note: only 7 legs are 80%+ likely at $1.15+, so the long multi is short.",
  "injuries": "Mitchell Robinson (Out), Paul George (Out), Moritz Wagner (Out), Nolan Traore (Out), Dennis Schroder (Out), Kon Knueppel (Out), Caleb Martin (Out), Tobi Lawal (Out), Dereck Lively Ii (Out), Sergio De Larrea (Out), Tarik Biberovic (Out), Demar Derozan (Out) and others",
  "graded": "",
- "next_run": "Re-checked 10:33am: 4 multi(s) changed: 4-leg $3+, 3-leg $2+, Long multi 8+, Second pick",
+ "next_run": "Late check 11:27am — BOS @ DAL, SA @ MIL: Jaime Jaquez Jr. out; prices refreshed",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
@@ -72,11 +72,14 @@
  },
  "rechecked_at": "2026-12-01T10:33:59.481998+11:00",
  "late_checked": [
+  "BOS @ DAL",
   "DEN @ DET",
+  "SA @ MIL",
   "WSH @ CHA"
  ],
- "late_refreshes": 1,
+ "late_refreshes": 2,
  "late_log": [
-  "10:11am WSH @ CHA, DEN @ DET: Christian Braun out; Jamal Murray out; 2 new legs worth a look; prices refreshed"
+  "10:11am WSH @ CHA, DEN @ DET: Christian Braun out; Jamal Murray out; 2 new legs worth a look; prices refreshed",
+  "11:27am BOS @ DAL, SA @ MIL: Jaime Jaquez Jr. out; prices refreshed"
  ]
 }
