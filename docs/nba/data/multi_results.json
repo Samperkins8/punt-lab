@@ -2571,5 +2571,41 @@
   "landed": false,
   "verdict": "skip",
   "price": 2.18
+ },
+ {
+  "slate_date": "2026-12-01",
+  "multi": "4-leg $3+",
+  "legs": "Stephon Castle 1+ threes; Zion Williamson 4+ rebounds; Jeremiah Fears 15+ points; Jared McCain 15+ points",
+  "est_hit": 0.2921,
+  "landed": true,
+  "verdict": "check",
+  "price": 3.03
+ },
+ {
+  "slate_date": "2026-12-01",
+  "multi": "3-leg $2+",
+  "legs": "Zion Williamson 4+ rebounds; Alperen Sengun 15+ points; Naz Reid 15+ points",
+  "est_hit": 0.4762,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.03
+ },
+ {
+  "slate_date": "2026-12-01",
+  "multi": "Long multi 8+",
+  "legs": "Grayson Allen 2+ assists; Amen Thompson 10+ points; Brandon Miller 2+ assists; Julius Randle 4+ rebounds; AJ Dybantsa 2+ assists; Kevin Durant 15+ points; Zion Williamson 4+ rebounds",
+  "est_hit": 0.2688,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.92
+ },
+ {
+  "slate_date": "2026-12-01",
+  "multi": "Second pick",
+  "legs": "Alperen Sengun 15+ points; Shai Gilgeous-Alexander 25+ points; Naz Reid 15+ points",
+  "est_hit": 0.4588,
+  "landed": true,
+  "verdict": "marginal",
+  "price": 2.16
  }
 ]

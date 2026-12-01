@@ -3,100 +3,94 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "stephon_castle_threes1",
-   "zion_williamson_rebounds4",
-   "jeremiah_fears_points15",
-   "jared_mccain_points15"
+   "josh_giddey_assists4",
+   "miles_bridges_points10",
+   "alperen_sengun_points15",
+   "devin_booker_points25"
   ],
-  "legs_text": "Stephon Castle 1+ threes; Zion Williamson 4+ rebounds; Jeremiah Fears 15+ points; Jared McCain 15+ points",
-  "est_hit": 0.2921,
-  "break_even": 3.42,
+  "legs_text": "Josh Giddey 4+ assists; Miles Bridges 10+ points; Alperen Sengun 15+ points; Devin Booker 25+ points",
+  "est_hit": 0.3138,
+  "break_even": 3.19,
   "priced_legs": "3 of 4",
-  "known_price": 2.71,
-  "fair_multi": 4.0,
-  "est_price": 3.03,
+  "known_price": 2.68,
+  "fair_multi": 4.01,
+  "est_price": 3.02,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": true
+  "value": null
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "zion_williamson_rebounds4",
-   "alperen_sengun_points15",
-   "naz_reid_points15"
+   "josh_giddey_assists4",
+   "klay_thompson_threes1",
+   "bam_adebayo_points20"
   ],
-  "legs_text": "Zion Williamson 4+ rebounds; Alperen Sengun 15+ points; Naz Reid 15+ points",
-  "est_hit": 0.4762,
-  "break_even": 2.1,
-  "priced_legs": "3 of 3",
-  "known_price": 1.83,
-  "fair_multi": 2.54,
-  "est_price": 2.03,
-  "book_prices": {
-   "neds": 2.03
-  },
-  "best_book": "neds",
-  "best_book_price": 2.03,
-  "verdict": "skip",
-  "value": -0.0333,
-  "landed": true
+  "legs_text": "Josh Giddey 4+ assists; Klay Thompson 1+ threes; Bam Adebayo 20+ points",
+  "est_hit": 0.4689,
+  "break_even": 2.13,
+  "priced_legs": "1 of 3",
+  "known_price": 1.71,
+  "fair_multi": 2.86,
+  "est_price": 2.21,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  },
  {
   "multi": "Long multi 8+",
   "rank": 3,
   "leg_ids": [
-   "grayson_allen_assists2",
-   "amen_thompson_points10",
-   "brandon_miller_assists2",
-   "julius_randle_rebounds4",
-   "aj_dybantsa_assists2",
+   "brandon_ingram_assists2",
+   "og_anunoby_points10",
+   "alperen_sengun_rebounds6",
+   "jrue_holiday_points10",
    "kevin_durant_points15",
-   "zion_williamson_rebounds4"
+   "pascal_siakam_points15",
+   "jaden_mcdaniels_rebounds4",
+   "andrew_nembhard_points10"
   ],
-  "legs_text": "Grayson Allen 2+ assists; Amen Thompson 10+ points; Brandon Miller 2+ assists; Julius Randle 4+ rebounds; AJ Dybantsa 2+ assists; Kevin Durant 15+ points; Zion Williamson 4+ rebounds",
-  "est_hit": 0.2688,
-  "break_even": 3.72,
-  "priced_legs": "7 of 7",
-  "known_price": 2.95,
-  "fair_multi": 3.71,
-  "est_price": 2.92,
+  "legs_text": "Brandon Ingram 2+ assists; OG Anunoby 10+ points; Alperen Sengun 6+ rebounds; Jrue Holiday 10+ points; Kevin Durant 15+ points; Pascal Siakam 15+ points; Jaden McDaniels 4+ rebounds; Andrew Nembhard 10+ points",
+  "est_hit": 0.2179,
+  "break_even": 4.59,
+  "priced_legs": "8 of 8",
+  "known_price": 3.45,
+  "fair_multi": 4.82,
+  "est_price": 3.48,
   "book_prices": {
-   "neds": 2.92
+   "neds": 3.48
   },
   "best_book": "neds",
-  "best_book_price": 2.92,
+  "best_book_price": 3.48,
   "verdict": "skip",
-  "value": -0.2151,
-  "landed": true
+  "value": -0.2417
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "alperen_sengun_points15",
-   "shai_gilgeous-alexander_points25",
-   "naz_reid_points15"
+   "onyeka_okongwu_points10",
+   "bam_adebayo_points20"
   ],
-  "legs_text": "Alperen Sengun 15+ points; Shai Gilgeous-Alexander 25+ points; Naz Reid 15+ points",
-  "est_hit": 0.4588,
-  "break_even": 2.18,
-  "priced_legs": "3 of 3",
-  "known_price": 1.86,
-  "fair_multi": 2.87,
-  "est_price": 2.16,
+  "legs_text": "Onyeka Okongwu 10+ points; Bam Adebayo 20+ points",
+  "est_hit": 0.4408,
+  "break_even": 2.27,
+  "priced_legs": "2 of 2",
+  "known_price": 2.1,
+  "fair_multi": 2.38,
+  "est_price": 2.15,
   "book_prices": {
-   "neds": 2.16,
-   "tab": 1.6
+   "tab": 2.15,
+   "neds": 2.07
   },
-  "best_book": "neds",
-  "best_book_price": 2.16,
-  "verdict": "marginal",
-  "value": -0.009,
-  "landed": true
+  "best_book": "tab",
+  "best_book_price": 2.15,
+  "verdict": "skip",
+  "value": -0.0523
  }
 ]
