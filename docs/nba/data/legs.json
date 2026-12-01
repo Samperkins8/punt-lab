@@ -104,7 +104,12 @@
   "event_id": "401910067",
   "athlete_id": "5142620",
   "late_checked": "1:39pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 7.0,
+  "landed": true,
+  "minutes_played": 40,
+  "expected_minutes": 35,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 3.7 assists tonight, needs 2+. This season 2.9 a game over 20 games; last season 4.7 over 76. Faster game expected (+1% for pace). SA gives up more to his position than average (+4%).",
@@ -276,7 +281,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.2
-  }
+  },
+  "actual": 12.0,
+  "landed": true,
+  "minutes_played": 38,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 16.2 points tonight, needs 10+. This season 13.7 a game over 20 games; last season 8.3 over 67. McCain averaged 14.5 in the 17 games without Holmgren (13.7 across all 20), so he's predicted 0.6 points more tonight. Plays better on the road: 0.6 points more predicted. Tonight's line is 9 points easier than his team's usual (favourites by 8.5), so they're expected to score more (+3%). BKN gives up more to his position than average (+22%). Expected minutes 29.5 vs his usual 28.1. Bookies' line: 14.5.",
@@ -394,7 +404,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.2
-  }
+  },
+  "actual": 5.0,
+  "landed": true,
+  "minutes_played": 38,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 13.6 points tonight, needs 10+. This season 12.5 a game over 19 games; last season 16.5 over 77. White averaged 11.8 in the 18 games with Tatum (12.5 across all 19), so he's predicted 0.5 points fewer tonight. Slower game expected (-1% for pace). Expected minutes 29 vs his usual 29.9. Bookies' line: 14.5.",
@@ -763,7 +778,12 @@
   "event_id": "401910067",
   "athlete_id": "5142620",
   "late_checked": "1:39pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 32.0,
+  "landed": true,
+  "minutes_played": 40,
+  "expected_minutes": 35,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.6 assists tonight, needs 2+. This season 2.7 a game over 21 games; last season 2.5 over 72. Faster game expected (+1% for pace). Tonight's line is 10 points easier than his team's usual (favourites by 1.5), so they're expected to score more (+2%). SAC gives up less to his position than average (-7%). Expected minutes 28.9 vs his usual 30.4.",
@@ -814,7 +834,12 @@
   "event_id": "401910067",
   "athlete_id": "4397136",
   "late_checked": "1:39pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 0.0,
+  "landed": false,
+  "minutes_played": 29,
+  "expected_minutes": 29,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.4 rebounds tonight, needs 4+. This season 5.5 a game over 21 games; last season 5.3 over 83. Johnson averaged 4.9 in the 18 games with Fox (5.5 across all 21), so he's predicted 0.4 rebounds fewer tonight. Plays better on the road: 0.8 rebounds more predicted. MIL gives up less to his position than average (-3%). Expected minutes 23.4 vs his usual 24.1.",
@@ -1216,7 +1241,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.26
-  }
+  },
+  "actual": 21.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 29,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 8.3 assists tonight, needs 6+. This season 9.0 a game over 18 games; last season 10.6 over 66. DET gives up less to his position than average (-7%). Expected minutes 35.1 vs his usual 36.9.",
