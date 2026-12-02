@@ -1,9 +1,9 @@
 [
  {
-  "why": "Predicted 9.6 assists tonight, needs 4+. This season 9.2 a game over 18 games; last season 9.1 over 54. Giddey averaged 12.4 in the 5 games without Powell (9.2 across all 18), so he's predicted 1.6 assists more tonight. Plays better at home: 1.4 assists more predicted. Tonight's line is 6 points tougher than his team's usual (underdogs by 8.5), so they're expected to score less (-2%). NY gives up less to his position than average (-4%). Bookies' line: 8.5.",
+  "why": "Predicted 9.6 assists tonight, needs 4+. This season 9.2 a game over 18 games; last season 9.1 over 54. Giddey averaged 12.4 in the 5 games without Powell (9.2 across all 18), so he's predicted 1.6 assists more tonight. Plays better at home: 1.4 assists more predicted. Tonight's line is 5 points tougher than his team's usual (underdogs by 7.5), so they're expected to score less (-1%). NY gives up less to his position than average (-4%). Bookies' line: 8.5.",
   "venue_shift": 1.45,
-  "pace_factor": 0.999,
-  "side_factor": 0.985,
+  "pace_factor": 0.998,
+  "side_factor": 0.988,
   "underdog": true,
   "roster_overlap": 1.0,
   "usual_starter": true,
@@ -46,7 +46,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910071",
-  "athlete_id": "4871145"
+  "athlete_id": "4871145",
+  "late_checked": "11:41am",
+  "late_was": null
  },
  {
   "why": "Predicted 3.3 threes tonight, needs 1+. This season 3.7 a game over 18 games; last season 2.9 over 69. Faster game expected (+3% for pace). ATL gives up more to his position than average (+3%). Bookies' line: 3.5.",
@@ -897,9 +899,9 @@
   "athlete_id": "4066383"
  },
  {
-  "why": "Predicted 19.2 points tonight, needs 15+. This season 22.2 a game over 19 games; last season 19.8 over 74. Sengun averaged 17.3 in the 3 games without VanVleet (22.2 across all 19), so he's predicted 1.8 points fewer tonight. Plays better at home: 0.9 points more predicted. Slower game expected (-2% for pace). Tonight's line is 5 points tougher than his team's usual (favourites by 5.5), so they're expected to score less (-2%). Expected minutes 31.2 vs his usual 32.9. Bookies' line: 19.5.",
+  "why": "Predicted 19.3 points tonight, needs 15+. This season 22.2 a game over 19 games; last season 19.8 over 74. Sengun averaged 17.3 in the 3 games without VanVleet (22.2 across all 19), so he's predicted 1.8 points fewer tonight. Plays better at home: 0.9 points more predicted. Slower game expected (-1% for pace). Tonight's line is 5 points tougher than his team's usual (favourites by 5.5), so they're expected to score less (-2%). Expected minutes 31.2 vs his usual 32.9. Bookies' line: 19.5.",
   "venue_shift": 0.87,
-  "pace_factor": 0.985,
+  "pace_factor": 0.987,
   "side_factor": 0.984,
   "underdog": false,
   "roster_overlap": 1.0,
@@ -925,10 +927,10 @@
   "minutes_factor": 0.948,
   "avg_minutes": 32.9,
   "proj_minutes": 31.2,
-  "proj_mean": 19.2,
+  "proj_mean": 19.3,
   "model_prob": 0.7633,
-  "raw_prob": 0.7469,
-  "fair_price": 1.34,
+  "raw_prob": 0.747,
+  "fair_price": 1.35,
   "implied": 0.8,
   "edge": -0.0367,
   "hit_rate": 0.9474,
@@ -947,7 +949,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910072",
-  "athlete_id": "4871144"
+  "athlete_id": "4871144",
+  "late_checked": "11:41am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.25
+  }
  },
  {
   "why": "Predicted 5.6 assists tonight, needs 4+. This season 5.2 a game over 19 games; last season 5.9 over 69. Tonight's line is 5 points easier than his team's usual (favourites by 6.5), so they're expected to score more (+1%). LAC gives up more to his position than average (+5%). Bookies' line: 5.5.",
@@ -1431,10 +1438,10 @@
   "athlete_id": "3136193"
  },
  {
-  "why": "Predicted 16.5 points tonight, needs 10+. This season 15.9 a game over 16 games; last season 16.9 over 68. Tonight's line is 7 points easier than his team's usual (favourites by 8.5), so they're expected to score more (+2%). CHI gives up more to his position than average (+7%). Bookies' line: 15.5.",
+  "why": "Predicted 16.5 points tonight, needs 10+. This season 15.9 a game over 16 games; last season 16.9 over 68. Tonight's line is 6 points easier than his team's usual (favourites by 7.5), so they're expected to score more (+2%). CHI gives up more to his position than average (+7%). Bookies' line: 15.5.",
   "venue_shift": 0.19,
-  "pace_factor": 0.999,
-  "side_factor": 1.025,
+  "pace_factor": 0.998,
+  "side_factor": 1.022,
   "underdog": false,
   "roster_overlap": 0.74,
   "usual_starter": true,
@@ -1461,10 +1468,10 @@
   "proj_minutes": 33.9,
   "proj_mean": 16.5,
   "model_prob": 0.8385,
-  "raw_prob": 0.8624,
+  "raw_prob": 0.8622,
   "fair_price": 1.22,
   "implied": 0.8696,
-  "edge": -0.031,
+  "edge": -0.0311,
   "hit_rate": 0.9375,
   "market_line": 15.5,
   "market_p_over": 0.5042246487091371,
@@ -1483,12 +1490,17 @@
   "step_up": false,
   "note": "",
   "event_id": "401910071",
-  "athlete_id": "3934719"
+  "athlete_id": "3934719",
+  "late_checked": "11:41am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.16
+  }
  },
  {
-  "why": "Predicted 21.0 points tonight, needs 15+. This season 21.0 a game over 21 games; last season 25.2 over 81. Slower game expected (-2% for pace). Tonight's line is 5 points tougher than his team's usual (favourites by 5.5), so they're expected to score less (-2%). Expected minutes 31.4 vs his usual 33. Bookies' line: 21.5.",
+  "why": "Predicted 21.0 points tonight, needs 15+. This season 21.0 a game over 21 games; last season 25.2 over 81. Slower game expected (-1% for pace). Tonight's line is 5 points tougher than his team's usual (favourites by 5.5), so they're expected to score less (-2%). Expected minutes 31.4 vs his usual 33. Bookies' line: 21.5.",
   "venue_shift": -0.22,
-  "pace_factor": 0.985,
+  "pace_factor": 0.987,
   "side_factor": 0.984,
   "underdog": false,
   "roster_overlap": 1.0,
@@ -1515,8 +1527,8 @@
   "avg_minutes": 33.0,
   "proj_minutes": 31.4,
   "proj_mean": 21.0,
-  "model_prob": 0.8206,
-  "raw_prob": 0.8139,
+  "model_prob": 0.8207,
+  "raw_prob": 0.8142,
   "fair_price": 1.21,
   "implied": 0.8621,
   "edge": -0.0414,
@@ -1536,12 +1548,17 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910072",
-  "athlete_id": "3202"
+  "athlete_id": "3202",
+  "late_checked": "11:41am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.16
+  }
  },
  {
   "why": "Predicted 8.6 rebounds tonight, needs 6+. This season 8.8 a game over 19 games; last season 8.7 over 74. TOR gives up more to his position than average (+3%). Expected minutes 31.2 vs his usual 32.9. Bookies' line: 8.5.",
   "venue_shift": 0.29,
-  "pace_factor": 0.991,
+  "pace_factor": 0.992,
   "side_factor": 0.995,
   "underdog": false,
   "roster_overlap": 1.0,
@@ -1569,10 +1586,10 @@
   "proj_minutes": 31.2,
   "proj_mean": 8.6,
   "model_prob": 0.8329,
-  "raw_prob": 0.8088,
+  "raw_prob": 0.8089,
   "fair_price": 1.23,
   "implied": 0.8696,
-  "edge": -0.0367,
+  "edge": -0.0366,
   "hit_rate": 0.9474,
   "market_line": 8.5,
   "market_p_over": 0.4990659194021884,
@@ -1589,7 +1606,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910072",
-  "athlete_id": "4871144"
+  "athlete_id": "4871144",
+  "late_checked": "11:41am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.15
+  }
  },
  {
   "why": "Predicted 3.4 assists tonight, needs 2+. This season 3.8 a game over 4 games; last season 3.6 over 79. PHX gives up less to his position than average (-4%). Bookies' line: 3.5.",
@@ -2024,5 +2046,62 @@
   "note": "4.5-point favourite",
   "event_id": "401910075",
   "athlete_id": null
+ },
+ {
+  "why": "Predicted 5.5 rebounds tonight, needs 4+. This season 5.4 a game over 16 games; last season 5.3 over 68. Plays better on the road: 0.3 rebounds more predicted. Bookies' line: 5.5.",
+  "venue_shift": 0.31,
+  "pace_factor": 0.999,
+  "side_factor": 1.007,
+  "underdog": false,
+  "roster_overlap": 0.74,
+  "usual_starter": true,
+  "back_to_back": false,
+  "leg_id": "og_anunoby_rebounds4",
+  "player": "OG Anunoby",
+  "team": "NY",
+  "game": "NY @ CHI",
+  "market": "4+ rebounds",
+  "stat": "rebounds",
+  "line": 4,
+  "hits": 13,
+  "games": 16,
+  "log": "5, 10, 3, 7, 6, 4, 4, 5, 6, 3, 6, 2, 9, 4, 7, 5",
+  "odds": 1.19,
+  "prior_mean": 5.3,
+  "prior_games": 68,
+  "context_label": null,
+  "context_detail": null,
+  "matchup": 1.006,
+  "context_shift": 0.0,
+  "minutes_factor": 1.0,
+  "avg_minutes": 33.9,
+  "proj_minutes": 33.9,
+  "proj_mean": 5.5,
+  "model_prob": 0.8035,
+  "raw_prob": 0.7954,
+  "fair_price": 1.24,
+  "implied": 0.8403,
+  "edge": -0.0369,
+  "hit_rate": 0.8125,
+  "market_line": 5.5,
+  "market_p_over": 0.5,
+  "books": {
+   "neds": 1.2,
+   "tab": 1.19
+  },
+  "best_book": "neds",
+  "open_books": {
+   "neds": 1.2,
+   "tab": 1.19
+  },
+  "best_price": 1.2,
+  "market_source": "AU bookies",
+  "questionable": false,
+  "step_up": false,
+  "note": "",
+  "event_id": "401910071",
+  "athlete_id": "3934719",
+  "late_new": true,
+  "late_checked": "11:41am"
  }
 ]
