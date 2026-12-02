@@ -3,30 +3,30 @@
   "game": "IND @ CLE",
   "tip": "11:00am",
   "start": "2026-12-02T11:00:00+11:00",
-  "favourite": "CLE",
-  "spread": -2.5,
-  "total": 235.5,
-  "fav_win_prob": 0.583,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "MEM @ PHI",
   "tip": "11:00am",
   "start": "2026-12-02T11:00:00+11:00",
-  "favourite": "PHI",
-  "spread": -3.5,
-  "total": 225.5,
-  "fav_win_prob": 0.615,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "ATL @ MIA",
   "tip": "11:30am",
   "start": "2026-12-02T11:30:00+11:00",
   "favourite": "MIA",
-  "spread": -4.5,
+  "spread": -3.5,
   "total": 235.5,
-  "fav_win_prob": 0.646,
+  "fav_win_prob": 0.615,
   "status": "Analysed"
  },
  {
@@ -35,7 +35,7 @@
   "start": "2026-12-02T12:00:00+11:00",
   "favourite": "NY",
   "spread": -8.5,
-  "total": 221.5,
+  "total": 220.5,
   "fav_win_prob": 0.761,
   "status": "Analysed"
  },
@@ -44,9 +44,9 @@
   "tip": "12:30pm",
   "start": "2026-12-02T12:30:00+11:00",
   "favourite": "HOU",
-  "spread": -6.5,
+  "spread": -5.5,
   "total": 214.5,
-  "fav_win_prob": 0.706,
+  "fav_win_prob": 0.677,
   "status": "Analysed"
  },
  {
@@ -75,7 +75,7 @@
   "start": "2026-12-02T15:00:00+11:00",
   "favourite": "POR",
   "spread": -2.5,
-  "total": 217.5,
+  "total": 216.5,
   "fav_win_prob": 0.583,
   "status": "Analysed"
  }

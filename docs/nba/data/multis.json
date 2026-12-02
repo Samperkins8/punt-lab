@@ -4,16 +4,16 @@
   "rank": 1,
   "leg_ids": [
    "josh_giddey_assists4",
-   "miles_bridges_points10",
-   "alperen_sengun_points15",
+   "miles_bridges_threes1",
+   "davion_mitchell_points10",
    "devin_booker_points25"
   ],
-  "legs_text": "Josh Giddey 4+ assists; Miles Bridges 10+ points; Alperen Sengun 15+ points; Devin Booker 25+ points",
-  "est_hit": 0.3138,
-  "break_even": 3.19,
+  "legs_text": "Josh Giddey 4+ assists; Miles Bridges 1+ threes; Davion Mitchell 10+ points; Devin Booker 25+ points",
+  "est_hit": 0.317,
+  "break_even": 3.15,
   "priced_legs": "3 of 4",
   "known_price": 2.68,
-  "fair_multi": 4.01,
+  "fair_multi": null,
   "est_price": 3.02,
   "book_prices": null,
   "best_book": null,
@@ -30,7 +30,7 @@
    "bam_adebayo_points20"
   ],
   "legs_text": "Josh Giddey 4+ assists; Klay Thompson 1+ threes; Bam Adebayo 20+ points",
-  "est_hit": 0.4689,
+  "est_hit": 0.469,
   "break_even": 2.13,
   "priced_legs": "1 of 3",
   "known_price": 1.71,
@@ -51,24 +51,23 @@
    "alperen_sengun_rebounds6",
    "jrue_holiday_points10",
    "kevin_durant_points15",
-   "pascal_siakam_points15",
    "jaden_mcdaniels_rebounds4",
-   "andrew_nembhard_points10"
+   "keyonte_george_points15"
   ],
-  "legs_text": "Brandon Ingram 2+ assists; OG Anunoby 10+ points; Alperen Sengun 6+ rebounds; Jrue Holiday 10+ points; Kevin Durant 15+ points; Pascal Siakam 15+ points; Jaden McDaniels 4+ rebounds; Andrew Nembhard 10+ points",
-  "est_hit": 0.2179,
-  "break_even": 4.59,
-  "priced_legs": "8 of 8",
-  "known_price": 3.45,
-  "fair_multi": 4.82,
-  "est_price": 3.48,
+  "legs_text": "Brandon Ingram 2+ assists; OG Anunoby 10+ points; Alperen Sengun 6+ rebounds; Jrue Holiday 10+ points; Kevin Durant 15+ points; Jaden McDaniels 4+ rebounds; Keyonte George 15+ points",
+  "est_hit": 0.2656,
+  "break_even": 3.77,
+  "priced_legs": "7 of 7",
+  "known_price": 2.85,
+  "fair_multi": 3.86,
+  "est_price": 2.87,
   "book_prices": {
-   "neds": 3.48
+   "neds": 2.87
   },
   "best_book": "neds",
-  "best_book_price": 3.48,
+  "best_book_price": 2.87,
   "verdict": "skip",
-  "value": -0.2417
+  "value": -0.2377
  },
  {
   "multi": "Second pick",
@@ -78,11 +77,11 @@
    "bam_adebayo_points20"
   ],
   "legs_text": "Onyeka Okongwu 10+ points; Bam Adebayo 20+ points",
-  "est_hit": 0.4408,
+  "est_hit": 0.4409,
   "break_even": 2.27,
   "priced_legs": "2 of 2",
   "known_price": 2.1,
-  "fair_multi": 2.38,
+  "fair_multi": 2.39,
   "est_price": 2.15,
   "book_prices": {
    "tab": 2.15,
@@ -91,6 +90,6 @@
   "best_book": "tab",
   "best_book_price": 2.15,
   "verdict": "skip",
-  "value": -0.0523
+  "value": -0.0521
  }
 ]
