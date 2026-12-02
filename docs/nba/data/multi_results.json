@@ -2607,5 +2607,41 @@
   "landed": true,
   "verdict": "marginal",
   "price": 2.16
+ },
+ {
+  "slate_date": "2026-12-02",
+  "multi": "4-leg $3+",
+  "legs": "Josh Giddey 4+ assists; Miles Bridges 1+ threes; Davion Mitchell 10+ points; Devin Booker 25+ points",
+  "est_hit": 0.317,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.02
+ },
+ {
+  "slate_date": "2026-12-02",
+  "multi": "3-leg $2+",
+  "legs": "Josh Giddey 4+ assists; Klay Thompson 1+ threes; Bam Adebayo 20+ points",
+  "est_hit": 0.469,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.21
+ },
+ {
+  "slate_date": "2026-12-02",
+  "multi": "Long multi 8+",
+  "legs": "Brandon Ingram 2+ assists; OG Anunoby 10+ points; Alperen Sengun 6+ rebounds; Jrue Holiday 10+ points; Kevin Durant 15+ points; Jaden McDaniels 4+ rebounds; Keyonte George 15+ points",
+  "est_hit": 0.2656,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.87
+ },
+ {
+  "slate_date": "2026-12-02",
+  "multi": "Second pick",
+  "legs": "Onyeka Okongwu 10+ points; Bam Adebayo 20+ points",
+  "est_hit": 0.4409,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.15
  }
 ]
