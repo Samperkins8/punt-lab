@@ -3,7 +3,7 @@
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on TAB $2.15 (needs $2.27). Note: only 7 legs are 80%+ likely at $1.15+, so the long multi is short.",
  "injuries": "Jock Landale (Out), Asa Newell (Out), Cj Mccollum (Out), Mouhamed Gueye (Out), Henri Veesaar (Out), Leonard Miller (Out), Norman Powell (Out), Caleb Wilson (Out), James Harden (Out), Norchad Omier (Out), Nae'Qwan Tomlin (Out), Evan Mobley (Out) and others",
  "graded": "",
- "next_run": "Late check 11:41am — NY @ CHI, TOR @ HOU: no new outs; 1 new leg worth a look",
+ "next_run": "Late check 2:21pm — MIN @ POR: no new outs",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
@@ -75,12 +75,19 @@
   "WIN_VS_OPPONENT": -0.2
  },
  "rechecked_at": "2026-12-02T11:11:54.641588+11:00",
- "close_fetches": 1,
+ "close_fetches": 2,
  "late_checked": [
+  "MIN @ POR",
   "NY @ CHI",
   "TOR @ HOU"
  ],
  "late_log": [
-  "11:41am NY @ CHI, TOR @ HOU: no new outs; 1 new leg worth a look"
+  "11:41am NY @ CHI, TOR @ HOU: no new outs; 1 new leg worth a look",
+  "2:21pm MIN @ POR: no new outs"
+ ],
+ "final_games": [
+  "ATL @ MIA",
+  "IND @ CLE",
+  "MEM @ PHI"
  ]
 }
