@@ -3,7 +3,7 @@
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.05 (needs $2.21).",
  "injuries": "Jock Landale (Out), Asa Newell (Out), Cj Mccollum (Out), Mouhamed Gueye (Out), Henri Veesaar (Out), Moritz Wagner (Out), Nolan Traore (Out), Dennis Schroder (Out), Kon Knueppel (Out), Tobi Lawal (Out), Marcus Sasser (Out), Tarik Biberovic (Out) and others",
  "graded": "Yesterday: 27 of 39 legs landed; 4-leg $3+ missed, 3-leg $2+ missed, Long multi 8+ landed, Second pick missed.",
- "next_run": "Built 9:25am; re-checked before the first tip",
+ "next_run": "Late check 9:49am — MEM @ DET, DEN @ PHI: no new outs; 1 new leg worth a look",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (5 games, 476 credits left)",
@@ -102,5 +102,13 @@
   "SAME_GAME_OTHER": 0.04,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-03T09:38:00+11:00"
+ "recheck_at": "2026-12-03T09:38:00+11:00",
+ "close_fetches": 1,
+ "late_checked": [
+  "DEN @ PHI",
+  "MEM @ DET"
+ ],
+ "late_log": [
+  "9:49am MEM @ DET, DEN @ PHI: no new outs; 1 new leg worth a look"
+ ]
 }

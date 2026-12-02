@@ -1039,7 +1039,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910076",
-  "athlete_id": "5107199"
+  "athlete_id": "5107199",
+  "late_checked": "9:49am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.2
+  }
  },
  {
   "why": "Predicted 2.8 assists tonight, needs 2+. This season 3.6 a game over 17 games; last season 3.3 over 74. ORL gives up more to his position than average (+5%). Bookies' line: 2.5.",
@@ -1302,7 +1307,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910077",
-  "athlete_id": "5124612"
+  "athlete_id": "5124612",
+  "late_checked": "9:49am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.26
+  }
  },
  {
   "why": "Predicted 26.5 points tonight, needs 25+. This season 25.9 a game over 21 games; last season 25.2 over 78. Plays better on the road: 1.1 points more predicted. Tonight's line is 7 points easier than his team's usual (favourites by 7.5), so they're expected to score more (+2%). MIL gives up more to his position than average (+6%). Expected minutes 32.8 vs his usual 34.5. Bookies' line: 25.5.",
@@ -1463,7 +1473,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910076",
-  "athlete_id": "4903027"
+  "athlete_id": "4903027",
+  "late_checked": "9:49am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.16
+  }
  },
  {
   "why": "Predicted 15.3 points tonight, needs 10+. This season 18.1 a game over 19 games; last season 13.6 over 77. Reid averaged 19.2 in the 10 games without Schroder (18.1 across all 19), so he's predicted 0.7 points more tonight. Plays a bit worse on the road: 0.6 points fewer predicted. Slower game expected (-4% for pace). Tonight's line is 4 points tougher than his team's usual (underdogs by 12.5), so they're expected to score less (-1%). BOS gives up less to his position than average (-7%). Bookies' line: 15.5.",
@@ -2059,5 +2074,62 @@
   "note": "4.5-point favourite",
   "event_id": "401910084",
   "athlete_id": null
+ },
+ {
+  "why": "Predicted 16.4 points tonight, needs 10+. This season 16.0 a game over 21 games; last season 13.6 over 62. Coward averaged 19.2 in the 6 games without Boozer (16.0 across all 21), so he's predicted 1.7 points more tonight. Plays better on the road: 0.7 points more predicted. Slower game expected (-1% for pace). Tonight's line is 7 points tougher than his team's usual (underdogs by 3.5), so they're expected to score less (-3%). Expected minutes 27.9 vs his usual 28.8. Bookies' line: 15.5.",
+  "venue_shift": 0.71,
+  "pace_factor": 0.989,
+  "side_factor": 0.975,
+  "underdog": true,
+  "roster_overlap": 0.72,
+  "usual_starter": true,
+  "back_to_back": true,
+  "leg_id": "cedric_coward_points10",
+  "player": "Cedric Coward",
+  "team": "MEM",
+  "game": "MEM @ DET",
+  "market": "10+ points",
+  "stat": "points",
+  "line": 10,
+  "hits": 19,
+  "games": 21,
+  "log": "7, 17, 16, 17, 10, 10, 23, 10, 3, 15, 14, 23, 18, 20, 19, 23, 16, 14, 22, 16, 24",
+  "odds": 1.15,
+  "prior_mean": 13.6,
+  "prior_games": 62,
+  "context_label": "Cameron Boozer out tonight",
+  "context_detail": "Coward averaged 19.2 in the 6 games without Boozer (16.0 across all 21), so he's predicted 1.7 points more tonight.",
+  "matchup": 0.991,
+  "context_shift": 1.7,
+  "minutes_factor": 0.969,
+  "avg_minutes": 28.8,
+  "proj_minutes": 27.9,
+  "proj_mean": 16.4,
+  "model_prob": 0.8369,
+  "raw_prob": 0.8566,
+  "fair_price": 1.22,
+  "implied": 0.8696,
+  "edge": -0.0326,
+  "hit_rate": 0.9048,
+  "market_line": 15.5,
+  "market_p_over": 0.5093833780160857,
+  "books": {
+   "neds": 1.15,
+   "tab": 1.16
+  },
+  "best_book": "tab",
+  "open_books": {
+   "neds": 1.15,
+   "tab": 1.16
+  },
+  "best_price": 1.16,
+  "market_source": "AU bookies",
+  "questionable": false,
+  "step_up": false,
+  "note": "second night of a back-to-back",
+  "event_id": "401910076",
+  "athlete_id": "4903027",
+  "late_new": true,
+  "late_checked": "9:49am"
  }
 ]
