@@ -212,7 +212,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.18
-  }
+  },
+  "actual": 13.0,
+  "landed": true,
+  "minutes_played": 28,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.8 rebounds tonight, needs 4+. This season 5.8 a game over 19 games; last season 5.7 over 62. Williamson averaged 6.9 in the 11 games without Murray (5.8 across all 19), so he's predicted 0.8 rebounds more tonight. Faster game expected (+1% for pace). Bookies' line: 5.5.",
@@ -497,7 +502,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.2
-  }
+  },
+  "actual": 9.0,
+  "landed": false,
+  "minutes_played": 35,
+  "expected_minutes": 34,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.7 assists tonight, needs 2+. This season 3.1 a game over 14 games; last season 2.0 over 12. MIN gives up less to his position than average (-3%). Expected minutes 23.7 vs his usual 24.4.",
@@ -822,7 +832,12 @@
   "event_id": "401910083",
   "athlete_id": "5142620",
   "late_checked": "11:59am",
-  "late_was": null
+  "late_was": null,
+  "actual": 23.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 37,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.8 assists tonight, needs 2+. This season 3.1 a game over 20 games; last season 3.0 over 67. Slower game expected (-2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 16.5), so they're expected to score more (+1%). Bookies' line: 2.5.",
@@ -938,7 +953,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.2
-  }
+  },
+  "actual": 4.0,
+  "landed": true,
+  "minutes_played": 28,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 31.9 points tonight, needs 25+. This season 31.9 a game over 20 games; last season 31.1 over 68. Gilgeous-Alexander averaged 32.7 in the 17 games without Holmgren (31.9 across all 20), so he's predicted 0.6 points more tonight. Tonight's line is 8 points easier than his team's usual (favourites by 12.5), so they're expected to score more (+3%). Bookies' line: 30.5.",
@@ -1754,7 +1774,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.26
-  }
+  },
+  "actual": 2.0,
+  "landed": false,
+  "minutes_played": 20,
+  "expected_minutes": 23,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.5 rebounds tonight, needs 4+. This season 6.3 a game over 22 games; last season 4.2 over 73. Expected minutes 31.8 vs his usual 33.5. Bookies' line: 5.5.",
@@ -2086,7 +2111,9 @@
   "step_up": false,
   "note": "9.5-point favourite",
   "event_id": "401910083",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 1,
+  "landed": true
  },
  {
   "why": "Minnesota Timberwolves are 4.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 63% chance to win, fair price $1.59. Pays $1.55 at Neds.",
