@@ -154,7 +154,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910084",
-  "athlete_id": "4065778"
+  "athlete_id": "4065778",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 28,
+  "expected_minutes": 24,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 15.0 points tonight, needs 10+. This season 14.2 a game over 20 games; last season 17.2 over 79. Tonight's line is 9 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+3%). SAC gives up more to his position than average (+4%). Expected minutes 28.5 vs his usual 29.4. Bookies' line: 14.5.",
@@ -328,7 +333,9 @@
   "step_up": false,
   "note": "Day-To-Day: Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NB; second night of a back-to-back",
   "event_id": "401910084",
-  "athlete_id": "4066648"
+  "athlete_id": "4066648",
+  "actual": null,
+  "landed": null
  },
  {
   "why": "Predicted 14.4 points tonight, needs 10+. This season 13.8 a game over 20 games; last season 15.2 over 74. Okongwu averaged 13.4 in the 17 games with Johnson (13.8 across all 20), so he's predicted 0.3 points fewer tonight. Plays better at home: 0.8 points more predicted. Faster game expected (+2% for pace). IND gives up less to his position than average (-4%). Expected minutes 29.4 vs his usual 30.9. Bookies' line: 14.5.",
@@ -556,7 +563,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910084",
-  "athlete_id": "4065778"
+  "athlete_id": "4065778",
+  "actual": 3.0,
+  "landed": true,
+  "minutes_played": 28,
+  "expected_minutes": 24,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.9 assists tonight, needs 2+. This season 3.9 a game over 20 games; last season 3.7 over 83. Dunn averaged 3.3 in the 14 games with Strus (3.9 across all 20), so he's predicted 0.5 assists fewer tonight. MIN gives up more to his position than average (+5%). Expected minutes 21.8 vs his usual 25.1.",
@@ -605,7 +617,12 @@
   "step_up": false,
   "note": "came off the bench in his last 2 games; second night of a back-to-back",
   "event_id": "401910084",
-  "athlete_id": "2991139"
+  "athlete_id": "2991139",
+  "actual": 4.0,
+  "landed": true,
+  "minutes_played": 28,
+  "expected_minutes": 22,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 26.3 points tonight, needs 20+. This season 25.9 a game over 21 games; last season 25.2 over 78. Plays better on the road: 1.1 points more predicted. Tonight's line is 5 points easier than his team's usual (favourites by 5.5), so they're expected to score more (+2%). MIL gives up more to his position than average (+6%). Expected minutes 32.8 vs his usual 34.5. Bookies' line: 25.5.",
@@ -1832,7 +1849,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910084",
-  "athlete_id": "4431671"
+  "athlete_id": "4431671",
+  "actual": 12.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 15.1 points tonight, needs 10+. This season 13.7 a game over 21 games; last season 12.2 over 36. Kuminga averaged 17.7 in the 3 games without Ball (13.7 across all 21), so he's predicted 1.5 points more tonight. Expected minutes 29.9 vs his usual 31.5. Bookies' line: 15.5.",
@@ -1885,7 +1907,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910084",
-  "athlete_id": "4433247"
+  "athlete_id": "4433247",
+  "actual": 16.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "New York Knicks are 5.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 70% chance to win, fair price $1.43. Pays $1.35 at TAB.",
@@ -2168,6 +2195,8 @@
   "step_up": false,
   "note": "4.5-point favourite",
   "event_id": "401910084",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 1,
+  "landed": true
  }
 ]
