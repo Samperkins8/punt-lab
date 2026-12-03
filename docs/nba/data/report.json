@@ -3,7 +3,7 @@
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.05 (needs $2.21).",
  "injuries": "Asa Newell (Out), Cj Mccollum (Out), Mouhamed Gueye (Out), Henri Veesaar (Out), Moritz Wagner (Out), Nolan Traore (Out), Dennis Schroder (Out), Kon Knueppel (Out), Caleb Martin (Out), Tobi Lawal (Out), Marcus Sasser (Out), Tarik Biberovic (Out) and others",
  "graded": "",
- "next_run": "Re-checked 11:31am: 1 multi(s) changed: Long multi 8+",
+ "next_run": "Late check 11:59am — SAC @ PHX: no new outs",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
@@ -97,10 +97,12 @@
  "rechecked_at": "2026-12-03T11:31:31.498961+11:00",
  "late_checked": [
   "DEN @ PHI",
-  "MEM @ DET"
+  "MEM @ DET",
+  "SAC @ PHX"
  ],
  "late_log": [
-  "9:49am MEM @ DET, DEN @ PHI: no new outs; 1 new leg worth a look"
+  "9:49am MEM @ DET, DEN @ PHI: no new outs; 1 new leg worth a look",
+  "11:59am SAC @ PHX: no new outs"
  ],
- "close_fetches": 1
+ "close_fetches": 2
 }
