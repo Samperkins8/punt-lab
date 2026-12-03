@@ -104,5 +104,16 @@
   "9:49am MEM @ DET, DEN @ PHI: no new outs; 1 new leg worth a look",
   "11:59am SAC @ PHX: no new outs"
  ],
- "close_fetches": 2
+ "close_fetches": 2,
+ "final_games": [
+  "BKN @ OKC",
+  "CHA @ BOS",
+  "DEN @ PHI",
+  "IND @ ATL",
+  "LAL @ NO",
+  "MEM @ DET",
+  "NY @ MIL",
+  "ORL @ DAL",
+  "TOR @ SA"
+ ]
 }
