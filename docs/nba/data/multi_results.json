@@ -2643,5 +2643,41 @@
   "landed": false,
   "verdict": "skip",
   "price": 2.15
+ },
+ {
+  "slate_date": "2026-12-03",
+  "multi": "4-leg $3+",
+  "legs": "Miles Bridges 10+ points; De'Andre Hunter 10+ points; Shai Gilgeous-Alexander 25+ points; Jalen Brunson 25+ points",
+  "est_hit": 0.2999,
+  "landed": false,
+  "verdict": "skip",
+  "price": 3.01
+ },
+ {
+  "slate_date": "2026-12-03",
+  "multi": "3-leg $2+",
+  "legs": "Desmond Bane 1+ threes; P.J. Washington 10+ points; Jalen Brunson 25+ points",
+  "est_hit": 0.4397,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.05
+ },
+ {
+  "slate_date": "2026-12-03",
+  "multi": "Long multi 8+",
+  "legs": "Desmond Bane 1+ threes; Jonathan Kuminga 10+ points; Naz Reid 10+ points; Franz Wagner 4+ rebounds; Jaden McDaniels 4+ rebounds; Julius Randle 4+ rebounds; Oso Ighodaro 4+ rebounds; Miles Bridges 10+ points",
+  "est_hit": 0.2162,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.67
+ },
+ {
+  "slate_date": "2026-12-03",
+  "multi": "Second pick",
+  "legs": "Andrew Nembhard 10+ points; Nickeil Alexander-Walker 20+ points",
+  "est_hit": 0.4528,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.05
  }
 ]

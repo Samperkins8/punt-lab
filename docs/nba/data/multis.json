@@ -3,97 +3,73 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "miles_bridges_points10",
-   "de'andre_hunter_points10",
-   "shai_gilgeous-alexander_points25",
-   "jalen_brunson_points25"
+   "por_win",
+   "bam_adebayo_points15",
+   "giannis_antetokounmpo_points25",
+   "ja_morant_points15"
   ],
-  "legs_text": "Miles Bridges 10+ points; De'Andre Hunter 10+ points; Shai Gilgeous-Alexander 25+ points; Jalen Brunson 25+ points",
-  "est_hit": 0.2999,
-  "break_even": 3.33,
+  "legs_text": "Portland Trail Blazers Portland Trail Blazers to win; Bam Adebayo 15+ points; Giannis Antetokounmpo 25+ points; Ja Morant 15+ points",
+  "est_hit": 0.3145,
+  "break_even": 3.18,
   "priced_legs": "4 of 4",
-  "known_price": 2.73,
+  "known_price": 2.72,
   "fair_multi": 4.12,
-  "est_price": 3.01,
+  "est_price": 3.03,
   "book_prices": {
-   "neds": 3.01
+   "neds": 3.03,
+   "tab": 2.41
   },
   "best_book": "neds",
-  "best_book_price": 3.01,
+  "best_book_price": 3.03,
   "verdict": "skip",
-  "value": -0.0973,
-  "landed": false
+  "value": -0.0471
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "desmond_bane_threes1",
-   "pj_washington_points10",
-   "jalen_brunson_points25"
+   "mia_win",
+   "por_win",
+   "matas_buzelis_points15"
   ],
-  "legs_text": "Desmond Bane 1+ threes; P.J. Washington 10+ points; Jalen Brunson 25+ points",
-  "est_hit": 0.4397,
-  "break_even": 2.27,
-  "priced_legs": "1 of 3",
-  "known_price": 1.58,
-  "fair_multi": null,
-  "est_price": 2.05,
-  "book_prices": null,
-  "best_book": null,
-  "best_book_price": null,
-  "verdict": "check",
-  "value": null,
-  "landed": false
- },
- {
-  "multi": "Long multi 8+",
-  "rank": 3,
-  "leg_ids": [
-   "desmond_bane_threes1",
-   "jonathan_kuminga_points10",
-   "naz_reid_points10",
-   "franz_wagner_rebounds4",
-   "jaden_mcdaniels_rebounds4",
-   "julius_randle_rebounds4",
-   "oso_ighodaro_rebounds4",
-   "miles_bridges_points10"
-  ],
-  "legs_text": "Desmond Bane 1+ threes; Jonathan Kuminga 10+ points; Naz Reid 10+ points; Franz Wagner 4+ rebounds; Jaden McDaniels 4+ rebounds; Julius Randle 4+ rebounds; Oso Ighodaro 4+ rebounds; Miles Bridges 10+ points",
-  "est_hit": 0.2162,
-  "break_even": 4.63,
-  "priced_legs": "7 of 8",
-  "known_price": 3.16,
-  "fair_multi": 5.08,
-  "est_price": 3.67,
-  "book_prices": null,
-  "best_book": null,
-  "best_book_price": null,
-  "verdict": "check",
-  "value": null,
-  "landed": false
+  "legs_text": "Miami Heat Miami Heat to win; Portland Trail Blazers Portland Trail Blazers to win; Matas Buzelis 15+ points",
+  "est_hit": 0.4685,
+  "break_even": 2.13,
+  "priced_legs": "3 of 3",
+  "known_price": 1.95,
+  "fair_multi": 2.18,
+  "est_price": 2.02,
+  "book_prices": {
+   "neds": 2.02,
+   "tab": 1.88
+  },
+  "best_book": "neds",
+  "best_book_price": 2.02,
+  "verdict": "skip",
+  "value": -0.0536
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "andrew_nembhard_points10",
-   "nickeil_alexander-walker_points20"
+   "davion_mitchell_points10",
+   "ace_bailey_points10",
+   "jrue_holiday_points10"
   ],
-  "legs_text": "Andrew Nembhard 10+ points; Nickeil Alexander-Walker 20+ points",
-  "est_hit": 0.4528,
-  "break_even": 2.21,
-  "priced_legs": "2 of 2",
-  "known_price": 2.05,
-  "fair_multi": 2.16,
-  "est_price": 2.05,
+  "legs_text": "Davion Mitchell 10+ points; Ace Bailey 10+ points; Jrue Holiday 10+ points",
+  "est_hit": 0.4544,
+  "break_even": 2.2,
+  "priced_legs": "3 of 3",
+  "known_price": 2.0,
+  "fair_multi": 2.03,
+  "est_price": 2.1,
   "book_prices": {
-   "neds": 2.05
+   "tab": 2.1,
+   "neds": 1.91
   },
-  "best_book": "neds",
-  "best_book_price": 2.05,
+  "best_book": "tab",
+  "best_book_price": 2.1,
   "verdict": "skip",
-  "value": -0.0718,
-  "landed": false
+  "value": -0.0458
  }
 ]

@@ -1,1576 +1,461 @@
 [
  {
-  "leg_id": "desmond_bane_threes1",
-  "player": "Desmond Bane",
-  "team": "ORL",
-  "game": "ORL @ DAL",
+  "leg_id": "klay_thompson_threes1",
+  "player": "Klay Thompson",
+  "team": "MIA",
+  "game": "WSH @ MIA",
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.8797,
+  "model_prob": 0.8776,
   "books": null,
   "best_price": null,
-  "fair_price": 1.26,
+  "fair_price": 1.25,
   "questionable": false,
-  "hits": 18,
-  "games": 18
+  "hits": 19,
+  "games": 19
  },
  {
-  "leg_id": "jaden_mcdaniels_assists2",
-  "player": "Jaden McDaniels",
-  "team": "MIN",
-  "game": "MIN @ LAC",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.8311,
-  "books": {
-   "neds": 1.16
-  },
-  "best_price": 1.16,
-  "fair_price": 1.09,
-  "questionable": false,
-  "hits": 20,
-  "games": 22
- },
- {
-  "leg_id": "jonathan_kuminga_points10",
-  "player": "Jonathan Kuminga",
-  "team": "MIN",
-  "game": "MIN @ LAC",
+  "leg_id": "kyshawn_george_points10",
+  "player": "Kyshawn George",
+  "team": "WSH",
+  "game": "WSH @ MIA",
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.8282,
+  "model_prob": 0.8252,
   "books": {
-   "neds": 1.16
+   "neds": 1.16,
+   "tab": 1.16
   },
   "best_price": 1.16,
-  "fair_price": 1.17,
+  "fair_price": 1.21,
   "questionable": false,
-  "hits": 17,
+  "hits": 20,
   "games": 21
  },
  {
-  "leg_id": "naz_reid_points10",
-  "player": "Naz Reid",
-  "team": "CHA",
-  "game": "CHA @ BOS",
+  "leg_id": "jarrett_allen_points10",
+  "player": "Jarrett Allen",
+  "team": "CLE",
+  "game": "CLE @ CHI",
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.8268,
+  "model_prob": 0.8164,
   "books": {
-   "neds": 1.16
+   "neds": 1.17,
+   "tab": 1.17
   },
-  "best_price": 1.16,
-  "fair_price": 1.19,
-  "questionable": false,
-  "hits": 18,
-  "games": 19
- },
- {
-  "leg_id": "pj_washington_points10",
-  "player": "P.J. Washington",
-  "team": "DAL",
-  "game": "ORL @ DAL",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.8246,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 14,
-  "games": 18
- },
- {
-  "leg_id": "jalen_johnson_points15",
-  "player": "Jalen Johnson",
-  "team": "ATL",
-  "game": "IND @ ATL",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.8215,
-  "books": {
-   "neds": 1.15
-  },
-  "best_price": 1.15,
-  "fair_price": 1.23,
-  "questionable": false,
-  "hits": 13,
-  "games": 17
- },
- {
-  "leg_id": "franz_wagner_rebounds4",
-  "player": "Franz Wagner",
-  "team": "ORL",
-  "game": "ORL @ DAL",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.8199,
-  "books": {
-   "neds": 1.18
-  },
-  "best_price": 1.18,
-  "fair_price": 1.27,
-  "questionable": false,
-  "hits": 18,
-  "games": 19
- },
- {
-  "leg_id": "max_strus_threes1",
-  "player": "Max Strus",
-  "team": "LAC",
-  "game": "MIN @ LAC",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.8183,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 12,
-  "games": 14
- },
- {
-  "leg_id": "darius_garland_points15",
-  "player": "Darius Garland",
-  "team": "LAC",
-  "game": "MIN @ LAC",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.8145,
-  "books": {
-   "neds": 1.16
-  },
-  "best_price": 1.16,
-  "fair_price": 1.22,
-  "questionable": false,
-  "hits": 16,
-  "games": 20
- },
- {
-  "leg_id": "jaden_mcdaniels_rebounds4",
-  "player": "Jaden McDaniels",
-  "team": "MIN",
-  "game": "MIN @ LAC",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.8129,
-  "books": {
-   "neds": 1.19
-  },
-  "best_price": 1.19,
-  "fair_price": 1.2,
-  "questionable": false,
-  "hits": 20,
-  "games": 22
- },
- {
-  "leg_id": "julius_randle_rebounds4",
-  "player": "Julius Randle",
-  "team": "BKN",
-  "game": "BKN @ OKC",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.8115,
-  "books": {
-   "neds": 1.18
-  },
-  "best_price": 1.18,
-  "fair_price": 1.26,
-  "questionable": false,
-  "hits": 18,
-  "games": 20
- },
- {
-  "leg_id": "oso_ighodaro_rebounds4",
-  "player": "Oso Ighodaro",
-  "team": "PHX",
-  "game": "SAC @ PHX",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.8072,
-  "books": {
-   "neds": 1.18
-  },
-  "best_price": 1.18,
-  "fair_price": 1.23,
+  "best_price": 1.17,
+  "fair_price": 1.18,
   "questionable": false,
   "hits": 13,
   "games": 18
  },
  {
-  "leg_id": "miles_bridges_points10",
-  "player": "Miles Bridges",
-  "team": "PHX",
-  "game": "SAC @ PHX",
+  "leg_id": "jalen_smith_points10",
+  "player": "Jalen Smith",
+  "team": "CHI",
+  "game": "CLE @ CHI",
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.8016,
+  "model_prob": 0.8091,
   "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.24,
-  "questionable": false,
-  "hits": 16,
-  "games": 20
- },
- {
-  "leg_id": "zion_williamson_rebounds4",
-  "player": "Zion Williamson",
-  "team": "NO",
-  "game": "LAL @ NO",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.7975,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.29,
-  "questionable": false,
-  "hits": 17,
-  "games": 19
- },
- {
-  "leg_id": "rui_hachimura_points10",
-  "player": "Rui Hachimura",
-  "team": "LAC",
-  "game": "MIN @ LAC",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7941,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.19,
-  "questionable": true,
-  "hits": 15,
-  "games": 18
- },
- {
-  "leg_id": "onyeka_okongwu_points10",
-  "player": "Onyeka Okongwu",
-  "team": "ATL",
-  "game": "IND @ ATL",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.794,
-  "books": {
-   "neds": 1.2
+   "neds": 1.17,
+   "tab": 1.2
   },
   "best_price": 1.2,
   "fair_price": 1.25,
   "questionable": false,
-  "hits": 15,
-  "games": 20
- },
- {
-  "leg_id": "nickeil_alexander-walker_points15",
-  "player": "Nickeil Alexander-Walker",
-  "team": "ATL",
-  "game": "IND @ ATL",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.792,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.27,
-  "questionable": false,
-  "hits": 17,
-  "games": 20
- },
- {
-  "leg_id": "de'andre_hunter_points10",
-  "player": "De'Andre Hunter",
-  "team": "SAC",
-  "game": "SAC @ PHX",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7915,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.28,
-  "questionable": false,
-  "hits": 11,
-  "games": 18
- },
- {
-  "leg_id": "max_strus_assists2",
-  "player": "Max Strus",
-  "team": "LAC",
-  "game": "MIN @ LAC",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7903,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 12,
-  "games": 14
- },
- {
-  "leg_id": "kris_dunn_assists2",
-  "player": "Kris Dunn",
-  "team": "LAC",
-  "game": "MIN @ LAC",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7875,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 17,
-  "games": 20
- },
- {
-  "leg_id": "jalen_brunson_points20",
-  "player": "Jalen Brunson",
-  "team": "NY",
-  "game": "NY @ MIL",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.7857,
-  "books": {
-   "neds": 1.22,
-   "tab": 1.19
-  },
-  "best_price": 1.22,
-  "fair_price": 1.35,
-  "questionable": false,
-  "hits": 18,
-  "games": 21
- },
- {
-  "leg_id": "andrew_nembhard_points10",
-  "player": "Andrew Nembhard",
-  "team": "IND",
-  "game": "IND @ ATL",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7853,
-  "books": {
-   "neds": 1.22
-  },
-  "best_price": 1.22,
-  "fair_price": 1.19,
-  "questionable": false,
-  "hits": 14,
-  "games": 17
- },
- {
-  "leg_id": "de'aaron_fox_points10",
-  "player": "De'Aaron Fox",
-  "team": "SA",
-  "game": "TOR @ SA",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7827,
-  "books": {
-   "neds": 1.22
-  },
-  "best_price": 1.22,
-  "fair_price": 1.2,
-  "questionable": false,
   "hits": 13,
-  "games": 19
- },
- {
-  "leg_id": "darius_acuff_jr_points20",
-  "player": "Darius Acuff Jr.",
-  "team": "SAC",
-  "game": "SAC @ PHX",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.7824,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 15,
-  "games": 20
- },
- {
-  "leg_id": "victor_wembanyama_assists2",
-  "player": "Victor Wembanyama",
-  "team": "SA",
-  "game": "TOR @ SA",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7812,
-  "books": {
-   "neds": 1.22
-  },
-  "best_price": 1.22,
-  "fair_price": 1.26,
-  "questionable": false,
-  "hits": 18,
-  "games": 20
- },
- {
-  "leg_id": "miles_bridges_assists2",
-  "player": "Miles Bridges",
-  "team": "PHX",
-  "game": "SAC @ PHX",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7794,
-  "books": {
-   "neds": 1.22
-  },
-  "best_price": 1.22,
-  "fair_price": 1.3,
-  "questionable": false,
-  "hits": 16,
-  "games": 20
- },
- {
-  "leg_id": "shai_gilgeous-alexander_points25",
-  "player": "Shai Gilgeous-Alexander",
-  "team": "OKC",
-  "game": "BKN @ OKC",
-  "stat": "points",
-  "line": 25,
-  "market": "25+ points",
-  "model_prob": 0.7774,
-  "books": {
-   "neds": 1.25,
-   "tab": 1.15
-  },
-  "best_price": 1.25,
-  "fair_price": 1.43,
-  "questionable": false,
-  "hits": 18,
-  "games": 20
- },
- {
-  "leg_id": "naji_marshall_assists2",
-  "player": "Naji Marshall",
-  "team": "DAL",
-  "game": "ORL @ DAL",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7743,
-  "books": {
-   "neds": 1.22
-  },
-  "best_price": 1.22,
-  "fair_price": 1.29,
-  "questionable": false,
-  "hits": 15,
   "games": 17
  },
  {
-  "leg_id": "pj_washington_rebounds4",
-  "player": "P.J. Washington",
-  "team": "DAL",
-  "game": "ORL @ DAL",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.7741,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 16,
-  "games": 18
- },
- {
-  "leg_id": "mikal_bridges_assists2",
-  "player": "Mikal Bridges",
-  "team": "NY",
-  "game": "NY @ MIL",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.774,
+  "leg_id": "mia_win",
+  "player": "Miami Heat",
+  "team": "MIA",
+  "game": "WSH @ MIA",
+  "stat": "win",
+  "line": 1,
+  "market": "Miami Heat to win",
+  "model_prob": 0.7935,
   "books": {
-   "neds": 1.22,
-   "tab": 1.25
-  },
-  "best_price": 1.25,
-  "fair_price": 1.27,
-  "questionable": false,
-  "hits": 14,
-  "games": 21
- },
- {
-  "leg_id": "jaime_jaquez_jr_assists2",
-  "player": "Jaime Jaquez Jr.",
-  "team": "MIL",
-  "game": "NY @ MIL",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7731,
-  "books": {
+   "tab": 1.22,
    "neds": 1.24
   },
   "best_price": 1.24,
-  "fair_price": 1.31,
+  "fair_price": 1.26,
   "questionable": false,
-  "hits": 18,
-  "games": 20
+  "hits": 0,
+  "games": 0
  },
  {
-  "leg_id": "saddiq_bey_points10",
-  "player": "Saddiq Bey",
-  "team": "NO",
-  "game": "LAL @ NO",
+  "leg_id": "por_win",
+  "player": "Portland Trail Blazers",
+  "team": "POR",
+  "game": "UTAH @ POR",
+  "stat": "win",
+  "line": 1,
+  "market": "Portland Trail Blazers to win",
+  "model_prob": 0.7827,
+  "books": {
+   "tab": 1.24,
+   "neds": 1.25
+  },
+  "best_price": 1.25,
+  "fair_price": 1.28,
+  "questionable": false,
+  "hits": 0,
+  "games": 0
+ },
+ {
+  "leg_id": "davion_mitchell_points10",
+  "player": "Davion Mitchell",
+  "team": "MIA",
+  "game": "WSH @ MIA",
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7731,
+  "model_prob": 0.7754,
+  "books": {
+   "neds": 1.24,
+   "tab": 1.26
+  },
+  "best_price": 1.26,
+  "fair_price": 1.25,
+  "questionable": false,
+  "hits": 20,
+  "games": 20
+ },
+ {
+  "leg_id": "ace_bailey_points10",
+  "player": "Ace Bailey",
+  "team": "UTAH",
+  "game": "UTAH @ POR",
+  "stat": "points",
+  "line": 10,
+  "market": "10+ points",
+  "model_prob": 0.7676,
   "books": {
    "neds": 1.22,
    "tab": 1.28
   },
   "best_price": 1.28,
-  "fair_price": 1.34,
+  "fair_price": 1.26,
   "questionable": false,
-  "hits": 17,
+  "hits": 14,
   "games": 22
  },
  {
-  "leg_id": "jayson_tatum_points20",
-  "player": "Jayson Tatum",
-  "team": "BOS",
-  "game": "CHA @ BOS",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.7694,
-  "books": {
-   "neds": 1.24
-  },
-  "best_price": 1.24,
-  "fair_price": 1.38,
-  "questionable": false,
-  "hits": 17,
-  "games": 19
- },
- {
-  "leg_id": "grayson_allen_assists2",
-  "player": "Grayson Allen",
-  "team": "CHA",
-  "game": "CHA @ BOS",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7651,
-  "books": {
-   "neds": 1.25
-  },
-  "best_price": 1.25,
-  "fair_price": 1.33,
-  "questionable": false,
-  "hits": 13,
-  "games": 15
- },
- {
-  "leg_id": "brandon_miller_assists2",
-  "player": "Brandon Miller",
-  "team": "CHA",
-  "game": "CHA @ BOS",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7636,
-  "books": {
-   "neds": 1.25
-  },
-  "best_price": 1.25,
-  "fair_price": 1.31,
-  "questionable": false,
-  "hits": 11,
-  "games": 17
- },
- {
-  "leg_id": "wendell_carter_jr_rebounds6",
-  "player": "Wendell Carter Jr.",
-  "team": "ORL",
-  "game": "ORL @ DAL",
-  "stat": "rebounds",
-  "line": 6,
-  "market": "6+ rebounds",
-  "model_prob": 0.7615,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.22,
-  "questionable": false,
-  "hits": 18,
-  "games": 19
- },
- {
-  "leg_id": "sion_james_assists2",
-  "player": "Sion James",
-  "team": "CHA",
-  "game": "CHA @ BOS",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.761,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 14,
-  "games": 19
- },
- {
-  "leg_id": "trey_murphy_iii_assists2",
-  "player": "Trey Murphy III",
-  "team": "NO",
-  "game": "LAL @ NO",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7598,
-  "books": {
-   "neds": 1.26
-  },
-  "best_price": 1.26,
-  "fair_price": 1.32,
-  "questionable": false,
-  "hits": 10,
-  "games": 13
- },
- {
-  "leg_id": "michael_porter_jr_points15",
-  "player": "Michael Porter Jr.",
-  "team": "BKN",
-  "game": "BKN @ OKC",
+  "leg_id": "bam_adebayo_points15",
+  "player": "Bam Adebayo",
+  "team": "MIA",
+  "game": "WSH @ MIA",
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7597,
+  "model_prob": 0.7654,
   "books": {
-   "neds": 1.26
+   "neds": 1.3,
+   "tab": 1.17
   },
-  "best_price": 1.26,
-  "fair_price": 1.36,
-  "questionable": false,
-  "hits": 14,
-  "games": 19
- },
- {
-  "leg_id": "devin_booker_assists4",
-  "player": "Devin Booker",
-  "team": "PHX",
-  "game": "SAC @ PHX",
-  "stat": "assists",
-  "line": 4,
-  "market": "4+ assists",
-  "model_prob": 0.7594,
-  "books": {
-   "neds": 1.22
-  },
-  "best_price": 1.22,
-  "fair_price": 1.27,
+  "best_price": 1.3,
+  "fair_price": 1.45,
   "questionable": false,
   "hits": 15,
   "games": 20
  },
  {
-  "leg_id": "phx_win",
-  "player": "Phoenix Suns",
-  "team": "PHX",
-  "game": "SAC @ PHX",
-  "stat": "win",
-  "line": 1,
-  "market": "Phoenix Suns to win",
-  "model_prob": 0.7588,
-  "books": {
-   "tab": 1.28,
-   "neds": 1.3
-  },
-  "best_price": 1.3,
-  "fair_price": 1.32,
-  "questionable": false,
-  "hits": 0,
-  "games": 0
- },
- {
-  "leg_id": "matisse_thybulle_threes1",
-  "player": "Matisse Thybulle",
-  "team": "LAL",
-  "game": "LAL @ NO",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7572,
-  "books": {
-   "neds": 1.3
-  },
-  "best_price": 1.3,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 17,
-  "games": 21
- },
- {
-  "leg_id": "nickeil_alexander-walker_assists2",
-  "player": "Nickeil Alexander-Walker",
-  "team": "ATL",
-  "game": "IND @ ATL",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7567,
-  "books": {
-   "neds": 1.26
-  },
-  "best_price": 1.26,
-  "fair_price": 1.29,
-  "questionable": false,
-  "hits": 15,
-  "games": 20
- },
- {
-  "leg_id": "julius_randle_points15",
-  "player": "Julius Randle",
-  "team": "BKN",
-  "game": "BKN @ OKC",
+  "leg_id": "matas_buzelis_points15",
+  "player": "Matas Buzelis",
+  "team": "CHI",
+  "game": "CLE @ CHI",
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7556,
+  "model_prob": 0.7543,
   "books": {
    "neds": 1.3,
    "tab": 1.24
   },
   "best_price": 1.3,
-  "fair_price": 1.44,
-  "questionable": false,
-  "hits": 18,
-  "games": 20
- },
- {
-  "leg_id": "jared_mccain_points10",
-  "player": "Jared McCain",
-  "team": "OKC",
-  "game": "BKN @ OKC",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7548,
-  "books": {
-   "neds": 1.26,
-   "tab": 1.3
-  },
-  "best_price": 1.3,
-  "fair_price": 1.34,
-  "questionable": false,
-  "hits": 15,
-  "games": 21
- },
- {
-  "leg_id": "domantas_sabonis_points10",
-  "player": "Domantas Sabonis",
-  "team": "SAC",
-  "game": "SAC @ PHX",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7516,
-  "books": {
-   "neds": 1.28
-  },
-  "best_price": 1.28,
-  "fair_price": 1.36,
-  "questionable": false,
-  "hits": 14,
-  "games": 19
- },
- {
-  "leg_id": "payton_pritchard_points10",
-  "player": "Payton Pritchard",
-  "team": "BOS",
-  "game": "CHA @ BOS",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7503,
-  "books": {
-   "neds": 1.28
-  },
-  "best_price": 1.28,
-  "fair_price": 1.38,
-  "questionable": false,
-  "hits": 14,
-  "games": 21
- },
- {
-  "leg_id": "kelly_oubre_jr_threes1",
-  "player": "Kelly Oubre Jr.",
-  "team": "IND",
-  "game": "IND @ ATL",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.748,
-  "books": {
-   "neds": 1.28
-  },
-  "best_price": 1.28,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 14,
-  "games": 19
- },
- {
-  "leg_id": "cooper_flagg_points20",
-  "player": "Cooper Flagg",
-  "team": "DAL",
-  "game": "ORL @ DAL",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.7473,
-  "books": {
-   "neds": 1.28
-  },
-  "best_price": 1.28,
-  "fair_price": 1.46,
-  "questionable": false,
-  "hits": 12,
-  "games": 19
- },
- {
-  "leg_id": "kelly_oubre_jr_points10",
-  "player": "Kelly Oubre Jr.",
-  "team": "IND",
-  "game": "IND @ ATL",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7449,
-  "books": {
-   "neds": 1.3
-  },
-  "best_price": 1.3,
-  "fair_price": 1.36,
-  "questionable": false,
-  "hits": 14,
-  "games": 19
- },
- {
-  "leg_id": "lal_win",
-  "player": "Los Angeles Lakers",
-  "team": "LAL",
-  "game": "LAL @ NO",
-  "stat": "win",
-  "line": 1,
-  "market": "Los Angeles Lakers to win",
-  "model_prob": 0.74,
-  "books": {
-   "tab": 1.32,
-   "neds": 1.32
-  },
-  "best_price": 1.32,
   "fair_price": 1.35,
   "questionable": false,
-  "hits": 0,
-  "games": 0
- },
- {
-  "leg_id": "mikel_brown_jr_points10",
-  "player": "Mikel Brown Jr.",
-  "team": "BKN",
-  "game": "BKN @ OKC",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7381,
-  "books": {
-   "tab": 1.34,
-   "neds": 1.28
-  },
-  "best_price": 1.34,
-  "fair_price": 1.34,
-  "questionable": false,
-  "hits": 9,
-  "games": 16
- },
- {
-  "leg_id": "pascal_siakam_threes1",
-  "player": "Pascal Siakam",
-  "team": "IND",
-  "game": "IND @ ATL",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7368,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.36,
-  "questionable": false,
-  "hits": 15,
+  "hits": 12,
   "games": 20
  },
  {
-  "leg_id": "cooper_flagg_threes1",
-  "player": "Cooper Flagg",
-  "team": "DAL",
-  "game": "ORL @ DAL",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7361,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.45,
-  "questionable": false,
-  "hits": 15,
-  "games": 19
- },
- {
-  "leg_id": "ayo_dosunmu_points15",
-  "player": "Ayo Dosunmu",
-  "team": "MIN",
-  "game": "MIN @ LAC",
+  "leg_id": "jrue_holiday_points10",
+  "player": "Jrue Holiday",
+  "team": "POR",
+  "game": "UTAH @ POR",
   "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.7319,
-  "books": {
-   "neds": 1.3
-  },
-  "best_price": 1.3,
-  "fair_price": 1.41,
-  "questionable": false,
-  "hits": 16,
-  "games": 22
- },
- {
-  "leg_id": "ryan_rollins_assists4",
-  "player": "Ryan Rollins",
-  "team": "MIL",
-  "game": "NY @ MIL",
-  "stat": "assists",
-  "line": 4,
-  "market": "4+ assists",
-  "model_prob": 0.7272,
+  "line": 10,
+  "market": "10+ points",
+  "model_prob": 0.754,
   "books": {
    "neds": 1.26,
    "tab": 1.3
   },
   "best_price": 1.3,
-  "fair_price": 1.31,
+  "fair_price": 1.29,
   "questionable": false,
-  "hits": 12,
-  "games": 20
+  "hits": 18,
+  "games": 21
  },
  {
-  "leg_id": "og_anunoby_rebounds4",
-  "player": "OG Anunoby",
-  "team": "NY",
-  "game": "NY @ MIL",
+  "leg_id": "klay_thompson_points10",
+  "player": "Klay Thompson",
+  "team": "MIA",
+  "game": "WSH @ MIA",
+  "stat": "points",
+  "line": 10,
+  "market": "10+ points",
+  "model_prob": 0.7399,
+  "books": {
+   "neds": 1.28,
+   "tab": 1.32
+  },
+  "best_price": 1.32,
+  "fair_price": 1.37,
+  "questionable": false,
+  "hits": 13,
+  "games": 19
+ },
+ {
+  "leg_id": "ja_morant_threes1",
+  "player": "Ja Morant",
+  "team": "POR",
+  "game": "UTAH @ POR",
+  "stat": "threes",
+  "line": 1,
+  "market": "1+ threes",
+  "model_prob": 0.7374,
+  "books": {
+   "neds": 1.26,
+   "tab": 1.27
+  },
+  "best_price": 1.27,
+  "fair_price": 1.34,
+  "questionable": false,
+  "hits": 6,
+  "games": 6
+ },
+ {
+  "leg_id": "alex_sarr_rebounds4",
+  "player": "Alex Sarr",
+  "team": "WSH",
+  "game": "WSH @ MIA",
   "stat": "rebounds",
   "line": 4,
   "market": "4+ rebounds",
-  "model_prob": 0.7225,
+  "model_prob": 0.7351,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 16,
+  "games": 20
+ },
+ {
+  "leg_id": "peyton_watson_threes1",
+  "player": "Peyton Watson",
+  "team": "CLE",
+  "game": "CLE @ CHI",
+  "stat": "threes",
+  "line": 1,
+  "market": "1+ threes",
+  "model_prob": 0.7347,
   "books": {
-   "neds": 1.28
+   "neds": 1.28,
+   "tab": 1.3
   },
-  "best_price": 1.28,
-  "fair_price": 1.3,
+  "best_price": 1.3,
+  "fair_price": 1.34,
   "questionable": false,
   "hits": 13,
   "games": 17
  },
  {
-  "leg_id": "jonathan_kuminga_threes1",
-  "player": "Jonathan Kuminga",
-  "team": "MIN",
-  "game": "MIN @ LAC",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7223,
-  "books": {
-   "neds": 1.26
-  },
-  "best_price": 1.26,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 17,
-  "games": 21
- },
- {
-  "leg_id": "anthony_black_threes1",
-  "player": "Anthony Black",
-  "team": "ORL",
-  "game": "ORL @ DAL",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7215,
-  "books": {
-   "neds": 1.35
-  },
-  "best_price": 1.35,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 12,
-  "games": 15
- },
- {
-  "leg_id": "isaiah_hartenstein_rebounds8",
-  "player": "Isaiah Hartenstein",
-  "team": "OKC",
-  "game": "BKN @ OKC",
-  "stat": "rebounds",
-  "line": 8,
-  "market": "8+ rebounds",
-  "model_prob": 0.7213,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.38,
-  "questionable": false,
-  "hits": 17,
-  "games": 21
- },
- {
-  "leg_id": "jakob_poeltl_rebounds6",
-  "player": "Jakob Poeltl",
-  "team": "TOR",
-  "game": "TOR @ SA",
-  "stat": "rebounds",
-  "line": 6,
-  "market": "6+ rebounds",
-  "model_prob": 0.7199,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.21,
-  "questionable": false,
-  "hits": 13,
-  "games": 18
- },
- {
-  "leg_id": "rui_hachimura_rebounds4",
-  "player": "Rui Hachimura",
-  "team": "LAC",
-  "game": "MIN @ LAC",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.7199,
-  "books": {
-   "neds": 1.22
-  },
-  "best_price": 1.22,
-  "fair_price": 1.26,
-  "questionable": true,
-  "hits": 14,
-  "games": 18
- },
- {
-  "leg_id": "desmond_bane_points15",
-  "player": "Desmond Bane",
-  "team": "ORL",
-  "game": "ORL @ DAL",
+  "leg_id": "giannis_antetokounmpo_points25",
+  "player": "Giannis Antetokounmpo",
+  "team": "MIA",
+  "game": "WSH @ MIA",
   "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.7188,
+  "line": 25,
+  "market": "25+ points",
+  "model_prob": 0.7282,
   "books": {
-   "neds": 1.35
+   "neds": 1.33,
+   "tab": 1.28
   },
-  "best_price": 1.35,
-  "fair_price": 1.47,
+  "best_price": 1.33,
+  "fair_price": 1.49,
   "questionable": false,
-  "hits": 15,
-  "games": 18
+  "hits": 14,
+  "games": 19
  },
  {
-  "leg_id": "kyle_kuzma_threes1",
-  "player": "Kyle Kuzma",
-  "team": "MIL",
-  "game": "NY @ MIL",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7172,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.51,
-  "questionable": false,
-  "hits": 17,
-  "games": 20
- },
- {
-  "leg_id": "dyson_daniels_rebounds6",
-  "player": "Dyson Daniels",
-  "team": "ATL",
-  "game": "IND @ ATL",
-  "stat": "rebounds",
-  "line": 6,
-  "market": "6+ rebounds",
-  "model_prob": 0.7149,
-  "books": {
-   "neds": 1.25
-  },
-  "best_price": 1.25,
-  "fair_price": 1.39,
-  "questionable": false,
-  "hits": 16,
-  "games": 20
- },
- {
-  "leg_id": "jeremiah_fears_assists4",
-  "player": "Jeremiah Fears",
-  "team": "NO",
-  "game": "LAL @ NO",
+  "leg_id": "giannis_antetokounmpo_assists4",
+  "player": "Giannis Antetokounmpo",
+  "team": "MIA",
+  "game": "WSH @ MIA",
   "stat": "assists",
   "line": 4,
   "market": "4+ assists",
-  "model_prob": 0.7146,
+  "model_prob": 0.7188,
   "books": {
-   "neds": 1.24
+   "neds": 1.2
   },
-  "best_price": 1.24,
-  "fair_price": 1.4,
-  "questionable": false,
-  "hits": 17,
-  "games": 22
- },
- {
-  "leg_id": "jaime_jaquez_jr_points10",
-  "player": "Jaime Jaquez Jr.",
-  "team": "MIL",
-  "game": "NY @ MIL",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7144,
-  "books": {
-   "neds": 1.36
-  },
-  "best_price": 1.36,
-  "fair_price": 1.47,
+  "best_price": 1.2,
+  "fair_price": 1.3,
   "questionable": false,
   "hits": 13,
-  "games": 20
+  "games": 19
  },
  {
-  "leg_id": "walker_kessler_points10",
-  "player": "Walker Kessler",
-  "team": "LAL",
-  "game": "LAL @ NO",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7142,
-  "books": {
-   "neds": 1.36,
-   "tab": 1.33
-  },
-  "best_price": 1.36,
-  "fair_price": 1.37,
-  "questionable": false,
-  "hits": 19,
-  "games": 20
- },
- {
-  "leg_id": "derrick_white_points10",
-  "player": "Derrick White",
-  "team": "BOS",
-  "game": "CHA @ BOS",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.714,
-  "books": {
-   "neds": 1.36
-  },
-  "best_price": 1.36,
-  "fair_price": 1.4,
-  "questionable": false,
-  "hits": 13,
-  "games": 20
- },
- {
-  "leg_id": "jaime_jaquez_jr_threes1",
-  "player": "Jaime Jaquez Jr.",
-  "team": "MIL",
-  "game": "NY @ MIL",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7117,
-  "books": {
-   "neds": 1.3
-  },
-  "best_price": 1.3,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 18,
-  "games": 20
- },
- {
-  "leg_id": "saddiq_bey_assists2",
-  "player": "Saddiq Bey",
-  "team": "NO",
-  "game": "LAL @ NO",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7102,
-  "books": {
-   "neds": 1.38
-  },
-  "best_price": 1.38,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 16,
-  "games": 22
- },
- {
-  "leg_id": "jayson_tatum_rebounds6",
-  "player": "Jayson Tatum",
-  "team": "BOS",
-  "game": "CHA @ BOS",
+  "leg_id": "deni_avdija_rebounds6",
+  "player": "Deni Avdija",
+  "team": "POR",
+  "game": "UTAH @ POR",
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.7036,
+  "model_prob": 0.7094,
   "books": {
    "neds": 1.33
   },
   "best_price": 1.33,
-  "fair_price": 1.38,
+  "fair_price": 1.49,
   "questionable": false,
-  "hits": 15,
+  "hits": 13,
   "games": 19
  },
  {
-  "leg_id": "oso_ighodaro_assists2",
-  "player": "Oso Ighodaro",
-  "team": "PHX",
-  "game": "SAC @ PHX",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7032,
-  "books": {
-   "neds": 1.28
-  },
-  "best_price": 1.28,
-  "fair_price": 1.37,
-  "questionable": false,
-  "hits": 15,
-  "games": 18
- },
- {
-  "leg_id": "rudy_gobert_rebounds8",
-  "player": "Rudy Gobert",
-  "team": "MIN",
-  "game": "MIN @ LAC",
-  "stat": "rebounds",
-  "line": 8,
-  "market": "8+ rebounds",
-  "model_prob": 0.7022,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.32,
-  "questionable": true,
-  "hits": 14,
-  "games": 21
- },
- {
-  "leg_id": "kyle_kuzma_points10",
-  "player": "Kyle Kuzma",
-  "team": "MIL",
-  "game": "NY @ MIL",
+  "leg_id": "darryn_peterson_points15",
+  "player": "Darryn Peterson",
+  "team": "UTAH",
+  "game": "UTAH @ POR",
   "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7013,
+  "line": 15,
+  "market": "15+ points",
+  "model_prob": 0.7074,
   "books": {
-   "neds": 1.38,
-   "tab": 1.38
-  },
-  "best_price": 1.38,
-  "fair_price": 1.47,
-  "questionable": false,
-  "hits": 14,
-  "games": 20
- },
- {
-  "leg_id": "ny_win",
-  "player": "New York Knicks",
-  "team": "NY",
-  "game": "NY @ MIL",
-  "stat": "win",
-  "line": 1,
-  "market": "New York Knicks to win",
-  "model_prob": 0.6992,
-  "books": {
-   "tab": 1.35,
-   "neds": 1.35
+   "neds": 1.35,
+   "tab": 1.35
   },
   "best_price": 1.35,
-  "fair_price": 1.43,
+  "fair_price": 1.4,
   "questionable": false,
-  "hits": 0,
-  "games": 0
+  "hits": 13,
+  "games": 22
  },
  {
-  "leg_id": "atl_win",
-  "player": "Atlanta Hawks",
-  "team": "ATL",
-  "game": "IND @ ATL",
-  "stat": "win",
+  "leg_id": "pelle_larsson_threes1",
+  "player": "Pelle Larsson",
+  "team": "MIA",
+  "game": "WSH @ MIA",
+  "stat": "threes",
   "line": 1,
-  "market": "Atlanta Hawks to win",
-  "model_prob": 0.6806,
+  "market": "1+ threes",
+  "model_prob": 0.7071,
   "books": {
-   "tab": 1.44,
-   "neds": 1.44
+   "neds": 1.36,
+   "tab": 1.35
   },
-  "best_price": 1.44,
-  "fair_price": 1.47,
+  "best_price": 1.36,
+  "fair_price": 1.33,
   "questionable": false,
-  "hits": 0,
-  "games": 0
+  "hits": 15,
+  "games": 17
  },
  {
-  "leg_id": "min_win",
-  "player": "Minnesota Timberwolves",
-  "team": "MIN",
-  "game": "MIN @ LAC",
-  "stat": "win",
-  "line": 1,
-  "market": "Minnesota Timberwolves to win",
-  "model_prob": 0.6297,
-  "books": {
-   "tab": 1.52,
-   "neds": 1.55
-  },
-  "best_price": 1.55,
-  "fair_price": 1.59,
-  "questionable": false,
-  "hits": 0,
-  "games": 0
- },
- {
-  "leg_id": "jalen_brunson_points25",
-  "player": "Jalen Brunson",
-  "team": "NY",
-  "game": "NY @ MIL",
+  "leg_id": "ja_morant_points15",
+  "player": "Ja Morant",
+  "team": "POR",
+  "game": "UTAH @ POR",
   "stat": "points",
-  "line": 25,
-  "market": "25+ points",
-  "model_prob": 0.602,
+  "line": 15,
+  "market": "15+ points",
+  "model_prob": 0.7038,
   "books": {
-   "neds": 1.67,
-   "tab": 1.5
+   "neds": 1.4,
+   "tab": 1.3
   },
-  "best_price": 1.67,
-  "fair_price": 1.83,
+  "best_price": 1.4,
+  "fair_price": 1.49,
   "questionable": false,
-  "hits": 11,
-  "games": 21
+  "hits": 2,
+  "games": 6
  },
  {
-  "leg_id": "isaiah_hartenstein_rebounds10",
-  "player": "Isaiah Hartenstein",
-  "team": "OKC",
-  "game": "BKN @ OKC",
-  "stat": "rebounds",
-  "line": 10,
-  "market": "10+ rebounds",
-  "model_prob": 0.5902,
+  "leg_id": "klay_thompson_threes2",
+  "player": "Klay Thompson",
+  "team": "MIA",
+  "game": "WSH @ MIA",
+  "stat": "threes",
+  "line": 2,
+  "market": "2+ threes",
+  "model_prob": 0.6964,
   "books": {
+   "neds": 1.13,
+   "tab": 1.17
+  },
+  "best_price": 1.17,
+  "fair_price": 1.44,
+  "questionable": false,
+  "hits": 17,
+  "games": 19
+ },
+ {
+  "leg_id": "cle_win",
+  "player": "Cleveland Cavaliers",
+  "team": "CLE",
+  "game": "CLE @ CHI",
+  "stat": "win",
+  "line": 1,
+  "market": "Cleveland Cavaliers to win",
+  "model_prob": 0.621,
+  "books": {
+   "tab": 1.56,
    "neds": 1.57
   },
   "best_price": 1.57,
-  "fair_price": 1.76,
+  "fair_price": 1.61,
   "questionable": false,
-  "hits": 13,
-  "games": 21
+  "hits": 0,
+  "games": 0
  },
  {
-  "leg_id": "darius_acuff_jr_points25",
-  "player": "Darius Acuff Jr.",
-  "team": "SAC",
-  "game": "SAC @ PHX",
-  "stat": "points",
-  "line": 25,
-  "market": "25+ points",
-  "model_prob": 0.5879,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 10,
-  "games": 20
- },
- {
-  "leg_id": "shai_gilgeous-alexander_points30",
-  "player": "Shai Gilgeous-Alexander",
-  "team": "OKC",
-  "game": "BKN @ OKC",
+  "leg_id": "giannis_antetokounmpo_points30",
+  "player": "Giannis Antetokounmpo",
+  "team": "MIA",
+  "game": "WSH @ MIA",
   "stat": "points",
   "line": 30,
   "market": "30+ points",
-  "model_prob": 0.5824,
+  "model_prob": 0.5138,
   "books": {
-   "neds": 1.67,
-   "tab": 1.63
+   "neds": 1.88,
+   "tab": 1.92
   },
-  "best_price": 1.67,
-  "fair_price": 1.85,
+  "best_price": 1.92,
+  "fair_price": 2.02,
   "questionable": false,
-  "hits": 14,
-  "games": 20
- },
- {
-  "leg_id": "jayson_tatum_points25",
-  "player": "Jayson Tatum",
-  "team": "BOS",
-  "game": "CHA @ BOS",
-  "stat": "points",
-  "line": 25,
-  "market": "25+ points",
-  "model_prob": 0.5717,
-  "books": {
-   "neds": 1.68
-  },
-  "best_price": 1.68,
-  "fair_price": 1.85,
-  "questionable": false,
-  "hits": 8,
+  "hits": 9,
   "games": 19
  },
  {
-  "leg_id": "pj_washington_points15",
-  "player": "P.J. Washington",
-  "team": "DAL",
-  "game": "ORL @ DAL",
+  "leg_id": "ace_bailey_points15",
+  "player": "Ace Bailey",
+  "team": "UTAH",
+  "game": "UTAH @ POR",
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.5666,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 6,
-  "games": 18
- },
- {
-  "leg_id": "nickeil_alexander-walker_points20",
-  "player": "Nickeil Alexander-Walker",
-  "team": "ATL",
-  "game": "IND @ ATL",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.5663,
-  "books": {
-   "neds": 1.68
-  },
-  "best_price": 1.68,
-  "fair_price": 1.82,
-  "questionable": false,
-  "hits": 11,
-  "games": 20
- },
- {
-  "leg_id": "miles_bridges_points15",
-  "player": "Miles Bridges",
-  "team": "PHX",
-  "game": "SAC @ PHX",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.5316,
-  "books": {
-   "neds": 1.82
-  },
-  "best_price": 1.82,
-  "fair_price": 1.95,
-  "questionable": false,
-  "hits": 9,
-  "games": 20
- },
- {
-  "leg_id": "de'andre_hunter_points15",
-  "player": "De'Andre Hunter",
-  "team": "SAC",
-  "game": "SAC @ PHX",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.5287,
-  "books": {
-   "neds": 1.82
-  },
-  "best_price": 1.82,
-  "fair_price": 1.95,
-  "questionable": false,
-  "hits": 9,
-  "games": 18
- },
- {
-  "leg_id": "saddiq_bey_points15",
-  "player": "Saddiq Bey",
-  "team": "NO",
-  "game": "LAL @ NO",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.525,
+  "model_prob": 0.5111,
   "books": {
    "neds": 1.91,
    "tab": 1.85
@@ -1578,530 +463,174 @@
   "best_price": 1.91,
   "fair_price": 2.04,
   "questionable": false,
-  "hits": 11,
+  "hits": 12,
   "games": 22
  },
  {
-  "leg_id": "onyeka_okongwu_points15",
-  "player": "Onyeka Okongwu",
-  "team": "ATL",
-  "game": "IND @ ATL",
+  "leg_id": "davion_mitchell_points15",
+  "player": "Davion Mitchell",
+  "team": "MIA",
+  "game": "WSH @ MIA",
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.5212,
+  "model_prob": 0.5077,
   "books": {
-   "neds": 1.85
+   "neds": 1.95,
+   "tab": 1.9
   },
-  "best_price": 1.85,
-  "fair_price": 1.97,
-  "questionable": false,
-  "hits": 9,
-  "games": 20
- },
- {
-  "leg_id": "cooper_flagg_points25",
-  "player": "Cooper Flagg",
-  "team": "DAL",
-  "game": "ORL @ DAL",
-  "stat": "points",
-  "line": 25,
-  "market": "25+ points",
-  "model_prob": 0.5184,
-  "books": {
-   "neds": 1.88
-  },
-  "best_price": 1.88,
-  "fair_price": 2.02,
-  "questionable": false,
-  "hits": 9,
-  "games": 19
- },
- {
-  "leg_id": "michael_porter_jr_points20",
-  "player": "Michael Porter Jr.",
-  "team": "BKN",
-  "game": "BKN @ OKC",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.5163,
-  "books": {
-   "neds": 1.88
-  },
-  "best_price": 1.88,
-  "fair_price": 2.02,
-  "questionable": false,
-  "hits": 10,
-  "games": 19
- },
- {
-  "leg_id": "jared_mccain_points15",
-  "player": "Jared McCain",
-  "team": "OKC",
-  "game": "BKN @ OKC",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.5078,
-  "books": {
-   "neds": 1.98,
-   "tab": 1.85
-  },
-  "best_price": 1.98,
-  "fair_price": 2.21,
-  "questionable": false,
-  "hits": 10,
-  "games": 21
- },
- {
-  "leg_id": "dyson_daniels_rebounds8",
-  "player": "Dyson Daniels",
-  "team": "ATL",
-  "game": "IND @ ATL",
-  "stat": "rebounds",
-  "line": 8,
-  "market": "8+ rebounds",
-  "model_prob": 0.503,
-  "books": {
-   "neds": 1.82
-  },
-  "best_price": 1.82,
-  "fair_price": 1.95,
-  "questionable": false,
-  "hits": 13,
-  "games": 20
- },
- {
-  "leg_id": "julius_randle_points20",
-  "player": "Julius Randle",
-  "team": "BKN",
-  "game": "BKN @ OKC",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.5023,
-  "books": {
-   "neds": 1.96,
-   "tab": 1.96
-  },
-  "best_price": 1.96,
-  "fair_price": 2.17,
+  "best_price": 1.95,
+  "fair_price": 2.08,
   "questionable": false,
   "hits": 14,
   "games": 20
  },
  {
-  "leg_id": "desmond_bane_threes3",
-  "player": "Desmond Bane",
-  "team": "ORL",
-  "game": "ORL @ DAL",
-  "stat": "threes",
-  "line": 3,
-  "market": "3+ threes",
-  "model_prob": 0.5002,
-  "books": {
-   "neds": 1.48
-  },
-  "best_price": 1.48,
-  "fair_price": 1.77,
-  "questionable": false,
-  "hits": 15,
-  "games": 18
- },
- {
-  "leg_id": "andrew_nembhard_points15",
-  "player": "Andrew Nembhard",
-  "team": "IND",
-  "game": "IND @ ATL",
+  "leg_id": "jrue_holiday_points15",
+  "player": "Jrue Holiday",
+  "team": "POR",
+  "game": "UTAH @ POR",
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.4998,
+  "model_prob": 0.5066,
   "books": {
-   "neds": 1.87
+   "neds": 1.98,
+   "tab": 1.8
   },
-  "best_price": 1.87,
-  "fair_price": 2.0,
-  "questionable": false,
-  "hits": 9,
-  "games": 17
- },
- {
-  "leg_id": "max_strus_threes2",
-  "player": "Max Strus",
-  "team": "LAC",
-  "game": "MIN @ LAC",
-  "stat": "threes",
-  "line": 2,
-  "market": "2+ threes",
-  "model_prob": 0.4955,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 7,
-  "games": 14
- },
- {
-  "leg_id": "mikel_brown_jr_points15",
-  "player": "Mikel Brown Jr.",
-  "team": "BKN",
-  "game": "BKN @ OKC",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4934,
-  "books": {
-   "tab": 1.8,
-   "neds": 2.1
-  },
-  "best_price": 2.1,
-  "fair_price": 2.36,
-  "questionable": false,
-  "hits": 7,
-  "games": 16
- },
- {
-  "leg_id": "wendell_carter_jr_rebounds8",
-  "player": "Wendell Carter Jr.",
-  "team": "ORL",
-  "game": "ORL @ DAL",
-  "stat": "rebounds",
-  "line": 8,
-  "market": "8+ rebounds",
-  "model_prob": 0.4927,
-  "books": {
-   "neds": 1.6
-  },
-  "best_price": 1.6,
-  "fair_price": 1.69,
-  "questionable": false,
-  "hits": 13,
-  "games": 19
- },
- {
-  "leg_id": "ayo_dosunmu_points20",
-  "player": "Ayo Dosunmu",
-  "team": "MIN",
-  "game": "MIN @ LAC",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.4901,
-  "books": {
-   "neds": 1.96
-  },
-  "best_price": 1.96,
-  "fair_price": 2.18,
-  "questionable": false,
-  "hits": 9,
-  "games": 22
- },
- {
-  "leg_id": "zion_williamson_rebounds6",
-  "player": "Zion Williamson",
-  "team": "NO",
-  "game": "LAL @ NO",
-  "stat": "rebounds",
-  "line": 6,
-  "market": "6+ rebounds",
-  "model_prob": 0.4887,
-  "books": {
-   "neds": 1.87
-  },
-  "best_price": 1.87,
-  "fair_price": 2.0,
-  "questionable": false,
-  "hits": 10,
-  "games": 19
- },
- {
-  "leg_id": "de'aaron_fox_points15",
-  "player": "De'Aaron Fox",
-  "team": "SA",
-  "game": "TOR @ SA",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4872,
-  "books": {
-   "neds": 1.91
-  },
-  "best_price": 1.91,
-  "fair_price": 2.04,
-  "questionable": false,
-  "hits": 6,
-  "games": 19
- },
- {
-  "leg_id": "domantas_sabonis_points15",
-  "player": "Domantas Sabonis",
-  "team": "SAC",
-  "game": "SAC @ PHX",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4861,
-  "books": {
-   "neds": 2.02
-  },
-  "best_price": 2.02,
+  "best_price": 1.98,
   "fair_price": 2.26,
   "questionable": false,
-  "hits": 10,
-  "games": 19
- },
- {
-  "leg_id": "desmond_bane_points20",
-  "player": "Desmond Bane",
-  "team": "ORL",
-  "game": "ORL @ DAL",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.4827,
-  "books": {
-   "neds": 2.05
-  },
-  "best_price": 2.05,
-  "fair_price": 2.26,
-  "questionable": false,
-  "hits": 9,
-  "games": 18
- },
- {
-  "leg_id": "kelly_oubre_jr_points15",
-  "player": "Kelly Oubre Jr.",
-  "team": "IND",
-  "game": "IND @ ATL",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4719,
-  "books": {
-   "neds": 2.1
-  },
-  "best_price": 2.1,
-  "fair_price": 2.35,
-  "questionable": false,
-  "hits": 9,
-  "games": 19
- },
- {
-  "leg_id": "payton_pritchard_points15",
-  "player": "Payton Pritchard",
-  "team": "BOS",
-  "game": "CHA @ BOS",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4666,
-  "books": {
-   "neds": 2.1
-  },
-  "best_price": 2.1,
-  "fair_price": 2.32,
-  "questionable": false,
-  "hits": 7,
+  "hits": 8,
   "games": 21
  },
  {
-  "leg_id": "pj_washington_rebounds6",
-  "player": "P.J. Washington",
-  "team": "DAL",
-  "game": "ORL @ DAL",
-  "stat": "rebounds",
-  "line": 6,
-  "market": "6+ rebounds",
-  "model_prob": 0.4567,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 10,
-  "games": 18
- },
- {
-  "leg_id": "jakob_poeltl_rebounds8",
-  "player": "Jakob Poeltl",
-  "team": "TOR",
-  "game": "TOR @ SA",
-  "stat": "rebounds",
-  "line": 8,
-  "market": "8+ rebounds",
-  "model_prob": 0.4551,
+  "leg_id": "matas_buzelis_points20",
+  "player": "Matas Buzelis",
+  "team": "CHI",
+  "game": "CLE @ CHI",
+  "stat": "points",
+  "line": 20,
+  "market": "20+ points",
+  "model_prob": 0.5056,
   "books": {
-   "neds": 1.6
-  },
-  "best_price": 1.6,
-  "fair_price": 1.68,
-  "questionable": false,
-  "hits": 9,
-  "games": 18
- },
- {
-  "leg_id": "cooper_flagg_threes2",
-  "player": "Cooper Flagg",
-  "team": "DAL",
-  "game": "ORL @ DAL",
-  "stat": "threes",
-  "line": 2,
-  "market": "2+ threes",
-  "model_prob": 0.4369,
-  "books": {
-   "neds": 1.92
-  },
-  "best_price": 1.92,
-  "fair_price": 2.09,
-  "questionable": false,
-  "hits": 10,
-  "games": 19
- },
- {
-  "leg_id": "kyle_kuzma_threes2",
-  "player": "Kyle Kuzma",
-  "team": "MIL",
-  "game": "NY @ MIL",
-  "stat": "threes",
-  "line": 2,
-  "market": "2+ threes",
-  "model_prob": 0.4358,
-  "books": {
-   "neds": 1.96
+   "neds": 1.96,
+   "tab": 1.89
   },
   "best_price": 1.96,
-  "fair_price": 2.14,
+  "fair_price": 2.07,
   "questionable": false,
-  "hits": 11,
+  "hits": 7,
   "games": 20
  },
  {
-  "leg_id": "matisse_thybulle_threes2",
-  "player": "Matisse Thybulle",
-  "team": "LAL",
-  "game": "LAL @ NO",
-  "stat": "threes",
-  "line": 2,
-  "market": "2+ threes",
-  "model_prob": 0.4264,
-  "books": {
-   "neds": 2.3
-  },
-  "best_price": 2.3,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 12,
-  "games": 21
- },
- {
-  "leg_id": "jaime_jaquez_jr_points15",
-  "player": "Jaime Jaquez Jr.",
-  "team": "MIL",
-  "game": "NY @ MIL",
+  "leg_id": "bam_adebayo_points20",
+  "player": "Bam Adebayo",
+  "team": "MIA",
+  "game": "WSH @ MIA",
   "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.425,
+  "line": 20,
+  "market": "20+ points",
+  "model_prob": 0.4951,
   "books": {
-   "neds": 2.35
-  },
-  "best_price": 2.35,
-  "fair_price": 2.65,
-  "questionable": false,
-  "hits": 11,
-  "games": 20
- },
- {
-  "leg_id": "kyle_kuzma_points15",
-  "player": "Kyle Kuzma",
-  "team": "MIL",
-  "game": "NY @ MIL",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4218,
-  "books": {
-   "neds": 2.45,
-   "tab": 2.15
-  },
-  "best_price": 2.45,
-  "fair_price": 2.8,
-  "questionable": false,
-  "hits": 5,
-  "games": 20
- },
- {
-  "leg_id": "jeremiah_fears_assists6",
-  "player": "Jeremiah Fears",
-  "team": "NO",
-  "game": "LAL @ NO",
-  "stat": "assists",
-  "line": 6,
-  "market": "6+ assists",
-  "model_prob": 0.4212,
-  "books": {
-   "neds": 2.0
+   "neds": 1.96,
+   "tab": 2.0
   },
   "best_price": 2.0,
   "fair_price": 2.14,
   "questionable": false,
   "hits": 9,
-  "games": 22
+  "games": 20
  },
  {
-  "leg_id": "jayson_tatum_rebounds8",
-  "player": "Jayson Tatum",
-  "team": "BOS",
-  "game": "CHA @ BOS",
-  "stat": "rebounds",
-  "line": 8,
-  "market": "8+ rebounds",
-  "model_prob": 0.4195,
+  "leg_id": "klay_thompson_points15",
+  "player": "Klay Thompson",
+  "team": "MIA",
+  "game": "WSH @ MIA",
+  "stat": "points",
+  "line": 15,
+  "market": "15+ points",
+  "model_prob": 0.4882,
   "books": {
-   "neds": 2.05
+   "neds": 2.05,
+   "tab": 1.9
   },
   "best_price": 2.05,
-  "fair_price": 2.19,
+  "fair_price": 2.25,
   "questionable": false,
-  "hits": 6,
+  "hits": 8,
   "games": 19
  },
  {
-  "leg_id": "derrick_white_points15",
-  "player": "Derrick White",
-  "team": "BOS",
-  "game": "CHA @ BOS",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4044,
+  "leg_id": "deni_avdija_rebounds8",
+  "player": "Deni Avdija",
+  "team": "POR",
+  "game": "UTAH @ POR",
+  "stat": "rebounds",
+  "line": 8,
+  "market": "8+ rebounds",
+  "model_prob": 0.474,
   "books": {
-   "neds": 2.4
+   "neds": 2.02
   },
-  "best_price": 2.4,
-  "fair_price": 2.87,
+  "best_price": 2.02,
+  "fair_price": 2.17,
   "questionable": false,
-  "hits": 6,
+  "hits": 7,
+  "games": 19
+ },
+ {
+  "leg_id": "alex_sarr_rebounds6",
+  "player": "Alex Sarr",
+  "team": "WSH",
+  "game": "WSH @ MIA",
+  "stat": "rebounds",
+  "line": 6,
+  "market": "6+ rebounds",
+  "model_prob": 0.463,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 11,
   "games": 20
  },
  {
-  "leg_id": "walker_kessler_points15",
-  "player": "Walker Kessler",
-  "team": "LAL",
-  "game": "LAL @ NO",
+  "leg_id": "darryn_peterson_points20",
+  "player": "Darryn Peterson",
+  "team": "UTAH",
+  "game": "UTAH @ POR",
   "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4025,
+  "line": 20,
+  "market": "20+ points",
+  "model_prob": 0.455,
   "books": {
-   "neds": 2.3,
-   "tab": 2.25
+   "neds": 2.05,
+   "tab": 2.15
   },
-  "best_price": 2.3,
-  "fair_price": 2.86,
+  "best_price": 2.15,
+  "fair_price": 2.34,
   "questionable": false,
-  "hits": 8,
-  "games": 20
+  "hits": 7,
+  "games": 22
+ },
+ {
+  "leg_id": "ja_morant_points20",
+  "player": "Ja Morant",
+  "team": "POR",
+  "game": "UTAH @ POR",
+  "stat": "points",
+  "line": 20,
+  "market": "20+ points",
+  "model_prob": 0.4332,
+  "books": {
+   "neds": 2.2,
+   "tab": 2.28
+  },
+  "best_price": 2.28,
+  "fair_price": 2.51,
+  "questionable": false,
+  "hits": 2,
+  "games": 6
  }
 ]
