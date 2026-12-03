@@ -9,7 +9,7 @@
    "jalen_brunson_points25"
   ],
   "legs_text": "Miles Bridges 10+ points; De'Andre Hunter 10+ points; Shai Gilgeous-Alexander 25+ points; Jalen Brunson 25+ points",
-  "est_hit": 0.3006,
+  "est_hit": 0.2999,
   "break_even": 3.33,
   "priced_legs": "4 of 4",
   "known_price": 2.73,
@@ -21,7 +21,7 @@
   "best_book": "neds",
   "best_book_price": 3.01,
   "verdict": "skip",
-  "value": -0.0952
+  "value": -0.0973
  },
  {
   "multi": "3-leg $2+",
@@ -32,12 +32,12 @@
    "jalen_brunson_points25"
   ],
   "legs_text": "Desmond Bane 1+ threes; P.J. Washington 10+ points; Jalen Brunson 25+ points",
-  "est_hit": 0.4386,
-  "break_even": 2.28,
+  "est_hit": 0.4397,
+  "break_even": 2.27,
   "priced_legs": "1 of 3",
   "known_price": 1.58,
   "fair_multi": null,
-  "est_price": 2.06,
+  "est_price": 2.05,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
@@ -49,21 +49,21 @@
   "rank": 3,
   "leg_ids": [
    "desmond_bane_threes1",
-   "cedric_coward_assists2",
    "jonathan_kuminga_points10",
    "naz_reid_points10",
    "franz_wagner_rebounds4",
    "jaden_mcdaniels_rebounds4",
    "julius_randle_rebounds4",
+   "oso_ighodaro_rebounds4",
    "miles_bridges_points10"
   ],
-  "legs_text": "Desmond Bane 1+ threes; Cedric Coward 2+ assists; Jonathan Kuminga 10+ points; Naz Reid 10+ points; Franz Wagner 4+ rebounds; Jaden McDaniels 4+ rebounds; Julius Randle 4+ rebounds; Miles Bridges 10+ points",
-  "est_hit": 0.2234,
-  "break_even": 4.48,
+  "legs_text": "Desmond Bane 1+ threes; Jonathan Kuminga 10+ points; Naz Reid 10+ points; Franz Wagner 4+ rebounds; Jaden McDaniels 4+ rebounds; Julius Randle 4+ rebounds; Oso Ighodaro 4+ rebounds; Miles Bridges 10+ points",
+  "est_hit": 0.2162,
+  "break_even": 4.63,
   "priced_legs": "7 of 8",
-  "known_price": 3.08,
-  "fair_multi": 4.72,
-  "est_price": 3.58,
+  "known_price": 3.16,
+  "fair_multi": 5.08,
+  "est_price": 3.67,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
@@ -82,7 +82,7 @@
   "break_even": 2.21,
   "priced_legs": "2 of 2",
   "known_price": 2.05,
-  "fair_multi": 2.17,
+  "fair_multi": 2.16,
   "est_price": 2.05,
   "book_prices": {
    "neds": 2.05
