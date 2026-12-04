@@ -22,7 +22,8 @@
   "best_book": "neds",
   "best_book_price": 3.03,
   "verdict": "skip",
-  "value": -0.0471
+  "value": -0.0471,
+  "landed": null
  },
  {
   "multi": "3-leg $2+",
@@ -46,7 +47,8 @@
   "best_book": "neds",
   "best_book_price": 2.02,
   "verdict": "skip",
-  "value": -0.0536
+  "value": -0.0536,
+  "landed": null
  },
  {
   "multi": "Second pick",
@@ -70,6 +72,7 @@
   "best_book": "tab",
   "best_book_price": 2.1,
   "verdict": "skip",
-  "value": -0.046
+  "value": -0.046,
+  "landed": null
  }
 ]
