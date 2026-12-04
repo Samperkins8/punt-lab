@@ -166,7 +166,12 @@
   "step_up": false,
   "note": "blowout risk (POR -10.5, he is on the underdog)",
   "event_id": "401910089",
-  "athlete_id": "4873138"
+  "athlete_id": "4873138",
+  "actual": 13.0,
+  "landed": true,
+  "minutes_played": 38,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 19.5 points tonight, needs 15+. This season 18.8 a game over 20 games; last season 19.9 over 74. Adebayo averaged 17.8 in the 19 games with Thompson (18.8 across all 20), so he's predicted 0.8 points fewer tonight. Plays a bit worse at home: 0.8 points fewer predicted. Tonight's line is 7 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+2%). WSH gives up more to his position than average (+14%). Bookies' line: 18.5.",
@@ -341,7 +346,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910089",
-  "athlete_id": "3995"
+  "athlete_id": "3995",
+  "actual": 12.0,
+  "landed": true,
+  "minutes_played": 27,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 13.6 points tonight, needs 10+. This season 14.7 a game over 19 games; last season 11.7 over 69. Thompson averaged 13.9 in the 17 games with Larsson (14.7 across all 19), so he's predicted 0.6 points fewer tonight. Plays better at home: 0.4 points more predicted. Tonight's line is 7 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+2%). WSH gives up less to his position than average (-5%). Bookies' line: 13.5.",
@@ -456,7 +466,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910089",
-  "athlete_id": "4279888"
+  "athlete_id": "4279888",
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 26,
+  "expected_minutes": 27,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.7 rebounds tonight, needs 4+. This season 6.3 a game over 20 games; last season 7.4 over 48. Sarr averaged 5.9 in the 17 games with Davis (6.3 across all 20), so he's predicted 0.3 rebounds fewer tonight.",
@@ -741,7 +756,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910089",
-  "athlete_id": "4683021"
+  "athlete_id": "4683021",
+  "actual": 8.0,
+  "landed": true,
+  "minutes_played": 33,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 17.8 points tonight, needs 15+. This season 16.4 a game over 22 games. Peterson averaged 18.4 in the 14 games without Markkanen (16.4 across all 22), so he's predicted 1.4 points more tonight. Bookies' line: 18.5.",
@@ -796,7 +816,12 @@
   "step_up": false,
   "note": "blowout risk (POR -10.5, he is on the underdog)",
   "event_id": "401910089",
-  "athlete_id": "5041955"
+  "athlete_id": "5041955",
+  "actual": 22.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.2 threes tonight, needs 1+. This season 1.4 a game over 17 games; last season 0.9 over 71. Tonight's line is 7 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+4%). WSH gives up less to his position than average (-12%). Expected minutes 29.5 vs his usual 28.6. Bookies' line: 1.5.",
@@ -911,7 +936,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910089",
-  "athlete_id": "4279888"
+  "athlete_id": "4279888",
+  "actual": 14.0,
+  "landed": false,
+  "minutes_played": 26,
+  "expected_minutes": 27,
+  "minutes_flag": null
  },
  {
   "why": "Miami Heat are 10.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 79% chance to win, fair price $1.26. Pays $1.24 at Neds.",
@@ -1080,6 +1110,8 @@
   "step_up": false,
   "note": "10.5-point favourite",
   "event_id": "401910089",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 1,
+  "landed": true
  }
 ]
