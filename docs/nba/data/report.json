@@ -2,14 +2,14 @@
  "slate_date": "2026-12-05",
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 4-leg $3+ on TAB $3.05 (needs $3.25). Note: only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Asa Newell (Out), Cj Mccollum (Out), Mouhamed Gueye (Out), Henri Veesaar (Out), Tobi Lawal (Out), Tarik Biberovic (Out), Dereck Lively Ii (Out), Sergio De Larrea (Out), Dean Wade (Out), Jaylen Brown (Out), Ariel Hukporti (Out), Tobias Harris (Out) and others",
- "graded": "Yesterday: 16 of 19 legs landed; 4-leg $3+ missed, 3-leg $2+ landed, Second pick landed.",
- "next_run": "Late check 9:54am — PHI @ ATL: no new outs",
+ "graded": "",
+ "next_run": "Re-checked 10:29am: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (2 games, 444 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-05T08:34:42.413904+11:00",
+ "updated_at": "2026-12-05T10:29:38.108106+11:00",
  "inj_snapshot": {
   "asa newell": "Out",
   "cj mccollum": "Out",
@@ -33,12 +33,12 @@
   "SAME_GAME_OTHER": 0.04,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-05T09:38:00+11:00",
- "close_fetches": 1,
+ "rechecked_at": "2026-12-05T10:29:38.108106+11:00",
  "late_checked": [
   "PHI @ ATL"
  ],
  "late_log": [
   "9:54am PHI @ ATL: no new outs"
- ]
+ ],
+ "close_fetches": 1
 }
