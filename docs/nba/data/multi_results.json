@@ -2679,5 +2679,32 @@
   "landed": false,
   "verdict": "skip",
   "price": 2.05
+ },
+ {
+  "slate_date": "2026-12-04",
+  "multi": "4-leg $3+",
+  "legs": "Portland Trail Blazers Portland Trail Blazers to win; Bam Adebayo 15+ points; Giannis Antetokounmpo 25+ points; Ja Morant 15+ points",
+  "est_hit": 0.3145,
+  "landed": false,
+  "verdict": "skip",
+  "price": 3.03
+ },
+ {
+  "slate_date": "2026-12-04",
+  "multi": "3-leg $2+",
+  "legs": "Miami Heat Miami Heat to win; Portland Trail Blazers Portland Trail Blazers to win; Matas Buzelis 15+ points",
+  "est_hit": 0.4685,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.02
+ },
+ {
+  "slate_date": "2026-12-04",
+  "multi": "Second pick",
+  "legs": "Davion Mitchell 10+ points; Ace Bailey 10+ points; Jrue Holiday 10+ points",
+  "est_hit": 0.4543,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.1
  }
 ]

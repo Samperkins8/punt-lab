@@ -3,76 +3,73 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "por_win",
-   "bam_adebayo_points15",
-   "giannis_antetokounmpo_points25",
-   "ja_morant_points15"
+   "nickeil_alexander-walker_assists2",
+   "vj_edgecombe_points10",
+   "pj_washington_points10",
+   "de'aaron_fox_points10"
   ],
-  "legs_text": "Portland Trail Blazers Portland Trail Blazers to win; Bam Adebayo 15+ points; Giannis Antetokounmpo 25+ points; Ja Morant 15+ points",
-  "est_hit": 0.3145,
-  "break_even": 3.18,
+  "legs_text": "Nickeil Alexander-Walker 2+ assists; VJ Edgecombe 10+ points; P.J. Washington 10+ points; De'Aaron Fox 10+ points",
+  "est_hit": 0.3082,
+  "break_even": 3.25,
   "priced_legs": "4 of 4",
-  "known_price": 2.72,
-  "fair_multi": 4.12,
-  "est_price": 3.03,
+  "known_price": 2.91,
+  "fair_multi": 3.19,
+  "est_price": 3.05,
   "book_prices": {
-   "neds": 3.03,
-   "tab": 2.41
+   "tab": 3.05,
+   "neds": 2.76
   },
-  "best_book": "neds",
-  "best_book_price": 3.03,
+  "best_book": "tab",
+  "best_book_price": 3.05,
   "verdict": "skip",
-  "value": -0.0471,
-  "landed": false
+  "value": -0.06
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "mia_win",
-   "por_win",
-   "matas_buzelis_points15"
+   "onyeka_okongwu_points10",
+   "victor_wembanyama_assists2",
+   "pj_washington_points10"
   ],
-  "legs_text": "Miami Heat Miami Heat to win; Portland Trail Blazers Portland Trail Blazers to win; Matas Buzelis 15+ points",
-  "est_hit": 0.4685,
-  "break_even": 2.13,
+  "legs_text": "Onyeka Okongwu 10+ points; Victor Wembanyama 2+ assists; P.J. Washington 10+ points",
+  "est_hit": 0.4539,
+  "break_even": 2.2,
   "priced_legs": "3 of 3",
-  "known_price": 1.95,
-  "fair_multi": 2.18,
-  "est_price": 2.02,
+  "known_price": 1.96,
+  "fair_multi": 2.15,
+  "est_price": 2.04,
   "book_prices": {
-   "neds": 2.02,
-   "tab": 1.88
+   "tab": 2.04,
+   "neds": 1.91
   },
-  "best_book": "neds",
-  "best_book_price": 2.02,
+  "best_book": "tab",
+  "best_book_price": 2.04,
   "verdict": "skip",
-  "value": -0.0536,
-  "landed": true
+  "value": -0.074
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "davion_mitchell_points10",
-   "ace_bailey_points10",
-   "jrue_holiday_points10"
+   "onyeka_okongwu_points10",
+   "lebron_james_points15",
+   "sa_win"
   ],
-  "legs_text": "Davion Mitchell 10+ points; Ace Bailey 10+ points; Jrue Holiday 10+ points",
-  "est_hit": 0.4543,
-  "break_even": 2.2,
+  "legs_text": "Onyeka Okongwu 10+ points; LeBron James 15+ points; San Antonio Spurs San Antonio Spurs to win",
+  "est_hit": 0.4446,
+  "break_even": 2.25,
   "priced_legs": "3 of 3",
   "known_price": 2.0,
-  "fair_multi": 2.03,
-  "est_price": 2.1,
+  "fair_multi": 2.47,
+  "est_price": 2.11,
   "book_prices": {
-   "tab": 2.1,
-   "neds": 1.91
+   "neds": 2.11,
+   "tab": 1.89
   },
-  "best_book": "tab",
-  "best_book_price": 2.1,
+  "best_book": "neds",
+  "best_book_price": 2.11,
   "verdict": "skip",
-  "value": -0.046,
-  "landed": true
+  "value": -0.0619
  }
 ]
