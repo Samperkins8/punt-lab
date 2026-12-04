@@ -57,7 +57,7 @@
    "jrue_holiday_points10"
   ],
   "legs_text": "Davion Mitchell 10+ points; Ace Bailey 10+ points; Jrue Holiday 10+ points",
-  "est_hit": 0.4544,
+  "est_hit": 0.4543,
   "break_even": 2.2,
   "priced_legs": "3 of 3",
   "known_price": 2.0,
@@ -70,6 +70,6 @@
   "best_book": "tab",
   "best_book_price": 2.1,
   "verdict": "skip",
-  "value": -0.0458
+  "value": -0.046
  }
 ]

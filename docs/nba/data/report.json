@@ -2,14 +2,14 @@
  "slate_date": "2026-12-04",
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on TAB $2.10 (needs $2.20). Note: only 3 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Norman Powell (Out), Caleb Wilson (Out), Norchad Omier (Out), Nae'Qwan Tomlin (Out), Evan Mobley (Out), Robert Williams Iii (Out), Yang Hansen (Out), Damian Lillard (Out), Vit Krejci (Out), Shaedon Sharpe (Out), Josh Green (Out), Svi Mykhailiuk (Out) and others",
- "graded": "Yesterday: 27 of 37 legs landed; 4-leg $3+ missed, 3-leg $2+ missed, Long multi 8+ missed, Second pick missed.",
- "next_run": "Built 9:22am; re-checked before the first tip",
+ "graded": "",
+ "next_run": "Re-checked 11:19am: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (3 games, 460 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-04T09:22:11.392008+11:00",
+ "updated_at": "2026-12-04T11:19:49.785635+11:00",
  "inj_snapshot": {
   "norman powell": "Out",
   "caleb wilson": "Out",
@@ -37,5 +37,5 @@
   "SAME_GAME_OTHER": 0.04,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-04T09:38:00+11:00"
+ "rechecked_at": "2026-12-04T11:19:49.785635+11:00"
 }

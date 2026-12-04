@@ -42,13 +42,13 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.8164,
+  "model_prob": 0.8165,
   "books": {
    "neds": 1.17,
    "tab": 1.17
   },
   "best_price": 1.17,
-  "fair_price": 1.18,
+  "fair_price": 1.19,
   "questionable": false,
   "hits": 13,
   "games": 18
@@ -137,7 +137,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7676,
+  "model_prob": 0.7677,
   "books": {
    "neds": 1.22,
    "tab": 1.28
@@ -194,7 +194,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.754,
+  "model_prob": 0.7538,
   "books": {
    "neds": 1.26,
    "tab": 1.3
@@ -232,13 +232,13 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7374,
+  "model_prob": 0.7379,
   "books": {
    "neds": 1.26,
    "tab": 1.27
   },
   "best_price": 1.27,
-  "fair_price": 1.34,
+  "fair_price": 1.33,
   "questionable": false,
   "hits": 6,
   "games": 6
@@ -267,13 +267,13 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7347,
+  "model_prob": 0.7345,
   "books": {
    "neds": 1.28,
    "tab": 1.3
   },
   "best_price": 1.3,
-  "fair_price": 1.34,
+  "fair_price": 1.35,
   "questionable": false,
   "hits": 13,
   "games": 17
@@ -341,7 +341,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7074,
+  "model_prob": 0.7076,
   "books": {
    "neds": 1.35,
    "tab": 1.35
@@ -455,7 +455,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.5111,
+  "model_prob": 0.5112,
   "books": {
    "neds": 1.91,
    "tab": 1.85
@@ -493,7 +493,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.5066,
+  "model_prob": 0.506,
   "books": {
    "neds": 1.98,
    "tab": 1.8
@@ -512,7 +512,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.5056,
+  "model_prob": 0.5058,
   "books": {
    "neds": 1.96,
    "tab": 1.89
@@ -569,7 +569,7 @@
   "stat": "rebounds",
   "line": 8,
   "market": "8+ rebounds",
-  "model_prob": 0.474,
+  "model_prob": 0.4739,
   "books": {
    "neds": 2.02
   },
@@ -603,7 +603,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.455,
+  "model_prob": 0.4552,
   "books": {
    "neds": 2.05,
    "tab": 2.15
@@ -622,7 +622,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.4332,
+  "model_prob": 0.4333,
   "books": {
    "neds": 2.2,
    "tab": 2.28
