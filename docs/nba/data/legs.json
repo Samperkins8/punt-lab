@@ -120,7 +120,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.22
-  }
+  },
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.8 assists tonight, needs 2+. This season 2.9 a game over 21 games; last season 3.7 over 78. Plays a bit worse at home: 0.3 assists fewer predicted. Tonight's line is 6 points tougher than his team's usual (underdogs by 1.5), so they're expected to score less (-1%). PHI gives up more to his position than average (+6%). Bookies' line: 2.5.",
@@ -493,7 +498,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.26
-  }
+  },
+  "actual": 9.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.7 assists tonight, needs 2+. This season 3.5 a game over 18 games; last season 3.3 over 74. Plays a bit worse at home: 0.3 assists fewer predicted. Tonight's line is 11 points tougher than his team's usual (underdogs by 8.5), so they're expected to score less (-2%). Bookies' line: 2.5.",
@@ -553,6 +563,15 @@
   "late_was": null,
   "close_books": {
    "neds": 1.22
+  },
+  "actual": 0.0,
+  "landed": false,
+  "minutes_played": 5,
+  "expected_minutes": 24,
+  "minutes_flag": "injured",
+  "left_early": {
+   "minutes": 5,
+   "expected": 24
   }
  },
  {
@@ -610,7 +629,12 @@
   "event_id": "401909451",
   "athlete_id": "4278078",
   "late_checked": "12:21pm",
-  "late_was": null
+  "late_was": null,
+  "actual": 18.0,
+  "landed": true,
+  "minutes_played": 39,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 30.4 points tonight, needs 25+. This season 31.0 a game over 21 games; last season 24.6 over 67. Wembanyama averaged 29.2 in the 18 games with Harper (31.0 across all 21), so he's predicted 1.4 points fewer tonight. Plays better on the road: 0.8 points more predicted. DAL gives up more to his position than average (+6%). Bookies' line: 30.5.",
@@ -670,7 +694,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.32
-  }
+  },
+  "actual": 40.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 7.7 rebounds tonight, needs 6+. This season 8.0 a game over 21 games; last season 7.6 over 74. Okongwu averaged 7.4 in the 18 games with Johnson (8.0 across all 21), so he's predicted 0.5 rebounds fewer tonight. Plays a bit worse at home: 0.6 rebounds fewer predicted. PHI gives up more to his position than average (+4%). Bookies' line: 8.5.",
@@ -854,7 +883,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.38
-  }
+  },
+  "actual": 19.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 29,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.9 assists tonight, needs 2+. This season 3.1 a game over 21 games; last season 2.5 over 68. DAL gives up more to his position than average (+11%). Bookies' line: 2.5.",
@@ -914,7 +948,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.26
-  }
+  },
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 32,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 4.8 rebounds tonight, needs 4+. This season 5.2 a game over 18 games; last season 3.4 over 70. DAL gives up more to his position than average (+4%). Bookies' line: 4.5.",
@@ -974,7 +1013,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.35
-  }
+  },
+  "actual": 3.0,
+  "landed": false,
+  "minutes_played": 36,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "San Antonio Spurs are 8.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 74% chance to win, fair price $1.35. Pays $1.30 at TAB.",
@@ -1029,6 +1073,8 @@
   "step_up": false,
   "note": "8.5-point favourite",
   "event_id": "401909451",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 1,
+  "landed": true
  }
 ]

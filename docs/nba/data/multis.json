@@ -23,7 +23,7 @@
   "best_book_price": 3.05,
   "verdict": "skip",
   "value": -0.06,
-  "landed": null
+  "landed": true
  },
  {
   "multi": "3-leg $2+",
@@ -48,7 +48,7 @@
   "best_book_price": 2.04,
   "verdict": "skip",
   "value": -0.074,
-  "landed": null
+  "landed": true
  },
  {
   "multi": "Second pick",
@@ -73,6 +73,6 @@
   "best_book_price": 2.11,
   "verdict": "skip",
   "value": -0.0619,
-  "landed": null
+  "landed": true
  }
 ]
