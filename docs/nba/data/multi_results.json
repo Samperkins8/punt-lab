@@ -2706,5 +2706,32 @@
   "landed": true,
   "verdict": "skip",
   "price": 2.1
+ },
+ {
+  "slate_date": "2026-12-05",
+  "multi": "4-leg $3+",
+  "legs": "Nickeil Alexander-Walker 2+ assists; VJ Edgecombe 10+ points; P.J. Washington 10+ points; De'Aaron Fox 10+ points",
+  "est_hit": 0.3082,
+  "landed": true,
+  "verdict": "skip",
+  "price": 3.05
+ },
+ {
+  "slate_date": "2026-12-05",
+  "multi": "3-leg $2+",
+  "legs": "Onyeka Okongwu 10+ points; Victor Wembanyama 2+ assists; P.J. Washington 10+ points",
+  "est_hit": 0.4539,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.04
+ },
+ {
+  "slate_date": "2026-12-05",
+  "multi": "Second pick",
+  "legs": "Onyeka Okongwu 10+ points; LeBron James 15+ points; San Antonio Spurs San Antonio Spurs to win",
+  "est_hit": 0.4446,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.11
  }
 ]
