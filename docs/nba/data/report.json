@@ -42,5 +42,8 @@
   "9:54am PHI @ ATL: no new outs",
   "12:21pm SA @ DAL: no new outs"
  ],
- "close_fetches": 2
+ "close_fetches": 2,
+ "final_games": [
+  "PHI @ ATL"
+ ]
 }
