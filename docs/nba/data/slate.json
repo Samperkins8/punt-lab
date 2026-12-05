@@ -5,7 +5,7 @@
   "start": "2026-12-06T11:30:00+11:00",
   "favourite": "BOS",
   "spread": -5.5,
-  "total": 206.5,
+  "total": 205.5,
   "fav_win_prob": 0.677,
   "status": "Analysed"
  },
@@ -14,9 +14,9 @@
   "tip": "2:00pm",
   "start": "2026-12-06T14:00:00+11:00",
   "favourite": "POR",
-  "spread": -4.5,
+  "spread": -3.5,
   "total": 223.5,
-  "fav_win_prob": 0.646,
+  "fav_win_prob": 0.615,
   "status": "Analysed"
  }
 ]

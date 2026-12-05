@@ -7,7 +7,7 @@
   "stat": "assists",
   "line": 2,
   "market": "2+ assists",
-  "model_prob": 0.7741,
+  "model_prob": 0.774,
   "books": {
    "neds": 1.22,
    "tab": 1.25
@@ -45,7 +45,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.7689,
+  "model_prob": 0.768,
   "books": {
    "neds": 1.19,
    "tab": 1.21
@@ -64,7 +64,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7673,
+  "model_prob": 0.7666,
   "books": {
    "neds": 1.28,
    "tab": 1.18
@@ -83,7 +83,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.738,
+  "model_prob": 0.7388,
   "books": {
    "neds": 1.2,
    "tab": 1.27
@@ -121,7 +121,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7262,
+  "model_prob": 0.7254,
   "books": {
    "neds": 1.24,
    "tab": 1.22
@@ -140,7 +140,7 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.7242,
+  "model_prob": 0.7238,
   "books": {
    "neds": 1.22,
    "tab": 1.25
@@ -159,7 +159,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7113,
+  "model_prob": 0.7112,
   "books": {
    "neds": 1.35
   },
@@ -177,7 +177,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7094,
+  "model_prob": 0.7091,
   "books": {
    "neds": 1.25,
    "tab": 1.24
@@ -196,7 +196,7 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.707,
+  "model_prob": 0.7069,
   "books": {
    "neds": 1.32,
    "tab": 1.27
@@ -215,7 +215,7 @@
   "stat": "rebounds",
   "line": 10,
   "market": "10+ rebounds",
-  "model_prob": 0.7053,
+  "model_prob": 0.7052,
   "books": {
    "neds": 1.22,
    "tab": 1.24
@@ -253,13 +253,13 @@
   "stat": "win",
   "line": 1,
   "market": "Portland Trail Blazers to win",
-  "model_prob": 0.6203,
+  "model_prob": 0.6109,
   "books": {
    "tab": 1.58,
    "neds": 1.58
   },
   "best_price": 1.58,
-  "fair_price": 1.61,
+  "fair_price": 1.64,
   "questionable": false,
   "hits": 0,
   "games": 0
@@ -272,7 +272,7 @@
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.5684,
+  "model_prob": 0.5681,
   "books": {
    "neds": 1.64,
    "tab": 1.45
@@ -291,13 +291,13 @@
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.5379,
+  "model_prob": 0.5365,
   "books": {
    "neds": 1.58,
    "tab": 1.52
   },
   "best_price": 1.58,
-  "fair_price": 1.69,
+  "fair_price": 1.68,
   "questionable": false,
   "hits": 9,
   "games": 20
@@ -310,7 +310,7 @@
   "stat": "rebounds",
   "line": 12,
   "market": "12+ rebounds",
-  "model_prob": 0.5213,
+  "model_prob": 0.5207,
   "books": {
    "neds": 1.57,
    "tab": 1.56
@@ -329,7 +329,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.5007,
+  "model_prob": 0.5004,
   "books": {
    "neds": 1.9,
    "tab": 1.91
@@ -348,7 +348,7 @@
   "stat": "rebounds",
   "line": 8,
   "market": "8+ rebounds",
-  "model_prob": 0.4686,
+  "model_prob": 0.4682,
   "books": {
    "neds": 1.98,
    "tab": 1.85
@@ -367,7 +367,7 @@
   "stat": "rebounds",
   "line": 8,
   "market": "8+ rebounds",
-  "model_prob": 0.4663,
+  "model_prob": 0.4655,
   "books": {
    "neds": 1.73,
    "tab": 1.79
@@ -386,7 +386,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.4619,
+  "model_prob": 0.4617,
   "books": {
    "neds": 2.1,
    "tab": 2.15
@@ -405,7 +405,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.422,
+  "model_prob": 0.4211,
   "books": {
    "neds": 1.94,
    "tab": 1.75

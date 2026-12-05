@@ -1,15 +1,15 @@
 {
  "slate_date": "2026-12-06",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 3-leg $2+ on TAB $2.06 (needs $2.28). Note: only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.13 (needs $2.30). Note: only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Cade Cunningham (Out), Jalen Duren (Out), Taurean Prince (Out), Scotty Pippen Jr. (Out), Cameron Boozer (Out), Jerami Grant (Out), Gg Jackson (Out), Richie Saunders (Out), Jrue Holiday (Out), Yang Hansen (Out), Damian Lillard (Out), Vit Krejci (Out) and others",
- "graded": "Yesterday: 13 of 17 legs landed; 4-leg $3+ landed, 3-leg $2+ landed, Second pick landed.",
- "next_run": "Built 8:28am; re-checked before the first tip",
+ "graded": "",
+ "next_run": "Re-checked 10:17am: 2 multi(s) changed: 4-leg $3+, Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (2 games, 428 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-06T08:28:44.511567+11:00",
+ "updated_at": "2026-12-06T10:17:47.566960+11:00",
  "inj_snapshot": {
   "cade cunningham": "Out",
   "jalen duren": "Out",
@@ -31,5 +31,5 @@
   "SAME_GAME_OTHER": 0.04,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-06T09:38:00+11:00"
+ "rechecked_at": "2026-12-06T10:17:47.566960+11:00"
 }
