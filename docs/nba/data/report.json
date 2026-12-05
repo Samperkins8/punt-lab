@@ -3,7 +3,7 @@
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 4-leg $3+ on TAB $3.05 (needs $3.25). Note: only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Asa Newell (Out), Cj Mccollum (Out), Mouhamed Gueye (Out), Henri Veesaar (Out), Tobi Lawal (Out), Tarik Biberovic (Out), Dereck Lively Ii (Out), Sergio De Larrea (Out), Dean Wade (Out), Jaylen Brown (Out), Ariel Hukporti (Out), Tobias Harris (Out) and others",
  "graded": "",
- "next_run": "Re-checked 10:29am: no changes",
+ "next_run": "Late check 12:21pm — SA @ DAL: no new outs",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
@@ -35,10 +35,12 @@
  },
  "rechecked_at": "2026-12-05T10:29:38.108106+11:00",
  "late_checked": [
-  "PHI @ ATL"
+  "PHI @ ATL",
+  "SA @ DAL"
  ],
  "late_log": [
-  "9:54am PHI @ ATL: no new outs"
+  "9:54am PHI @ ATL: no new outs",
+  "12:21pm SA @ DAL: no new outs"
  ],
- "close_fetches": 1
+ "close_fetches": 2
 }
