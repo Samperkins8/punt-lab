@@ -1,18 +1,17 @@
 {
  "slate_date": "2026-12-07",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.22 (needs $2.32). Note: only 7 legs are 80%+ likely at $1.15+, so the long multi is short.",
- "injuries": "Norchad Omier (Out), Nae'Qwan Tomlin (Out), Evan Mobley (Out), Spencer Jones (Out), Yanic Konan Niederhauser (Out), Bradley Beal (Out), Jordan Miller (Out), Myles Turner (Out), Lamelo Ball (Out), Jaylen Clark (Out), Donte Divincenzo (Out), Anthony Edwards (Out) and others",
- "graded": "Yesterday: 10 of 14 legs landed; 4-leg $3+ missed, 3-leg $2+ missed, Second pick missed.",
- "next_run": "Late check 8:48am — ORL @ CLE, WSH @ NY: no new outs; 1 new leg worth a look; prices refreshed",
+ "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on TAB $2.22 (needs $2.33). Note: only 1 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "injuries": "Meleek Thomas (Out), Norchad Omier (Out), Nae'Qwan Tomlin (Out), Evan Mobley (Out), Spencer Jones (Out), Yanic Konan Niederhauser (Out), Bradley Beal (Out), Jordan Miller (Out), Myles Turner (Out), Jaden Mcdaniels (Out), Lamelo Ball (Out), Jaylen Clark (Out) and others",
+ "graded": "",
+ "next_run": "Re-checked 10:20am: 3 multi(s) changed: 4-leg $3+, 3-leg $2+, Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (4 games, 412 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-07T08:30:22.310756+11:00",
+ "updated_at": "2026-12-07T10:20:25.839667+11:00",
  "inj_snapshot": {
-  "meleek thomas": "Day-To-Day",
-  "jarrett allen": "Day-To-Day",
+  "meleek thomas": "Out",
   "norchad omier": "Out",
   "nae'qwan tomlin": "Out",
   "evan mobley": "Out",
@@ -21,13 +20,13 @@
   "bradley beal": "Out",
   "jordan miller": "Out",
   "myles turner": "Out",
-  "jaden mcdaniels": "Day-To-Day",
+  "jaden mcdaniels": "Out",
   "lamelo ball": "Out",
   "jaylen clark": "Out",
   "donte divincenzo": "Out",
   "anthony edwards": "Out",
+  "og anunoby": "Out",
   "jordan clarkson": "Out",
-  "og anunoby": "Day-To-Day",
   "jaden akins": "Day-To-Day",
   "jaylin williams": "Out",
   "jalen williams": "Out",
@@ -58,12 +57,12 @@
   "SAME_GAME_OTHER": 0.04,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-07T09:38:00+11:00",
- "late_refreshes": 1,
+ "rechecked_at": "2026-12-07T10:20:25.839667+11:00",
  "late_checked": [
   "ORL @ CLE",
   "WSH @ NY"
  ],
+ "late_refreshes": 1,
  "late_log": [
   "8:48am ORL @ CLE, WSH @ NY: no new outs; 1 new leg worth a look; prices refreshed"
  ]

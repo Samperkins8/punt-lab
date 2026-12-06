@@ -3,93 +3,70 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "desmond_bane_threes1",
-   "jaime_jaquez_jr_assists2",
-   "domantas_sabonis_points10",
-   "donovan_mitchell_points25"
+   "brook_lopez_threes1",
+   "brandon_ingram_points15",
+   "christian_braun_assists2",
+   "nikola_jokic_points20"
   ],
-  "legs_text": "Desmond Bane 1+ threes; Jaime Jaquez Jr. 2+ assists; Domantas Sabonis 10+ points; Donovan Mitchell 25+ points",
-  "est_hit": 0.3153,
-  "break_even": 3.17,
-  "priced_legs": "3 of 4",
-  "known_price": 2.58,
-  "fair_multi": 4.11,
-  "est_price": 3.0,
-  "book_prices": null,
-  "best_book": null,
-  "best_book_price": null,
-  "verdict": "check",
-  "value": null
+  "legs_text": "Brook Lopez 1+ threes; Brandon Ingram 15+ points; Christian Braun 2+ assists; Nikola Jokic 20+ points",
+  "est_hit": 0.2907,
+  "break_even": 3.44,
+  "priced_legs": "4 of 4",
+  "known_price": 3.1,
+  "fair_multi": null,
+  "est_price": 3.01,
+  "book_prices": {
+   "neds": 3.01
+  },
+  "best_book": "neds",
+  "best_book_price": 3.01,
+  "verdict": "skip",
+  "value": -0.125
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "jaime_jaquez_jr_assists2",
-   "brook_lopez_threes1",
-   "darryn_peterson_points15"
+   "shai_gilgeous-alexander_points25",
+   "ayo_dosunmu_points15",
+   "brook_lopez_threes1"
   ],
-  "legs_text": "Jaime Jaquez Jr. 2+ assists; Brook Lopez 1+ threes; Darryn Peterson 15+ points",
-  "est_hit": 0.4604,
-  "break_even": 2.17,
+  "legs_text": "Shai Gilgeous-Alexander 25+ points; Ayo Dosunmu 15+ points; Brook Lopez 1+ threes",
+  "est_hit": 0.4516,
+  "break_even": 2.21,
   "priced_legs": "3 of 3",
   "known_price": 1.97,
   "fair_multi": null,
-  "est_price": 2.03,
+  "est_price": 2.02,
   "book_prices": {
-   "neds": 2.03
+   "neds": 2.02
   },
   "best_book": "neds",
-  "best_book_price": 2.03,
+  "best_book_price": 2.02,
   "verdict": "skip",
-  "value": -0.0654
- },
- {
-  "multi": "Long multi 8+",
-  "rank": 3,
-  "leg_ids": [
-   "desmond_bane_threes1",
-   "terrence_shannon_jr_assists2",
-   "aj_dybantsa_assists2",
-   "kyshawn_george_points10",
-   "ace_bailey_points10",
-   "jaime_jaquez_jr_assists2",
-   "trae_young_points10"
-  ],
-  "legs_text": "Desmond Bane 1+ threes; Terrence Shannon Jr. 2+ assists; AJ Dybantsa 2+ assists; Kyshawn George 10+ points; Ace Bailey 10+ points; Jaime Jaquez Jr. 2+ assists; Trae Young 10+ points",
-  "est_hit": 0.2757,
-  "break_even": 3.63,
-  "priced_legs": "6 of 7",
-  "known_price": 2.63,
-  "fair_multi": 3.91,
-  "est_price": 3.06,
-  "book_prices": null,
-  "best_book": null,
-  "best_book_price": null,
-  "verdict": "check",
-  "value": null
+  "value": -0.0878
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "darryn_peterson_points15",
+   "jared_mccain_points10",
    "shai_gilgeous-alexander_points30"
   ],
-  "legs_text": "Darryn Peterson 15+ points; Shai Gilgeous-Alexander 30+ points",
-  "est_hit": 0.4306,
-  "break_even": 2.32,
+  "legs_text": "Jared McCain 10+ points; Shai Gilgeous-Alexander 30+ points",
+  "est_hit": 0.4293,
+  "break_even": 2.33,
   "priced_legs": "2 of 2",
-  "known_price": 2.14,
-  "fair_multi": 2.6,
+  "known_price": 2.19,
+  "fair_multi": 2.43,
   "est_price": 2.22,
   "book_prices": {
-   "neds": 2.22,
-   "tab": 2.07
+   "tab": 2.22,
+   "neds": 2.15
   },
-  "best_book": "neds",
+  "best_book": "tab",
   "best_book_price": 2.22,
   "verdict": "skip",
-  "value": -0.0441
+  "value": -0.047
  }
 ]
