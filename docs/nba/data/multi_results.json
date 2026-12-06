@@ -2733,5 +2733,32 @@
   "landed": true,
   "verdict": "skip",
   "price": 2.11
+ },
+ {
+  "slate_date": "2026-12-06",
+  "multi": "4-leg $3+",
+  "legs": "Jayson Tatum 20+ points; Ja Morant 15+ points; Toumani Camara 10+ points; Boston Celtics Boston Celtics to win",
+  "est_hit": 0.292,
+  "landed": false,
+  "verdict": "skip",
+  "price": 3.0
+ },
+ {
+  "slate_date": "2026-12-06",
+  "multi": "3-leg $2+",
+  "legs": "Kevin Huerter 2+ assists; Deni Avdija 20+ points; Toumani Camara 10+ points",
+  "est_hit": 0.4378,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.06
+ },
+ {
+  "slate_date": "2026-12-06",
+  "multi": "Second pick",
+  "legs": "John Collins 1+ threes; Portland Trail Blazers Portland Trail Blazers to win",
+  "est_hit": 0.4345,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.13
  }
 ]

@@ -3,74 +3,93 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "jayson_tatum_points20",
-   "ja_morant_points15",
-   "toumani_camara_points10",
-   "bos_win"
+   "desmond_bane_threes1",
+   "jaime_jaquez_jr_assists2",
+   "domantas_sabonis_points10",
+   "donovan_mitchell_points25"
   ],
-  "legs_text": "Jayson Tatum 20+ points; Ja Morant 15+ points; Toumani Camara 10+ points; Boston Celtics Boston Celtics to win",
-  "est_hit": 0.292,
-  "break_even": 3.42,
-  "priced_legs": "4 of 4",
-  "known_price": 2.96,
-  "fair_multi": 3.59,
+  "legs_text": "Desmond Bane 1+ threes; Jaime Jaquez Jr. 2+ assists; Domantas Sabonis 10+ points; Donovan Mitchell 25+ points",
+  "est_hit": 0.3153,
+  "break_even": 3.17,
+  "priced_legs": "3 of 4",
+  "known_price": 2.58,
+  "fair_multi": 4.11,
   "est_price": 3.0,
-  "book_prices": {
-   "neds": 3.0,
-   "tab": 2.88
-  },
-  "best_book": "neds",
-  "best_book_price": 3.0,
-  "verdict": "skip",
-  "value": -0.124,
-  "landed": false
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "kevin_huerter_assists2",
-   "deni_avdija_points20",
-   "toumani_camara_points10"
+   "jaime_jaquez_jr_assists2",
+   "brook_lopez_threes1",
+   "darryn_peterson_points15"
   ],
-  "legs_text": "Kevin Huerter 2+ assists; Deni Avdija 20+ points; Toumani Camara 10+ points",
-  "est_hit": 0.4378,
-  "break_even": 2.28,
+  "legs_text": "Jaime Jaquez Jr. 2+ assists; Brook Lopez 1+ threes; Darryn Peterson 15+ points",
+  "est_hit": 0.4604,
+  "break_even": 2.17,
   "priced_legs": "3 of 3",
-  "known_price": 1.96,
-  "fair_multi": 2.26,
-  "est_price": 2.06,
+  "known_price": 1.97,
+  "fair_multi": null,
+  "est_price": 2.03,
   "book_prices": {
-   "tab": 2.06,
-   "neds": 1.89
+   "neds": 2.03
   },
-  "best_book": "tab",
-  "best_book_price": 2.06,
+  "best_book": "neds",
+  "best_book_price": 2.03,
   "verdict": "skip",
-  "value": -0.0981,
-  "landed": false
+  "value": -0.0654
+ },
+ {
+  "multi": "Long multi 8+",
+  "rank": 3,
+  "leg_ids": [
+   "desmond_bane_threes1",
+   "terrence_shannon_jr_assists2",
+   "aj_dybantsa_assists2",
+   "kyshawn_george_points10",
+   "ace_bailey_points10",
+   "jaime_jaquez_jr_assists2",
+   "trae_young_points10"
+  ],
+  "legs_text": "Desmond Bane 1+ threes; Terrence Shannon Jr. 2+ assists; AJ Dybantsa 2+ assists; Kyshawn George 10+ points; Ace Bailey 10+ points; Jaime Jaquez Jr. 2+ assists; Trae Young 10+ points",
+  "est_hit": 0.2757,
+  "break_even": 3.63,
+  "priced_legs": "6 of 7",
+  "known_price": 2.63,
+  "fair_multi": 3.91,
+  "est_price": 3.06,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "john_collins_threes1",
-   "por_win"
+   "darryn_peterson_points15",
+   "shai_gilgeous-alexander_points30"
   ],
-  "legs_text": "John Collins 1+ threes; Portland Trail Blazers Portland Trail Blazers to win",
-  "est_hit": 0.4345,
-  "break_even": 2.3,
+  "legs_text": "Darryn Peterson 15+ points; Shai Gilgeous-Alexander 30+ points",
+  "est_hit": 0.4306,
+  "break_even": 2.32,
   "priced_legs": "2 of 2",
-  "known_price": 2.13,
-  "fair_multi": null,
-  "est_price": 2.13,
+  "known_price": 2.14,
+  "fair_multi": 2.6,
+  "est_price": 2.22,
   "book_prices": {
-   "neds": 2.13
+   "neds": 2.22,
+   "tab": 2.07
   },
   "best_book": "neds",
-  "best_book_price": 2.13,
+  "best_book_price": 2.22,
   "verdict": "skip",
-  "value": -0.0745,
-  "landed": false
+  "value": -0.0441
  }
 ]

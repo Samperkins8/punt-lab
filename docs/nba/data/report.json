@@ -1,29 +1,56 @@
 {
- "slate_date": "2026-12-06",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.13 (needs $2.30). Note: only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
- "injuries": "Cade Cunningham (Out), Jalen Duren (Out), Taurean Prince (Out), Scotty Pippen Jr. (Out), Cameron Boozer (Out), Jerami Grant (Out), Gg Jackson (Out), Richie Saunders (Out), Jrue Holiday (Out), Yang Hansen (Out), Damian Lillard (Out), Vit Krejci (Out) and others",
- "graded": "",
- "next_run": "Late check 1:17pm — MEM @ POR: no new outs",
+ "slate_date": "2026-12-07",
+ "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.22 (needs $2.32). Note: only 7 legs are 80%+ likely at $1.15+, so the long multi is short.",
+ "injuries": "Norchad Omier (Out), Nae'Qwan Tomlin (Out), Evan Mobley (Out), Spencer Jones (Out), Yanic Konan Niederhauser (Out), Bradley Beal (Out), Jordan Miller (Out), Myles Turner (Out), Lamelo Ball (Out), Jaylen Clark (Out), Donte Divincenzo (Out), Anthony Edwards (Out) and others",
+ "graded": "Yesterday: 10 of 14 legs landed; 4-leg $3+ missed, 3-leg $2+ missed, Second pick missed.",
+ "next_run": "Built 8:30am; re-checked before the first tip",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (4 games, 412 credits left)",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-06T10:17:47.566960+11:00",
+ "updated_at": "2026-12-07T08:30:22.310756+11:00",
  "inj_snapshot": {
-  "cade cunningham": "Out",
-  "jalen duren": "Out",
-  "taurean prince": "Out",
-  "scotty pippen jr.": "Out",
-  "cameron boozer": "Out",
-  "jerami grant": "Out",
-  "gg jackson": "Out",
-  "richie saunders": "Out",
-  "jrue holiday": "Out",
-  "yang hansen": "Out",
-  "damian lillard": "Out",
-  "vit krejci": "Out",
-  "shaedon sharpe": "Out"
+  "meleek thomas": "Day-To-Day",
+  "jarrett allen": "Day-To-Day",
+  "norchad omier": "Out",
+  "nae'qwan tomlin": "Out",
+  "evan mobley": "Out",
+  "spencer jones": "Out",
+  "yanic konan niederhauser": "Out",
+  "bradley beal": "Out",
+  "jordan miller": "Out",
+  "myles turner": "Out",
+  "jaden mcdaniels": "Day-To-Day",
+  "lamelo ball": "Out",
+  "jaylen clark": "Out",
+  "donte divincenzo": "Out",
+  "anthony edwards": "Out",
+  "jordan clarkson": "Out",
+  "og anunoby": "Day-To-Day",
+  "jaden akins": "Day-To-Day",
+  "jaylin williams": "Out",
+  "jalen williams": "Out",
+  "thomas sorber": "Out",
+  "cason wallace": "Out",
+  "chet holmgren": "Out",
+  "izaiyah nelson": "Out",
+  "noah penda": "Out",
+  "jonathan isaac": "Out",
+  "paolo banchero": "Out",
+  "dejounte murray": "Out",
+  "mark williams": "Out",
+  "zach lavine": "Out",
+  "ben simmons": "Out",
+  "svi mykhailiuk": "Out",
+  "josh green": "Out",
+  "lauri markkanen": "Out",
+  "jaren jackson jr.": "Out",
+  "deandre ayton": "Out",
+  "tristan vukcevic": "Out",
+  "felix okpara": "Suspension",
+  "justin champagnie": "Out",
+  "jamir watkins": "Out"
  },
  "links": {
   "SAME_GAME_REBOUNDS": 0.05,
@@ -31,18 +58,5 @@
   "SAME_GAME_OTHER": 0.04,
   "WIN_VS_OPPONENT": -0.2
  },
- "rechecked_at": "2026-12-06T10:17:47.566960+11:00",
- "close_fetches": 2,
- "late_checked": [
-  "BOS @ DET",
-  "MEM @ POR"
- ],
- "late_log": [
-  "10:44am BOS @ DET: no new outs",
-  "1:17pm MEM @ POR: no new outs"
- ],
- "final_games": [
-  "BOS @ DET",
-  "MEM @ POR"
- ]
+ "recheck_at": "2026-12-07T09:38:00+11:00"
 }
