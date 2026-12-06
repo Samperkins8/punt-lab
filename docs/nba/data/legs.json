@@ -57,7 +57,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.22
-  }
+  },
+  "actual": 3.0,
+  "landed": true,
+  "minutes_played": 31,
+  "expected_minutes": 27,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 25.2 points tonight, needs 20+. This season 25.9 a game over 20 games; last season 21.8 over 16. Tatum averaged 26.7 in the 16 games with George (25.9 across all 20), so he's predicted 0.6 points more tonight. Plays a bit worse on the road: 0.5 points fewer predicted. Slower game expected (-5% for pace). Bookies' line: 25.5.",
@@ -117,7 +122,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.24
-  }
+  },
+  "actual": 27.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 35,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 24.2 points tonight, needs 20+. This season 23.9 a game over 20 games; last season 23.8 over 69. Avdija averaged 20.7 in the 7 games with Morant (23.9 across all 20), so he's predicted 1.9 points fewer tonight. Plays a bit worse at home: 0.9 points fewer predicted. Slower game expected (-1% for pace). Tonight's line is 4 points tougher than his team's usual (favourites by 3.5), so they're expected to score less (-1%). Bookies' line: 26.5.",
@@ -417,7 +427,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.22
-  }
+  },
+  "actual": 22.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 7.7 rebounds tonight, needs 6+. This season 7.2 a game over 20 games; last season 10.0 over 16. Plays a bit worse on the road: 0.4 rebounds fewer predicted. Slower game expected (-3% for pace). Bookies' line: 7.5.",
@@ -477,7 +492,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.25
-  }
+  },
+  "actual": 6.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 35,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.7 threes tonight, needs 1+. This season 1.5 a game over 21 games; last season 1.3 over 70. Collins averaged 2.2 in the 6 games without Cunningham (1.5 across all 21), so he's predicted 0.4 threes more tonight. Slower game expected (-5% for pace). Tonight's line is 13 points tougher than his team's usual (underdogs by 5.5), so they're expected to score less (-6%). BOS gives up more to his position than average (+11%).",
@@ -535,7 +555,12 @@
   "late_was": null,
   "close_books": {
    "neds": 1.33
-  }
+  },
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 28,
+  "expected_minutes": 26,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.1 threes tonight, needs 1+. This season 1.4 a game over 22 games; last season 0.8 over 75. Cissoko averaged 0.5 in the 4 games without Lillard (1.4 across all 22), so he's predicted 0.4 threes fewer tonight. Slower game expected (-1% for pace). Tonight's line is 4 points tougher than his team's usual (favourites by 3.5), so they're expected to score less (-3%). MEM gives up more to his position than average (+4%). Bookies' line: 1.5.",
@@ -770,7 +795,9 @@
   "step_up": false,
   "note": "5.5-point favourite",
   "event_id": "401909452",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 1,
+  "landed": true
  },
  {
   "why": "Portland Trail Blazers are 3.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 61% chance to win, fair price $1.64. Pays $1.58 at TAB.",
