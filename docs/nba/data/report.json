@@ -3,7 +3,7 @@
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.22 (needs $2.32). Note: only 7 legs are 80%+ likely at $1.15+, so the long multi is short.",
  "injuries": "Norchad Omier (Out), Nae'Qwan Tomlin (Out), Evan Mobley (Out), Spencer Jones (Out), Yanic Konan Niederhauser (Out), Bradley Beal (Out), Jordan Miller (Out), Myles Turner (Out), Lamelo Ball (Out), Jaylen Clark (Out), Donte Divincenzo (Out), Anthony Edwards (Out) and others",
  "graded": "Yesterday: 10 of 14 legs landed; 4-leg $3+ missed, 3-leg $2+ missed, Second pick missed.",
- "next_run": "Built 8:30am; re-checked before the first tip",
+ "next_run": "Late check 8:48am — ORL @ CLE, WSH @ NY: no new outs; 1 new leg worth a look; prices refreshed",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (4 games, 412 credits left)",
@@ -58,5 +58,13 @@
   "SAME_GAME_OTHER": 0.04,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-07T09:38:00+11:00"
+ "recheck_at": "2026-12-07T09:38:00+11:00",
+ "late_refreshes": 1,
+ "late_checked": [
+  "ORL @ CLE",
+  "WSH @ NY"
+ ],
+ "late_log": [
+  "8:48am ORL @ CLE, WSH @ NY: no new outs; 1 new leg worth a look; prices refreshed"
+ ]
 }

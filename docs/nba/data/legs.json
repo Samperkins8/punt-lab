@@ -2,7 +2,7 @@
  {
   "why": "Predicted 3.6 threes tonight, needs 1+. This season 4.2 a game over 19 games; last season 2.0 over 84. Bane averaged 4.7 in the 15 games with Black (4.2 across all 19), so he's predicted 0.4 threes more tonight. Tonight's line is 3 points easier than his team's usual (underdogs by 1.5), so they're expected to score more (+2%). Bookies' line: 3.5.",
   "venue_shift": 0.06,
-  "pace_factor": 0.995,
+  "pace_factor": 0.996,
   "side_factor": 1.019,
   "underdog": true,
   "roster_overlap": 0.7,
@@ -29,14 +29,14 @@
   "avg_minutes": 34.5,
   "proj_minutes": 34.5,
   "proj_mean": 3.6,
-  "model_prob": 0.8833,
-  "raw_prob": 0.8672,
-  "fair_price": 1.26,
+  "model_prob": 0.8812,
+  "raw_prob": 0.8661,
+  "fair_price": 1.27,
   "implied": null,
   "edge": null,
   "hit_rate": 1.0,
   "market_line": 3.5,
-  "market_p_over": 0.45272283933893254,
+  "market_p_over": 0.4508978346116861,
   "books": null,
   "best_book": null,
   "open_books": null,
@@ -46,7 +46,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401937098",
-  "athlete_id": "4066320"
+  "athlete_id": "4066320",
+  "late_checked": "8:48am",
+  "late_was": null
  },
  {
   "why": "Predicted 3.0 assists tonight, needs 2+. This season 2.9 a game over 21 games; last season 4.7 over 76. Faster game expected (+2% for pace). Tonight's line is 7 points easier than his team's usual (underdogs by 2.5), so they're expected to score more (+2%). Bookies' line: 2.5.",
@@ -367,9 +369,9 @@
   "athlete_id": "4278073"
  },
  {
-  "why": "Predicted 27.5 points tonight, needs 20+. This season 25.0 a game over 21 games; last season 26.9 over 73. Mitchell averaged 28.0 in the 9 games without Mobley (25.0 across all 21), so he's predicted 1.9 points more tonight. Plays better at home: 0.8 points more predicted. ORL gives up more to his position than average (+7%). Bookies' line: 25.5.",
+  "why": "Predicted 27.6 points tonight, needs 20+. This season 25.0 a game over 21 games; last season 26.9 over 73. Mitchell averaged 28.0 in the 9 games without Mobley (25.0 across all 21), so he's predicted 1.9 points more tonight. Plays better at home: 0.8 points more predicted. ORL gives up more to his position than average (+7%). Bookies' line: 25.5.",
   "venue_shift": 0.81,
-  "pace_factor": 0.995,
+  "pace_factor": 0.996,
   "side_factor": 0.997,
   "underdog": false,
   "roster_overlap": 1.0,
@@ -395,9 +397,9 @@
   "minutes_factor": 1.0,
   "avg_minutes": 33.6,
   "proj_minutes": 33.6,
-  "proj_mean": 27.5,
+  "proj_mean": 27.6,
   "model_prob": 0.7709,
-  "raw_prob": 0.7601,
+  "raw_prob": 0.7602,
   "fair_price": 1.43,
   "implied": 0.8065,
   "edge": -0.0356,
@@ -417,7 +419,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937098",
-  "athlete_id": "3908809"
+  "athlete_id": "3908809",
+  "late_checked": "8:48am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.24
+  }
  },
  {
   "why": "Predicted 15.2 points tonight, needs 10+. This season 15.0 a game over 20 games; last season 15.8 over 19. Sabonis averaged 15.6 in the 13 games with Murray (15.0 across all 20), so he's predicted 0.4 points more tonight. Plays better on the road: 0.6 points more predicted. Faster game expected (+1% for pace). DEN gives up more to his position than average (+4%). Expected minutes 31.8 vs his usual 32.5. Bookies' line: 13.5.",
@@ -740,7 +747,7 @@
   "athlete_id": "4066648"
  },
  {
-  "why": "Predicted 1.5 threes tonight, needs 1+. This season 1.3 a game over 22 games; last season 1.9 over 83. Slower game expected (-2% for pace). Tonight's line is 4 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+3%).",
+  "why": "Predicted 1.4 threes tonight, needs 1+. This season 1.3 a game over 22 games; last season 1.9 over 83. Slower game expected (-2% for pace). Tonight's line is 4 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+3%). Bookies' line: 1.5.",
   "venue_shift": -0.16,
   "pace_factor": 0.984,
   "side_factor": 1.03,
@@ -768,15 +775,15 @@
   "minutes_factor": 1.0,
   "avg_minutes": 28.2,
   "proj_minutes": 28.2,
-  "proj_mean": 1.5,
-  "model_prob": 0.7502,
-  "raw_prob": 0.7774,
-  "fair_price": null,
+  "proj_mean": 1.4,
+  "model_prob": 0.7371,
+  "raw_prob": 0.7664,
+  "fair_price": 1.32,
   "implied": 0.8065,
-  "edge": -0.0563,
+  "edge": -0.0694,
   "hit_rate": 0.6364,
-  "market_line": null,
-  "market_p_over": null,
+  "market_line": 1.5,
+  "market_p_over": 0.4593133279264666,
   "books": {
    "neds": 1.24
   },
@@ -785,12 +792,17 @@
    "neds": 1.24
   },
   "best_price": 1.24,
-  "market_source": null,
+  "market_source": "AU bookies",
   "questionable": false,
   "step_up": false,
   "note": "",
   "event_id": "401937099",
-  "athlete_id": "3147657"
+  "athlete_id": "3147657",
+  "late_checked": "8:48am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.22
+  }
  },
  {
   "why": "Predicted 18.8 points tonight, needs 15+. This season 16.7 a game over 23 games. Peterson averaged 18.6 in the 15 games without Markkanen (16.7 across all 23), so he's predicted 1.5 points more tonight. Faster game expected (+2% for pace). Tonight's line is 6 points easier than his team's usual (favourites by 2.5), so they're expected to score more (+2%). MIL gives up more to his position than average (+2%). Bookies' line: 18.5.",
@@ -1008,7 +1020,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937099",
-  "athlete_id": "3147657"
+  "athlete_id": "3147657",
+  "late_checked": "8:48am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.12
+  }
  },
  {
   "why": "Predicted 1.4 threes tonight, needs 1+. This season 1.4 a game over 20 games; last season 0.7 over 43. Slower game expected (-1% for pace). Tonight's line is 3 points tougher than his team's usual (favourites by 7.5), so they're expected to score less (-2%). LAC gives up less to his position than average (-10%). Expected minutes 29.5 vs his usual 24.2. Bookies' line: 1.5.",
@@ -1282,7 +1299,7 @@
  {
   "why": "Predicted 1.5 threes tonight, needs 1+. This season 1.2 a game over 18 games; last season 1.5 over 54. ORL gives up less to his position than average (-3%).",
   "venue_shift": 0.12,
-  "pace_factor": 0.995,
+  "pace_factor": 0.996,
   "side_factor": 0.994,
   "underdog": false,
   "roster_overlap": 1.0,
@@ -1309,8 +1326,8 @@
   "avg_minutes": 27.7,
   "proj_minutes": 27.7,
   "proj_mean": 1.5,
-  "model_prob": 0.7339,
-  "raw_prob": 0.8181,
+  "model_prob": 0.734,
+  "raw_prob": 0.8184,
   "fair_price": null,
   "implied": 0.7576,
   "edge": -0.0236,
@@ -1330,12 +1347,17 @@
   "step_up": false,
   "note": "",
   "event_id": "401937098",
-  "athlete_id": "4576087"
+  "athlete_id": "4576087",
+  "late_checked": "8:48am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.32
+  }
  },
  {
-  "why": "Predicted 27.5 points tonight, needs 25+. This season 25.0 a game over 21 games; last season 26.9 over 73. Mitchell averaged 28.0 in the 9 games without Mobley (25.0 across all 21), so he's predicted 1.9 points more tonight. Plays better at home: 0.8 points more predicted. ORL gives up more to his position than average (+7%). Bookies' line: 25.5.",
+  "why": "Predicted 27.6 points tonight, needs 25+. This season 25.0 a game over 21 games; last season 26.9 over 73. Mitchell averaged 28.0 in the 9 games without Mobley (25.0 across all 21), so he's predicted 1.9 points more tonight. Plays better at home: 0.8 points more predicted. ORL gives up more to his position than average (+7%). Bookies' line: 25.5.",
   "venue_shift": 0.81,
-  "pace_factor": 0.995,
+  "pace_factor": 0.996,
   "side_factor": 0.997,
   "underdog": false,
   "roster_overlap": 1.0,
@@ -1361,12 +1383,12 @@
   "minutes_factor": 1.0,
   "avg_minutes": 33.6,
   "proj_minutes": 33.6,
-  "proj_mean": 27.5,
-  "model_prob": 0.5714,
-  "raw_prob": 0.6177,
+  "proj_mean": 27.6,
+  "model_prob": 0.5715,
+  "raw_prob": 0.6181,
   "fair_price": 1.9,
   "implied": 0.5814,
-  "edge": -0.01,
+  "edge": -0.0099,
   "hit_rate": 0.5238,
   "market_line": 25.5,
   "market_p_over": 0.48984500267236764,
@@ -1383,7 +1405,12 @@
   "step_up": true,
   "note": "",
   "event_id": "401937098",
-  "athlete_id": "3908809"
+  "athlete_id": "3908809",
+  "late_checked": "8:48am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.72
+  }
  },
  {
   "why": "Predicted 31.6 points tonight, needs 30+. This season 32.0 a game over 21 games; last season 31.1 over 68. Gilgeous-Alexander averaged 32.7 in the 18 games without Holmgren (32.0 across all 21), so he's predicted 0.6 points more tonight. Bookies' line: 30.5.",
@@ -1525,14 +1552,14 @@
   "avg_minutes": 33.7,
   "proj_minutes": 33.7,
   "proj_mean": 15.8,
-  "model_prob": 0.8198,
-  "raw_prob": 0.8355,
+  "model_prob": 0.8192,
+  "raw_prob": 0.8335,
   "fair_price": 1.22,
   "implied": 0.8547,
-  "edge": -0.0349,
+  "edge": -0.0355,
   "hit_rate": 0.9545,
   "market_line": 15.5,
-  "market_p_over": 0.5066666666666666,
+  "market_p_over": 0.5013193698532044,
   "books": {
    "neds": 1.16,
    "tab": 1.18
@@ -1548,7 +1575,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937099",
-  "athlete_id": "5174563"
+  "athlete_id": "5174563",
+  "late_checked": "8:48am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.16
+  }
  },
  {
   "why": "Predicted 15.0 points tonight, needs 10+. This season 17.3 a game over 22 games; last season 17.9 over 15. Young averaged 16.2 in the 18 games with Dybantsa (17.3 across all 22), so he's predicted 0.9 points fewer tonight. Slower game expected (-2% for pace). NY gives up less to his position than average (-5%). Bookies' line: 15.5.",
@@ -1603,7 +1635,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937099",
-  "athlete_id": "4277905"
+  "athlete_id": "4277905",
+  "late_checked": "8:48am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.18
+  }
  },
  {
   "why": "Predicted 3.2 assists tonight, needs 2+. This season 3.1 a game over 18 games. Slower game expected (-2% for pace). Bookies' line: 3.5.",
@@ -1635,14 +1672,14 @@
   "avg_minutes": 34.4,
   "proj_minutes": 34.4,
   "proj_mean": 3.2,
-  "model_prob": 0.8395,
-  "raw_prob": 0.8524,
+  "model_prob": 0.8388,
+  "raw_prob": 0.8511,
   "fair_price": 1.16,
   "implied": 0.8696,
-  "edge": -0.03,
+  "edge": -0.0307,
   "hit_rate": 0.8333,
   "market_line": 3.5,
-  "market_p_over": 0.43406159515662013,
+  "market_p_over": 0.430647043347641,
   "books": {
    "neds": 1.15
   },
@@ -1656,7 +1693,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937099",
-  "athlete_id": "5142718"
+  "athlete_id": "5142718",
+  "late_checked": "8:48am",
+  "late_was": null,
+  "close_books": {
+   "neds": 1.15
+  }
  },
  {
   "why": "Predicted 3.2 assists tonight, needs 2+. This season 3.0 a game over 20 games; last season 0.9 over 43. Slower game expected (-1% for pace). Expected minutes 29.5 vs his usual 24.2. Bookies' line: 3.5.",
@@ -1820,5 +1862,60 @@
   "note": "7.5-point favourite",
   "event_id": "401937100",
   "athlete_id": null
+ },
+ {
+  "why": "Predicted 3.4 assists tonight, needs 2+. This season 3.0 a game over 19 games; last season 4.1 over 84. Bookies' line: 3.5.",
+  "venue_shift": 0.2,
+  "pace_factor": 0.996,
+  "side_factor": 1.006,
+  "underdog": true,
+  "roster_overlap": 0.7,
+  "usual_starter": true,
+  "back_to_back": false,
+  "leg_id": "desmond_bane_assists2",
+  "player": "Desmond Bane",
+  "team": "ORL",
+  "game": "ORL @ CLE",
+  "market": "2+ assists",
+  "stat": "assists",
+  "line": 2,
+  "hits": 16,
+  "games": 19,
+  "log": "2, 0, 2, 4, 6, 1, 3, 0, 4, 2, 3, 5, 3, 3, 5, 5, 5, 2, 2",
+  "odds": 1.15,
+  "prior_mean": 4.1,
+  "prior_games": 84,
+  "context_label": null,
+  "context_detail": null,
+  "matchup": 0.989,
+  "context_shift": 0.0,
+  "minutes_factor": 1.0,
+  "avg_minutes": 34.5,
+  "proj_minutes": 34.5,
+  "proj_mean": 3.4,
+  "model_prob": 0.8415,
+  "raw_prob": 0.8559,
+  "fair_price": 1.18,
+  "implied": 0.8696,
+  "edge": -0.0281,
+  "hit_rate": 0.8421,
+  "market_line": 3.5,
+  "market_p_over": 0.43406159515662013,
+  "books": {
+   "neds": 1.15
+  },
+  "best_book": "neds",
+  "open_books": {
+   "neds": 1.15
+  },
+  "best_price": 1.15,
+  "market_source": "AU bookies",
+  "questionable": false,
+  "step_up": false,
+  "note": "",
+  "event_id": "401937098",
+  "athlete_id": "4066320",
+  "late_new": true,
+  "late_checked": "8:48am"
  }
 ]
