@@ -65,5 +65,13 @@
  "late_refreshes": 1,
  "late_log": [
   "8:48am ORL @ CLE, WSH @ NY: no new outs; 1 new leg worth a look; prices refreshed"
+ ],
+ "final_games": [
+  "LAC @ MIN",
+  "LAL @ OKC",
+  "MIL @ UTAH",
+  "ORL @ CLE",
+  "PHX @ HOU",
+  "WSH @ NY"
  ]
 }
