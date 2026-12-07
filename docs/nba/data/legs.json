@@ -164,7 +164,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937102",
-  "athlete_id": "3936299"
+  "athlete_id": "3936299",
+  "actual": 6.0,
+  "landed": true,
+  "minutes_played": 31,
+  "expected_minutes": 37,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 31.5 points tonight, needs 25+. This season 32.0 a game over 21 games; last season 31.1 over 68. Gilgeous-Alexander averaged 32.7 in the 18 games without Holmgren (32.0 across all 21), so he's predicted 0.6 points more tonight. Slower game expected (-1% for pace). Bookies' line: 30.5.",
@@ -279,7 +284,12 @@
   "step_up": false,
   "note": "blowout risk (DEN -14.5, he is on the underdog)",
   "event_id": "401937102",
-  "athlete_id": "3155942"
+  "athlete_id": "3155942",
+  "actual": 8.0,
+  "landed": false,
+  "minutes_played": 30,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.4 rebounds tonight, needs 4+. This season 6.0 a game over 5 games; last season 5.5 over 79. Slower game expected (-1% for pace). MIN gives up less to his position than average (-3%). Bookies' line: 5.5.",
@@ -624,7 +634,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937102",
-  "athlete_id": "3138196"
+  "athlete_id": "3138196",
+  "actual": 3.0,
+  "landed": false,
+  "minutes_played": 18,
+  "expected_minutes": 30,
+  "minutes_flag": "low"
  },
  {
   "why": "Predicted 1.4 threes tonight, needs 1+. This season 1.4 a game over 20 games; last season 0.7 over 43. Slower game expected (-2% for pace). Tonight's line is 4 points tougher than his team's usual (favourites by 6.5), so they're expected to score less (-3%). LAC gives up less to his position than average (-10%). Expected minutes 29.5 vs his usual 24.2. Bookies' line: 1.5.",
@@ -855,7 +870,12 @@
   "step_up": false,
   "note": "blowout risk (DEN -14.5, he is on the underdog)",
   "event_id": "401937102",
-  "athlete_id": "5142620"
+  "athlete_id": "5142620",
+  "actual": 22.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 18.2 points tonight, needs 15+. This season 15.0 a game over 5 games; last season 20.9 over 79. Slower game expected (-2% for pace). MIN gives up less to his position than average (-4%). Bookies' line: 18.5.",
@@ -968,7 +988,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937102",
-  "athlete_id": "4431767"
+  "athlete_id": "4431767",
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.5 threes tonight, needs 1+. This season 1.3 a game over 20 games; last season 1.7 over 66. Tonight's line is 13 points easier than his team's usual (favourites by 14.5), so they're expected to score more (+6%). SAC gives up more to his position than average (+5%). Bookies' line: 1.5.",
@@ -1023,7 +1048,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937102",
-  "athlete_id": "3112335"
+  "athlete_id": "3112335",
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 35,
+  "expected_minutes": 37,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 26.1 points tonight, needs 20+. This season 24.1 a game over 20 games; last season 27.3 over 66. Plays better at home: 1.0 points more predicted. Tonight's line is 13 points easier than his team's usual (favourites by 14.5), so they're expected to score more (+4%). SAC gives up more to his position than average (+8%). Bookies' line: 23.5.",
@@ -1078,7 +1108,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937102",
-  "athlete_id": "3112335"
+  "athlete_id": "3112335",
+  "actual": 30.0,
+  "landed": true,
+  "minutes_played": 35,
+  "expected_minutes": 37,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 10.6 rebounds tonight, needs 8+. This season 11.0 a game over 22 games; last season 9.4 over 47. Hartenstein averaged 11.6 in the 19 games without Holmgren (11.0 across all 22), so he's predicted 0.5 rebounds more tonight. Plays better at home: 0.6 rebounds more predicted. LAL gives up less to his position than average (-6%). Bookies' line: 10.5.",
@@ -1191,7 +1226,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401937102",
-  "athlete_id": "3936299"
+  "athlete_id": "3936299",
+  "actual": 15.0,
+  "landed": false,
+  "minutes_played": 31,
+  "expected_minutes": 37,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 18.6 points tonight, needs 15+. This season 19.9 a game over 21 games; last season 18.8 over 46. Garland averaged 21.1 in the 18 games with Hachimura (19.9 across all 21), so he's predicted 0.9 points more tonight. Plays a bit worse on the road: 0.5 points fewer predicted. Slower game expected (-2% for pace). Bookies' line: 18.5.",
