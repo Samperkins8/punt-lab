@@ -2760,5 +2760,32 @@
   "landed": false,
   "verdict": "skip",
   "price": 2.13
+ },
+ {
+  "slate_date": "2026-12-07",
+  "multi": "4-leg $3+",
+  "legs": "Brook Lopez 1+ threes; Brandon Ingram 15+ points; Christian Braun 2+ assists; Nikola Jokic 20+ points",
+  "est_hit": 0.2907,
+  "landed": false,
+  "verdict": "skip",
+  "price": 3.01
+ },
+ {
+  "slate_date": "2026-12-07",
+  "multi": "3-leg $2+",
+  "legs": "Shai Gilgeous-Alexander 25+ points; Ayo Dosunmu 15+ points; Brook Lopez 1+ threes",
+  "est_hit": 0.4516,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.02
+ },
+ {
+  "slate_date": "2026-12-07",
+  "multi": "Second pick",
+  "legs": "Jared McCain 10+ points; Shai Gilgeous-Alexander 30+ points",
+  "est_hit": 0.4293,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.22
  }
 ]

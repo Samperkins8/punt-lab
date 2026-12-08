@@ -3,73 +3,68 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "brook_lopez_threes1",
-   "brandon_ingram_points15",
-   "christian_braun_assists2",
-   "nikola_jokic_points20"
+   "derrick_white_points10",
+   "sa_win",
+   "de'aaron_fox_points10",
+   "onyeka_okongwu_points10"
   ],
-  "legs_text": "Brook Lopez 1+ threes; Brandon Ingram 15+ points; Christian Braun 2+ assists; Nikola Jokic 20+ points",
-  "est_hit": 0.2907,
-  "break_even": 3.44,
+  "legs_text": "Derrick White 10+ points; San Antonio Spurs San Antonio Spurs to win; De'Aaron Fox 10+ points; Onyeka Okongwu 10+ points",
+  "est_hit": 0.3065,
+  "break_even": 3.26,
   "priced_legs": "4 of 4",
-  "known_price": 3.1,
-  "fair_multi": null,
-  "est_price": 3.01,
+  "known_price": 2.9,
+  "fair_multi": 3.36,
+  "est_price": 3.03,
   "book_prices": {
-   "neds": 3.01
+   "neds": 3.03,
+   "tab": 2.8
   },
   "best_book": "neds",
-  "best_book_price": 3.01,
+  "best_book_price": 3.03,
   "verdict": "skip",
-  "value": -0.125,
-  "landed": false
+  "value": -0.0713
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "shai_gilgeous-alexander_points25",
-   "ayo_dosunmu_points15",
-   "brook_lopez_threes1"
+   "paul_george_threes1",
+   "onyeka_okongwu_points10",
+   "dylan_harper_points15"
   ],
-  "legs_text": "Shai Gilgeous-Alexander 25+ points; Ayo Dosunmu 15+ points; Brook Lopez 1+ threes",
-  "est_hit": 0.4516,
-  "break_even": 2.21,
-  "priced_legs": "3 of 3",
-  "known_price": 1.97,
-  "fair_multi": null,
-  "est_price": 2.02,
-  "book_prices": {
-   "neds": 2.02
-  },
-  "best_book": "neds",
-  "best_book_price": 2.02,
-  "verdict": "skip",
-  "value": -0.0878,
-  "landed": false
+  "legs_text": "Paul George 1+ threes; Onyeka Okongwu 10+ points; Dylan Harper 15+ points",
+  "est_hit": 0.4542,
+  "break_even": 2.2,
+  "priced_legs": "2 of 3",
+  "known_price": 1.84,
+  "fair_multi": 2.47,
+  "est_price": 2.08,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "jared_mccain_points10",
-   "shai_gilgeous-alexander_points30"
+   "paul_george_points15",
+   "bos_win"
   ],
-  "legs_text": "Jared McCain 10+ points; Shai Gilgeous-Alexander 30+ points",
-  "est_hit": 0.4293,
-  "break_even": 2.33,
+  "legs_text": "Paul George 15+ points; Boston Celtics Boston Celtics to win",
+  "est_hit": 0.473,
+  "break_even": 2.11,
   "priced_legs": "2 of 2",
-  "known_price": 2.19,
-  "fair_multi": 2.43,
-  "est_price": 2.22,
+  "known_price": 2.0,
+  "fair_multi": 2.27,
+  "est_price": 2.03,
   "book_prices": {
-   "tab": 2.22,
-   "neds": 2.15
+   "neds": 2.03
   },
-  "best_book": "tab",
-  "best_book_price": 2.22,
+  "best_book": "neds",
+  "best_book_price": 2.03,
   "verdict": "skip",
-  "value": -0.047,
-  "landed": false
+  "value": -0.0398
  }
 ]
