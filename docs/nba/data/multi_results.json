@@ -2787,5 +2787,32 @@
   "landed": false,
   "verdict": "skip",
   "price": 2.22
+ },
+ {
+  "slate_date": "2026-12-09",
+  "multi": "4-leg $3+",
+  "legs": "Derrick White 10+ points; San Antonio Spurs San Antonio Spurs to win; De'Aaron Fox 10+ points; Onyeka Okongwu 10+ points",
+  "est_hit": 0.3065,
+  "landed": true,
+  "verdict": "skip",
+  "price": 3.03
+ },
+ {
+  "slate_date": "2026-12-09",
+  "multi": "3-leg $2+",
+  "legs": "Paul George 1+ threes; Onyeka Okongwu 10+ points; Dylan Harper 15+ points",
+  "est_hit": 0.4542,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.08
+ },
+ {
+  "slate_date": "2026-12-09",
+  "multi": "Second pick",
+  "legs": "Paul George 15+ points; Boston Celtics Boston Celtics to win",
+  "est_hit": 0.473,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.03
  }
 ]
