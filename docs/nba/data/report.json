@@ -33,5 +33,9 @@
   "WIN_VS_OPPONENT": -0.2
  },
  "rechecked_at": "2026-12-08T18:50:52.282918+11:00",
- "status": "No games on Thu 10 Dec. Yesterday: 16 of 18 legs landed; 4-leg $3+ landed, 3-leg $2+ missed, Second pick missed."
+ "status": "No games on Thu 10 Dec. Yesterday: 16 of 18 legs landed; 4-leg $3+ landed, 3-leg $2+ missed, Second pick missed.",
+ "final_games": [
+  "BOS @ ATL",
+  "SA @ MEM"
+ ]
 }
