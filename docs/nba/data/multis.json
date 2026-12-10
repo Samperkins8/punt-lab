@@ -3,71 +3,95 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "derrick_white_points10",
-   "sa_win",
-   "de'aaron_fox_points10",
-   "onyeka_okongwu_points10"
+   "davion_mitchell_points10",
+   "kelly_oubre_jr_threes1",
+   "pelle_larsson_assists2",
+   "kevin_durant_points20"
   ],
-  "legs_text": "Derrick White 10+ points; San Antonio Spurs San Antonio Spurs to win; De'Aaron Fox 10+ points; Onyeka Okongwu 10+ points",
-  "est_hit": 0.3065,
-  "break_even": 3.26,
+  "legs_text": "Davion Mitchell 10+ points; Kelly Oubre Jr. 1+ threes; Pelle Larsson 2+ assists; Kevin Durant 20+ points",
+  "est_hit": 0.287,
+  "break_even": 3.48,
   "priced_legs": "4 of 4",
-  "known_price": 2.9,
-  "fair_multi": 3.36,
-  "est_price": 3.03,
+  "known_price": 3.04,
+  "fair_multi": null,
+  "est_price": 3.04,
   "book_prices": {
-   "neds": 3.03,
-   "tab": 2.8
+   "neds": 3.04
   },
   "best_book": "neds",
-  "best_book_price": 3.03,
+  "best_book_price": 3.04,
   "verdict": "skip",
-  "value": -0.0713,
-  "landed": true
+  "value": -0.1275
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "paul_george_threes1",
-   "onyeka_okongwu_points10",
-   "dylan_harper_points15"
+   "desmond_bane_threes1",
+   "jaime_jaquez_jr_assists2",
+   "kevin_durant_points20"
   ],
-  "legs_text": "Paul George 1+ threes; Onyeka Okongwu 10+ points; Dylan Harper 15+ points",
-  "est_hit": 0.4542,
-  "break_even": 2.2,
+  "legs_text": "Desmond Bane 1+ threes; Jaime Jaquez Jr. 2+ assists; Kevin Durant 20+ points",
+  "est_hit": 0.4121,
+  "break_even": 2.43,
   "priced_legs": "2 of 3",
-  "known_price": 1.84,
-  "fair_multi": 2.47,
-  "est_price": 2.08,
+  "known_price": 2.04,
+  "fair_multi": 2.79,
+  "est_price": 2.3,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": false
+  "value": null
+ },
+ {
+  "multi": "Long multi 8+",
+  "rank": 3,
+  "leg_ids": [
+   "amen_thompson_points10",
+   "desmond_bane_assists2",
+   "kevin_huerter_assists2",
+   "darryn_peterson_points10",
+   "pascal_siakam_assists2",
+   "brandin_podziemski_points10",
+   "davion_mitchell_points10",
+   "jaime_jaquez_jr_assists2"
+  ],
+  "legs_text": "Amen Thompson 10+ points; Desmond Bane 2+ assists; Kevin Huerter 2+ assists; Darryn Peterson 10+ points; Pascal Siakam 2+ assists; Brandin Podziemski 10+ points; Davion Mitchell 10+ points; Jaime Jaquez Jr. 2+ assists",
+  "est_hit": 0.2161,
+  "break_even": 4.63,
+  "priced_legs": "8 of 8",
+  "known_price": 3.63,
+  "fair_multi": null,
+  "est_price": 3.63,
+  "book_prices": {
+   "neds": 3.63
+  },
+  "best_book": "neds",
+  "best_book_price": 3.63,
+  "verdict": "skip",
+  "value": -0.2156
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "paul_george_points15",
-   "bos_win"
+   "nikola_jokic_threes1",
+   "karl-anthony_towns_points20"
   ],
-  "legs_text": "Paul George 15+ points; Boston Celtics Boston Celtics to win",
-  "est_hit": 0.473,
-  "break_even": 2.11,
+  "legs_text": "Nikola Jokic 1+ threes; Karl-Anthony Towns 20+ points",
+  "est_hit": 0.4321,
+  "break_even": 2.31,
   "priced_legs": "2 of 2",
-  "known_price": 2.0,
-  "fair_multi": 2.27,
-  "est_price": 2.03,
+  "known_price": 2.06,
+  "fair_multi": null,
+  "est_price": 2.06,
   "book_prices": {
-   "neds": 2.03
+   "neds": 2.06
   },
   "best_book": "neds",
-  "best_book_price": 2.03,
+  "best_book_price": 2.06,
   "verdict": "skip",
-  "value": -0.0398,
-  "landed": false
+  "value": -0.1099
  }
 ]
