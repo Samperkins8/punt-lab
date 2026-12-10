@@ -23,7 +23,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.9121,
+  "model_prob": 0.9118,
   "books": null,
   "best_price": null,
   "fair_price": 1.22,
@@ -39,7 +39,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.8969,
+  "model_prob": 0.8967,
   "books": null,
   "best_price": null,
   "fair_price": 1.24,
@@ -107,7 +107,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.8354,
+  "model_prob": 0.8353,
   "books": {
    "neds": 1.16,
    "tab": 1.13
@@ -126,7 +126,7 @@
   "stat": "assists",
   "line": 2,
   "market": "2+ assists",
-  "model_prob": 0.8336,
+  "model_prob": 0.8334,
   "books": {
    "neds": 1.19
   },
@@ -162,7 +162,7 @@
   "stat": "assists",
   "line": 2,
   "market": "2+ assists",
-  "model_prob": 0.8313,
+  "model_prob": 0.8312,
   "books": {
    "neds": 1.16
   },
@@ -216,7 +216,7 @@
   "stat": "rebounds",
   "line": 4,
   "market": "4+ rebounds",
-  "model_prob": 0.8216,
+  "model_prob": 0.8214,
   "books": {
    "neds": 1.17
   },
@@ -288,7 +288,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7991,
+  "model_prob": 0.7985,
   "books": {
    "neds": 1.22
   },
@@ -306,7 +306,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7956,
+  "model_prob": 0.7953,
   "books": {
    "neds": 1.2
   },
@@ -342,7 +342,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7938,
+  "model_prob": 0.7937,
   "books": {
    "neds": 1.2
   },
@@ -396,7 +396,7 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.7894,
+  "model_prob": 0.7898,
   "books": {
    "neds": 1.2
   },
@@ -414,7 +414,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7859,
+  "model_prob": 0.7858,
   "books": {
    "neds": 1.22
   },
@@ -539,7 +539,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7774,
+  "model_prob": 0.7775,
   "books": {
    "neds": 1.25
   },
@@ -550,22 +550,6 @@
   "games": 21
  },
  {
-  "leg_id": "darius_acuff_jr_assists4",
-  "player": "Darius Acuff Jr.",
-  "team": "SAC",
-  "game": "MIN @ SAC",
-  "stat": "assists",
-  "line": 4,
-  "market": "4+ assists",
-  "model_prob": 0.7768,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 21,
-  "games": 22
- },
- {
   "leg_id": "lebron_james_threes1",
   "player": "LeBron James",
   "team": "PHI",
@@ -573,7 +557,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7746,
+  "model_prob": 0.7753,
   "books": {
    "neds": 1.25
   },
@@ -584,23 +568,20 @@
   "games": 18
  },
  {
-  "leg_id": "de'andre_hunter_points10",
-  "player": "De'Andre Hunter",
+  "leg_id": "darius_acuff_jr_assists4",
+  "player": "Darius Acuff Jr.",
   "team": "SAC",
   "game": "MIN @ SAC",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7743,
-  "books": {
-   "neds": 1.24,
-   "tab": 1.17
-  },
-  "best_price": 1.24,
-  "fair_price": 1.28,
+  "stat": "assists",
+  "line": 4,
+  "market": "4+ assists",
+  "model_prob": 0.7752,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
   "questionable": false,
-  "hits": 12,
-  "games": 20
+  "hits": 21,
+  "games": 22
  },
  {
   "leg_id": "shai_gilgeous-alexander_points25",
@@ -620,6 +601,25 @@
   "questionable": false,
   "hits": 19,
   "games": 22
+ },
+ {
+  "leg_id": "de'andre_hunter_points10",
+  "player": "De'Andre Hunter",
+  "team": "SAC",
+  "game": "MIN @ SAC",
+  "stat": "points",
+  "line": 10,
+  "market": "10+ points",
+  "model_prob": 0.7737,
+  "books": {
+   "neds": 1.24,
+   "tab": 1.17
+  },
+  "best_price": 1.24,
+  "fair_price": 1.28,
+  "questionable": false,
+  "hits": 12,
+  "games": 20
  },
  {
   "leg_id": "min_win",
@@ -660,24 +660,6 @@
   "games": 21
  },
  {
-  "leg_id": "john_collins_threes1",
-  "player": "John Collins",
-  "team": "DET",
-  "game": "DET @ PHI",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7696,
-  "books": {
-   "neds": 1.26
-  },
-  "best_price": 1.26,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 13,
-  "games": 22
- },
- {
   "leg_id": "donovan_mitchell_points20",
   "player": "Donovan Mitchell",
   "team": "CLE",
@@ -693,6 +675,24 @@
   "fair_price": 1.38,
   "questionable": false,
   "hits": 18,
+  "games": 22
+ },
+ {
+  "leg_id": "john_collins_threes1",
+  "player": "John Collins",
+  "team": "DET",
+  "game": "DET @ PHI",
+  "stat": "threes",
+  "line": 1,
+  "market": "1+ threes",
+  "model_prob": 0.7688,
+  "books": {
+   "neds": 1.26
+  },
+  "best_price": 1.26,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 13,
   "games": 22
  },
  {
@@ -857,24 +857,6 @@
   "games": 20
  },
  {
-  "leg_id": "max_strus_assists2",
-  "player": "Max Strus",
-  "team": "LAC",
-  "game": "HOU @ LAC",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7595,
-  "books": {
-   "neds": 1.28
-  },
-  "best_price": 1.28,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 14,
-  "games": 16
- },
- {
   "leg_id": "brandon_miller_assists2",
   "player": "Brandon Miller",
   "team": "CHA",
@@ -911,6 +893,24 @@
   "games": 8
  },
  {
+  "leg_id": "max_strus_assists2",
+  "player": "Max Strus",
+  "team": "LAC",
+  "game": "HOU @ LAC",
+  "stat": "assists",
+  "line": 2,
+  "market": "2+ assists",
+  "model_prob": 0.7589,
+  "books": {
+   "neds": 1.28
+  },
+  "best_price": 1.28,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 14,
+  "games": 16
+ },
+ {
   "leg_id": "jonathan_kuminga_threes1",
   "player": "Jonathan Kuminga",
   "team": "MIN",
@@ -918,7 +918,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7568,
+  "model_prob": 0.7569,
   "books": {
    "neds": 1.22
   },
@@ -936,7 +936,7 @@
   "stat": "assists",
   "line": 2,
   "market": "2+ assists",
-  "model_prob": 0.7551,
+  "model_prob": 0.755,
   "books": {
    "neds": 1.26
   },
@@ -1063,7 +1063,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7457,
+  "model_prob": 0.7456,
   "books": {
    "neds": 1.28,
    "tab": 1.3
@@ -1082,7 +1082,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.745,
+  "model_prob": 0.7452,
   "books": {
    "neds": 1.2
   },
@@ -1118,7 +1118,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.7436,
+  "model_prob": 0.7434,
   "books": {
    "tab": 1.26,
    "neds": 1.3
@@ -1191,7 +1191,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7335,
+  "model_prob": 0.7333,
   "books": {
    "neds": 1.3
   },
@@ -1209,7 +1209,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7318,
+  "model_prob": 0.732,
   "books": {
    "neds": 1.2
   },
@@ -1246,7 +1246,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7311,
+  "model_prob": 0.7313,
   "books": {
    "neds": 1.33,
    "tab": 1.28
@@ -1265,7 +1265,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7299,
+  "model_prob": 0.7298,
   "books": {
    "neds": 1.2
   },
@@ -1320,7 +1320,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7249,
+  "model_prob": 0.7247,
   "books": {
    "neds": 1.33
   },
@@ -1374,7 +1374,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7204,
+  "model_prob": 0.7207,
   "books": {
    "neds": 1.28
   },
@@ -1429,7 +1429,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7161,
+  "model_prob": 0.7153,
   "books": {
    "neds": 1.33,
    "tab": 1.24
@@ -1466,7 +1466,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7142,
+  "model_prob": 0.7139,
   "books": {
    "neds": 1.35,
    "tab": 1.36
@@ -1503,7 +1503,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7118,
+  "model_prob": 0.7121,
   "books": {
    "neds": 1.42,
    "tab": 1.3
@@ -1533,6 +1533,24 @@
   "games": 22
  },
  {
+  "leg_id": "yaxel_lendeborg_points15",
+  "player": "Yaxel Lendeborg",
+  "team": "GS",
+  "game": "DEN @ GS",
+  "stat": "points",
+  "line": 15,
+  "market": "15+ points",
+  "model_prob": 0.7114,
+  "books": {
+   "neds": 1.33
+  },
+  "best_price": 1.33,
+  "fair_price": 1.44,
+  "questionable": false,
+  "hits": 15,
+  "games": 22
+ },
+ {
   "leg_id": "deni_avdija_rebounds6",
   "player": "Deni Avdija",
   "team": "POR",
@@ -1549,24 +1567,6 @@
   "questionable": false,
   "hits": 15,
   "games": 21
- },
- {
-  "leg_id": "yaxel_lendeborg_points15",
-  "player": "Yaxel Lendeborg",
-  "team": "GS",
-  "game": "DEN @ GS",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.711,
-  "books": {
-   "neds": 1.33
-  },
-  "best_price": 1.33,
-  "fair_price": 1.44,
-  "questionable": false,
-  "hits": 15,
-  "games": 22
  },
  {
   "leg_id": "ace_bailey_rebounds4",
@@ -1630,7 +1630,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.707,
+  "model_prob": 0.7071,
   "books": {
    "neds": 1.35
   },
@@ -1648,7 +1648,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7065,
+  "model_prob": 0.7066,
   "books": {
    "neds": 1.36,
    "tab": 1.4
@@ -1667,7 +1667,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7048,
+  "model_prob": 0.7047,
   "books": {
    "neds": 1.36
   },
@@ -1685,12 +1685,12 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.704,
+  "model_prob": 0.7041,
   "books": {
    "neds": 1.38
   },
   "best_price": 1.38,
-  "fair_price": 1.45,
+  "fair_price": 1.46,
   "questionable": false,
   "hits": 14,
   "games": 20
@@ -1703,7 +1703,7 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.7026,
+  "model_prob": 0.7027,
   "books": {
    "neds": 1.33
   },
@@ -1721,7 +1721,7 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.7018,
+  "model_prob": 0.7019,
   "books": {
    "neds": 1.35
   },
@@ -1739,7 +1739,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7007,
+  "model_prob": 0.7008,
   "books": {
    "neds": 1.38
   },
@@ -1788,25 +1788,6 @@
   "games": 0
  },
  {
-  "leg_id": "ind_win",
-  "player": "Indiana Pacers",
-  "team": "IND",
-  "game": "IND @ WSH",
-  "stat": "win",
-  "line": 1,
-  "market": "Indiana Pacers to win",
-  "model_prob": 0.6495,
-  "books": {
-   "tab": 1.52,
-   "neds": 1.52
-  },
-  "best_price": 1.52,
-  "fair_price": 1.54,
-  "questionable": false,
-  "hits": 0,
-  "games": 0
- },
- {
   "leg_id": "phi_win",
   "player": "Philadelphia 76ers",
   "team": "PHI",
@@ -1814,12 +1795,31 @@
   "stat": "win",
   "line": 1,
   "market": "Philadelphia 76ers to win",
-  "model_prob": 0.6408,
+  "model_prob": 0.65,
   "books": {
    "tab": 1.5,
    "neds": 1.5
   },
   "best_price": 1.5,
+  "fair_price": 1.54,
+  "questionable": false,
+  "hits": 0,
+  "games": 0
+ },
+ {
+  "leg_id": "ind_win",
+  "player": "Indiana Pacers",
+  "team": "IND",
+  "game": "IND @ WSH",
+  "stat": "win",
+  "line": 1,
+  "market": "Indiana Pacers to win",
+  "model_prob": 0.6404,
+  "books": {
+   "tab": 1.52,
+   "neds": 1.52
+  },
+  "best_price": 1.52,
   "fair_price": 1.56,
   "questionable": false,
   "hits": 0,
@@ -1852,7 +1852,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.6295,
+  "model_prob": 0.6296,
   "books": {
    "neds": 1.24
   },
@@ -1870,7 +1870,7 @@
   "stat": "threes",
   "line": 3,
   "market": "3+ threes",
-  "model_prob": 0.5948,
+  "model_prob": 0.5949,
   "books": {
    "neds": 1.28
   },
@@ -1906,7 +1906,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.5635,
+  "model_prob": 0.5633,
   "books": {
    "neds": 1.7
   },
@@ -1961,7 +1961,7 @@
   "stat": "rebounds",
   "line": 8,
   "market": "8+ rebounds",
-  "model_prob": 0.548,
+  "model_prob": 0.5485,
   "books": {
    "neds": 1.6
   },
@@ -1979,7 +1979,7 @@
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.5276,
+  "model_prob": 0.5277,
   "books": {
    "neds": 1.85
   },
@@ -2051,7 +2051,7 @@
   "stat": "threes",
   "line": 3,
   "market": "3+ threes",
-  "model_prob": 0.5057,
+  "model_prob": 0.5059,
   "books": {
    "neds": 1.44
   },
@@ -2069,7 +2069,7 @@
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.502,
+  "model_prob": 0.5025,
   "books": {
    "neds": 1.85
   },
@@ -2105,7 +2105,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.4947,
+  "model_prob": 0.4957,
   "books": {
    "neds": 1.9
   },
@@ -2160,7 +2160,7 @@
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.488,
+  "model_prob": 0.487,
   "books": {
    "tab": 1.68,
    "neds": 1.9
@@ -2179,7 +2179,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.4755,
+  "model_prob": 0.4746,
   "books": {
    "neds": 2.02
   },
@@ -2215,7 +2215,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.4742,
+  "model_prob": 0.4732,
   "books": {
    "neds": 1.87
   },
@@ -2233,7 +2233,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.4733,
+  "model_prob": 0.4724,
   "books": {
    "neds": 1.98,
    "tab": 1.8
@@ -2263,24 +2263,6 @@
   "games": 21
  },
  {
-  "leg_id": "max_strus_threes2",
-  "player": "Max Strus",
-  "team": "LAC",
-  "game": "HOU @ LAC",
-  "stat": "threes",
-  "line": 2,
-  "market": "2+ threes",
-  "model_prob": 0.4651,
-  "books": {
-   "neds": 1.95
-  },
-  "best_price": 1.95,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 7,
-  "games": 16
- },
- {
   "leg_id": "deni_avdija_rebounds8",
   "player": "Deni Avdija",
   "team": "POR",
@@ -2299,6 +2281,24 @@
   "games": 21
  },
  {
+  "leg_id": "max_strus_threes2",
+  "player": "Max Strus",
+  "team": "LAC",
+  "game": "HOU @ LAC",
+  "stat": "threes",
+  "line": 2,
+  "market": "2+ threes",
+  "model_prob": 0.4636,
+  "books": {
+   "neds": 1.95
+  },
+  "best_price": 1.95,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 7,
+  "games": 16
+ },
+ {
   "leg_id": "lebron_james_threes2",
   "player": "LeBron James",
   "team": "PHI",
@@ -2306,7 +2306,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.4607,
+  "model_prob": 0.4616,
   "books": {
    "neds": 2.1
   },
@@ -2324,7 +2324,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.4577,
+  "model_prob": 0.4568,
   "books": {
    "neds": 2.15
   },
@@ -2342,7 +2342,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.4445,
+  "model_prob": 0.4461,
   "books": {
    "neds": 2.25,
    "tab": 1.95
@@ -2361,7 +2361,7 @@
   "stat": "rebounds",
   "line": 8,
   "market": "8+ rebounds",
-  "model_prob": 0.4432,
+  "model_prob": 0.4435,
   "books": {
    "neds": 2.1
   },
@@ -2379,7 +2379,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.4427,
+  "model_prob": 0.442,
   "books": {
    "neds": 2.05
   },
@@ -2452,7 +2452,7 @@
   "stat": "rebounds",
   "line": 8,
   "market": "8+ rebounds",
-  "model_prob": 0.4257,
+  "model_prob": 0.426,
   "books": {
    "neds": 2.0
   },
@@ -2470,7 +2470,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.425,
+  "model_prob": 0.4254,
   "books": {
    "neds": 2.0
   },
@@ -2481,22 +2481,6 @@
   "games": 22
  },
  {
-  "leg_id": "darius_acuff_jr_assists6",
-  "player": "Darius Acuff Jr.",
-  "team": "SAC",
-  "game": "MIN @ SAC",
-  "stat": "assists",
-  "line": 6,
-  "market": "6+ assists",
-  "model_prob": 0.4213,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 14,
-  "games": 22
- },
- {
   "leg_id": "ayo_dosunmu_points20",
   "player": "Ayo Dosunmu",
   "team": "MIN",
@@ -2504,7 +2488,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.4208,
+  "model_prob": 0.4201,
   "books": {
    "neds": 2.02,
    "tab": 1.8
@@ -2534,6 +2518,22 @@
   "games": 24
  },
  {
+  "leg_id": "darius_acuff_jr_assists6",
+  "player": "Darius Acuff Jr.",
+  "team": "SAC",
+  "game": "MIN @ SAC",
+  "stat": "assists",
+  "line": 6,
+  "market": "6+ assists",
+  "model_prob": 0.419,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 14,
+  "games": 22
+ },
+ {
   "leg_id": "jarrett_allen_points15",
   "player": "Jarrett Allen",
   "team": "CLE",
@@ -2559,7 +2559,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.4077,
+  "model_prob": 0.4078,
   "books": {
    "neds": 2.35
   },
@@ -2577,7 +2577,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.4073,
+  "model_prob": 0.4077,
   "books": {
    "neds": 2.1
   },
@@ -2613,7 +2613,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.4054,
+  "model_prob": 0.4046,
   "books": {
    "neds": 1.92
   },
@@ -2631,7 +2631,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.403,
+  "model_prob": 0.4044,
   "books": {
    "neds": 2.02,
    "tab": 2.12
@@ -2662,6 +2662,25 @@
   "games": 20
  },
  {
+  "leg_id": "lebron_james_points20",
+  "player": "LeBron James",
+  "team": "PHI",
+  "game": "DET @ PHI",
+  "stat": "points",
+  "line": 20,
+  "market": "20+ points",
+  "model_prob": 0.4008,
+  "books": {
+   "neds": 2.3,
+   "tab": 2.6
+  },
+  "best_price": 2.6,
+  "fair_price": 2.56,
+  "questionable": false,
+  "hits": 9,
+  "games": 18
+ },
+ {
   "leg_id": "de'andre_hunter_points15",
   "player": "De'Andre Hunter",
   "team": "SAC",
@@ -2669,7 +2688,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.4008,
+  "model_prob": 0.4002,
   "books": {
    "neds": 1.92,
    "tab": 1.58
@@ -2679,24 +2698,5 @@
   "questionable": false,
   "hits": 10,
   "games": 20
- },
- {
-  "leg_id": "lebron_james_points20",
-  "player": "LeBron James",
-  "team": "PHI",
-  "game": "DET @ PHI",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.4005,
-  "books": {
-   "neds": 2.3,
-   "tab": 2.6
-  },
-  "best_price": 2.6,
-  "fair_price": 2.57,
-  "questionable": false,
-  "hits": 9,
-  "games": 18
  }
 ]

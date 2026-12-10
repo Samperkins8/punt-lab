@@ -9,8 +9,8 @@
    "kevin_durant_points20"
   ],
   "legs_text": "Davion Mitchell 10+ points; Kelly Oubre Jr. 1+ threes; Pelle Larsson 2+ assists; Kevin Durant 20+ points",
-  "est_hit": 0.287,
-  "break_even": 3.48,
+  "est_hit": 0.2866,
+  "break_even": 3.49,
   "priced_legs": "4 of 4",
   "known_price": 3.04,
   "fair_multi": null,
@@ -21,7 +21,7 @@
   "best_book": "neds",
   "best_book_price": 3.04,
   "verdict": "skip",
-  "value": -0.1275
+  "value": -0.1287
  },
  {
   "multi": "3-leg $2+",
@@ -32,7 +32,7 @@
    "kevin_durant_points20"
   ],
   "legs_text": "Desmond Bane 1+ threes; Jaime Jaquez Jr. 2+ assists; Kevin Durant 20+ points",
-  "est_hit": 0.4121,
+  "est_hit": 0.4118,
   "break_even": 2.43,
   "priced_legs": "2 of 3",
   "known_price": 2.04,
@@ -76,22 +76,22 @@
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "nikola_jokic_threes1",
+   "shai_gilgeous-alexander_points25",
    "karl-anthony_towns_points20"
   ],
-  "legs_text": "Nikola Jokic 1+ threes; Karl-Anthony Towns 20+ points",
-  "est_hit": 0.4321,
-  "break_even": 2.31,
+  "legs_text": "Shai Gilgeous-Alexander 25+ points; Karl-Anthony Towns 20+ points",
+  "est_hit": 0.4301,
+  "break_even": 2.33,
   "priced_legs": "2 of 2",
-  "known_price": 2.06,
-  "fair_multi": null,
-  "est_price": 2.06,
+  "known_price": 2.03,
+  "fair_multi": 2.56,
+  "est_price": 2.11,
   "book_prices": {
-   "neds": 2.06
+   "neds": 2.11
   },
   "best_book": "neds",
-  "best_book_price": 2.06,
+  "best_book_price": 2.11,
   "verdict": "skip",
-  "value": -0.1099
+  "value": -0.0925
  }
 ]

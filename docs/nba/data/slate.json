@@ -15,7 +15,7 @@
   "start": "2026-12-11T11:00:00+11:00",
   "favourite": "ORL",
   "spread": -7.5,
-  "total": 220.5,
+  "total": 221.5,
   "fav_win_prob": 0.734,
   "status": "Analysed"
  },
@@ -24,9 +24,9 @@
   "tip": "11:00am",
   "start": "2026-12-11T11:00:00+11:00",
   "favourite": "IND",
-  "spread": -5.5,
+  "spread": -4.5,
   "total": 232.5,
-  "fav_win_prob": 0.677,
+  "fav_win_prob": 0.646,
   "status": "Analysed"
  },
  {
@@ -34,9 +34,9 @@
   "tip": "11:00am",
   "start": "2026-12-11T11:00:00+11:00",
   "favourite": "PHI",
-  "spread": -4.5,
+  "spread": -5.5,
   "total": 213.5,
-  "fav_win_prob": 0.646,
+  "fav_win_prob": 0.677,
   "status": "Analysed"
  },
  {
@@ -115,7 +115,7 @@
   "start": "2026-12-11T14:00:00+11:00",
   "favourite": "MIN",
   "spread": -9.5,
-  "total": 217.5,
+  "total": 216.5,
   "fav_win_prob": 0.786,
   "status": "Analysed"
  },
@@ -125,7 +125,7 @@
   "start": "2026-12-11T14:30:00+11:00",
   "favourite": "HOU",
   "spread": -8.5,
-  "total": 221.5,
+  "total": 220.5,
   "fav_win_prob": 0.761,
   "status": "Analysed"
  }

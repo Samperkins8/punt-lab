@@ -1,15 +1,15 @@
 {
  "slate_date": "2026-12-11",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.06 (needs $2.31).",
+ "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.11 (needs $2.33).",
  "injuries": "Moritz Wagner (Out), Nolan Traore (Out), Kon Knueppel (Out), Caleb Wilson (Out), Craig Porter Jr. (Out), Evan Mobley (Out), Norchad Omier (Out), Nae'Qwan Tomlin (Out), Dereck Lively Ii (Out), Tarik Biberovic (Out), Sergio De Larrea (Out), Spencer Jones (Out) and others",
  "graded": "",
- "next_run": "Built 8:02pm; re-checked before the first tip",
+ "next_run": "Re-checked 9:44pm: 1 multi(s) changed: Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (6 games, 380 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-10T20:02:43.769803+11:00",
+ "updated_at": "2026-12-10T21:44:36.127688+11:00",
  "inj_snapshot": {
   "moritz wagner": "Out",
   "nolan traore": "Out",
@@ -98,5 +98,5 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-11T09:38:00+11:00"
+ "rechecked_at": "2026-12-10T21:44:36.127688+11:00"
 }
