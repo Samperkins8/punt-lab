@@ -16,10 +16,10 @@
   "fair_multi": 3.88,
   "est_price": 3.07,
   "book_prices": {
-   "neds": 3.07,
-   "tab": 3.07
+   "tab": 3.07,
+   "neds": 3.07
   },
-  "best_book": "neds",
+  "best_book": "tab",
   "best_book_price": 3.07,
   "verdict": "skip",
   "value": -0.0667

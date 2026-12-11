@@ -1,15 +1,15 @@
 {
  "slate_date": "2026-12-12",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 4-leg $3+ on Neds $3.07 (needs $3.29). Note: 3-leg $2+ shares 2 players with 4-leg $3+: the slate is thin; only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 4-leg $3+ on TAB $3.07 (needs $3.29). Note: 3-leg $2+ shares 2 players with 4-leg $3+: the slate is thin; only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Luke Kornet (Out), Tobias Harris (Out), Keldon Johnson (Out), Jayden Quaintance (Out)",
- "graded": "Yesterday: 33 of 41 legs landed; 4-leg $3+ missed, 3-leg $2+ landed, Long multi 8+ missed, Second pick landed.",
- "next_run": "Built 9:38pm; re-checked before the first tip",
+ "graded": "",
+ "next_run": "Re-checked 10:44pm: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (1 games, 370 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-11T21:38:19.938486+11:00",
+ "updated_at": "2026-12-11T22:44:56.764057+11:00",
  "inj_snapshot": {
   "luke kornet": "Out",
   "tobias harris": "Out",
@@ -24,5 +24,5 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-12T09:38:00+11:00"
+ "rechecked_at": "2026-12-11T22:44:56.764057+11:00"
 }
