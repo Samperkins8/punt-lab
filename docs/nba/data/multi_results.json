@@ -2814,5 +2814,41 @@
   "landed": false,
   "verdict": "skip",
   "price": 2.03
+ },
+ {
+  "slate_date": "2026-12-11",
+  "multi": "4-leg $3+",
+  "legs": "Davion Mitchell 10+ points; Kelly Oubre Jr. 1+ threes; Pelle Larsson 2+ assists; Kevin Durant 20+ points",
+  "est_hit": 0.2866,
+  "landed": false,
+  "verdict": "skip",
+  "price": 3.04
+ },
+ {
+  "slate_date": "2026-12-11",
+  "multi": "3-leg $2+",
+  "legs": "Desmond Bane 1+ threes; Jaime Jaquez Jr. 2+ assists; Kevin Durant 20+ points",
+  "est_hit": 0.4118,
+  "landed": true,
+  "verdict": "check",
+  "price": 2.3
+ },
+ {
+  "slate_date": "2026-12-11",
+  "multi": "Long multi 8+",
+  "legs": "Amen Thompson 10+ points; Desmond Bane 2+ assists; Kevin Huerter 2+ assists; Darryn Peterson 10+ points; Pascal Siakam 2+ assists; Brandin Podziemski 10+ points; Davion Mitchell 10+ points; Jaime Jaquez Jr. 2+ assists",
+  "est_hit": 0.2161,
+  "landed": false,
+  "verdict": "skip",
+  "price": 3.63
+ },
+ {
+  "slate_date": "2026-12-11",
+  "multi": "Second pick",
+  "legs": "Shai Gilgeous-Alexander 25+ points; Karl-Anthony Towns 20+ points",
+  "est_hit": 0.4301,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.11
  }
 ]

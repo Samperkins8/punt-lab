@@ -3,95 +3,73 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "davion_mitchell_points10",
-   "kelly_oubre_jr_threes1",
-   "pelle_larsson_assists2",
-   "kevin_durant_points20"
+   "jayson_tatum_points20",
+   "de'aaron_fox_points10",
+   "payton_pritchard_points10",
+   "derrick_white_points10"
   ],
-  "legs_text": "Davion Mitchell 10+ points; Kelly Oubre Jr. 1+ threes; Pelle Larsson 2+ assists; Kevin Durant 20+ points",
-  "est_hit": 0.2866,
-  "break_even": 3.49,
+  "legs_text": "Jayson Tatum 20+ points; De'Aaron Fox 10+ points; Payton Pritchard 10+ points; Derrick White 10+ points",
+  "est_hit": 0.304,
+  "break_even": 3.29,
   "priced_legs": "4 of 4",
-  "known_price": 3.04,
-  "fair_multi": null,
-  "est_price": 3.04,
+  "known_price": 3.07,
+  "fair_multi": 3.88,
+  "est_price": 3.07,
   "book_prices": {
-   "neds": 3.04
+   "neds": 3.07,
+   "tab": 3.07
   },
   "best_book": "neds",
-  "best_book_price": 3.04,
+  "best_book_price": 3.07,
   "verdict": "skip",
-  "value": -0.1287
+  "value": -0.0667
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "desmond_bane_threes1",
-   "jaime_jaquez_jr_assists2",
-   "kevin_durant_points20"
+   "jayson_tatum_points20",
+   "de'aaron_fox_points10",
+   "stephon_castle_rebounds4"
   ],
-  "legs_text": "Desmond Bane 1+ threes; Jaime Jaquez Jr. 2+ assists; Kevin Durant 20+ points",
-  "est_hit": 0.4118,
-  "break_even": 2.43,
-  "priced_legs": "2 of 3",
-  "known_price": 2.04,
-  "fair_multi": 2.79,
-  "est_price": 2.3,
-  "book_prices": null,
-  "best_book": null,
-  "best_book_price": null,
-  "verdict": "check",
-  "value": null
- },
- {
-  "multi": "Long multi 8+",
-  "rank": 3,
-  "leg_ids": [
-   "amen_thompson_points10",
-   "desmond_bane_assists2",
-   "kevin_huerter_assists2",
-   "darryn_peterson_points10",
-   "pascal_siakam_assists2",
-   "brandin_podziemski_points10",
-   "davion_mitchell_points10",
-   "jaime_jaquez_jr_assists2"
-  ],
-  "legs_text": "Amen Thompson 10+ points; Desmond Bane 2+ assists; Kevin Huerter 2+ assists; Darryn Peterson 10+ points; Pascal Siakam 2+ assists; Brandin Podziemski 10+ points; Davion Mitchell 10+ points; Jaime Jaquez Jr. 2+ assists",
-  "est_hit": 0.2161,
-  "break_even": 4.63,
-  "priced_legs": "8 of 8",
-  "known_price": 3.63,
-  "fair_multi": null,
-  "est_price": 3.63,
+  "legs_text": "Jayson Tatum 20+ points; De'Aaron Fox 10+ points; Stephon Castle 4+ rebounds",
+  "est_hit": 0.4324,
+  "break_even": 2.31,
+  "priced_legs": "3 of 3",
+  "known_price": 2.0,
+  "fair_multi": 2.31,
+  "est_price": 2.03,
   "book_prices": {
-   "neds": 3.63
+   "tab": 2.03,
+   "neds": 1.97
   },
-  "best_book": "neds",
-  "best_book_price": 3.63,
+  "best_book": "tab",
+  "best_book_price": 2.03,
   "verdict": "skip",
-  "value": -0.2156
+  "value": -0.1222
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "shai_gilgeous-alexander_points25",
-   "karl-anthony_towns_points20"
+   "de'aaron_fox_points10",
+   "paul_george_rebounds4",
+   "derrick_white_points10"
   ],
-  "legs_text": "Shai Gilgeous-Alexander 25+ points; Karl-Anthony Towns 20+ points",
-  "est_hit": 0.4301,
-  "break_even": 2.33,
-  "priced_legs": "2 of 2",
-  "known_price": 2.03,
-  "fair_multi": 2.56,
-  "est_price": 2.11,
+  "legs_text": "De'Aaron Fox 10+ points; Paul George 4+ rebounds; Derrick White 10+ points",
+  "est_hit": 0.3872,
+  "break_even": 2.58,
+  "priced_legs": "3 of 3",
+  "known_price": 2.37,
+  "fair_multi": 2.6,
+  "est_price": 2.38,
   "book_prices": {
-   "neds": 2.11
+   "tab": 2.38,
+   "neds": 2.33
   },
-  "best_book": "neds",
-  "best_book_price": 2.11,
+  "best_book": "tab",
+  "best_book_price": 2.38,
   "verdict": "skip",
-  "value": -0.0925
+  "value": -0.0785
  }
 ]
