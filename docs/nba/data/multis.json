@@ -3,73 +3,98 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "jayson_tatum_points20",
-   "de'aaron_fox_points10",
-   "payton_pritchard_points10",
-   "derrick_white_points10"
+   "terrence_shannon_jr_points10",
+   "ja_morant_points15",
+   "devin_booker_points20",
+   "jalen_brunson_points25"
   ],
-  "legs_text": "Jayson Tatum 20+ points; De'Aaron Fox 10+ points; Payton Pritchard 10+ points; Derrick White 10+ points",
-  "est_hit": 0.304,
-  "break_even": 3.29,
+  "legs_text": "Terrence Shannon Jr. 10+ points; Ja Morant 15+ points; Devin Booker 20+ points; Jalen Brunson 25+ points",
+  "est_hit": 0.2894,
+  "break_even": 3.46,
   "priced_legs": "4 of 4",
-  "known_price": 3.07,
-  "fair_multi": 3.88,
-  "est_price": 3.07,
+  "known_price": 2.88,
+  "fair_multi": 3.86,
+  "est_price": 3.0,
   "book_prices": {
-   "tab": 3.07,
-   "neds": 3.07
+   "neds": 3.0
   },
-  "best_book": "tab",
-  "best_book_price": 3.07,
+  "best_book": "neds",
+  "best_book_price": 3.0,
   "verdict": "skip",
-  "value": -0.0667
+  "value": -0.1318
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "jayson_tatum_points20",
-   "de'aaron_fox_points10",
-   "stephon_castle_rebounds4"
+   "aaron_wiggins_points10",
+   "jalen_brunson_points20",
+   "onyeka_okongwu_points10"
   ],
-  "legs_text": "Jayson Tatum 20+ points; De'Aaron Fox 10+ points; Stephon Castle 4+ rebounds",
-  "est_hit": 0.4324,
-  "break_even": 2.31,
+  "legs_text": "Aaron Wiggins 10+ points; Jalen Brunson 20+ points; Onyeka Okongwu 10+ points",
+  "est_hit": 0.4817,
+  "break_even": 2.08,
   "priced_legs": "3 of 3",
-  "known_price": 2.0,
-  "fair_multi": 2.31,
-  "est_price": 2.03,
+  "known_price": 1.85,
+  "fair_multi": 1.88,
+  "est_price": 2.0,
   "book_prices": {
-   "tab": 2.03,
-   "neds": 1.97
+   "tab": 2.0,
+   "neds": 1.7
   },
   "best_book": "tab",
-  "best_book_price": 2.03,
+  "best_book_price": 2.0,
   "verdict": "skip",
-  "value": -0.1222
+  "value": -0.0366
+ },
+ {
+  "multi": "Long multi 8+",
+  "rank": 3,
+  "leg_ids": [
+   "klay_thompson_threes1",
+   "anthony_black_assists2",
+   "jamal_murray_threes1",
+   "jaime_jaquez_jr_assists2",
+   "brandon_miller_assists2",
+   "lauri_markkanen_threes1",
+   "jonathan_kuminga_assists2",
+   "jaden_mcdaniels_rebounds4"
+  ],
+  "legs_text": "Klay Thompson 1+ threes; Anthony Black 2+ assists; Jamal Murray 1+ threes; Jaime Jaquez Jr. 2+ assists; Brandon Miller 2+ assists; Lauri Markkanen 1+ threes; Jonathan Kuminga 2+ assists; Jaden McDaniels 4+ rebounds",
+  "est_hit": 0.2649,
+  "break_even": 3.78,
+  "priced_legs": "5 of 8",
+  "known_price": 2.1,
+  "fair_multi": null,
+  "est_price": 3.38,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "de'aaron_fox_points10",
-   "paul_george_rebounds4",
-   "derrick_white_points10"
+   "aaron_wiggins_points10",
+   "onyeka_okongwu_points10",
+   "mem_win"
   ],
-  "legs_text": "De'Aaron Fox 10+ points; Paul George 4+ rebounds; Derrick White 10+ points",
-  "est_hit": 0.3872,
-  "break_even": 2.58,
+  "legs_text": "Aaron Wiggins 10+ points; Onyeka Okongwu 10+ points; Memphis Grizzlies Memphis Grizzlies to win",
+  "est_hit": 0.4731,
+  "break_even": 2.11,
   "priced_legs": "3 of 3",
-  "known_price": 2.37,
-  "fair_multi": 2.6,
-  "est_price": 2.38,
+  "known_price": 1.91,
+  "fair_multi": 1.89,
+  "est_price": 2.0,
   "book_prices": {
-   "tab": 2.38,
-   "neds": 2.33
+   "tab": 2.0,
+   "neds": 1.81
   },
   "best_book": "tab",
-  "best_book_price": 2.38,
+  "best_book_price": 2.0,
   "verdict": "skip",
-  "value": -0.0785
+  "value": -0.0538
  }
 ]

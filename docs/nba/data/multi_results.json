@@ -2850,5 +2850,32 @@
   "landed": true,
   "verdict": "skip",
   "price": 2.11
+ },
+ {
+  "slate_date": "2026-12-12",
+  "multi": "4-leg $3+",
+  "legs": "Jayson Tatum 20+ points; De'Aaron Fox 10+ points; Payton Pritchard 10+ points; Derrick White 10+ points",
+  "est_hit": 0.304,
+  "landed": false,
+  "verdict": "skip",
+  "price": 3.07
+ },
+ {
+  "slate_date": "2026-12-12",
+  "multi": "3-leg $2+",
+  "legs": "Jayson Tatum 20+ points; De'Aaron Fox 10+ points; Stephon Castle 4+ rebounds",
+  "est_hit": 0.4324,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.03
+ },
+ {
+  "slate_date": "2026-12-12",
+  "multi": "Second pick",
+  "legs": "De'Aaron Fox 10+ points; Paul George 4+ rebounds; Derrick White 10+ points",
+  "est_hit": 0.3872,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.38
  }
 ]
