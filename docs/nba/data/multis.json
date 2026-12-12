@@ -61,12 +61,12 @@
    "jaden_mcdaniels_rebounds4"
   ],
   "legs_text": "Klay Thompson 1+ threes; Anthony Black 2+ assists; Jamal Murray 1+ threes; Jaime Jaquez Jr. 2+ assists; Brandon Miller 2+ assists; Lauri Markkanen 1+ threes; Jonathan Kuminga 2+ assists; Jaden McDaniels 4+ rebounds",
-  "est_hit": 0.2649,
-  "break_even": 3.78,
+  "est_hit": 0.2654,
+  "break_even": 3.77,
   "priced_legs": "5 of 8",
   "known_price": 2.1,
   "fair_multi": null,
-  "est_price": 3.38,
+  "est_price": 3.37,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
@@ -82,11 +82,11 @@
    "mem_win"
   ],
   "legs_text": "Aaron Wiggins 10+ points; Onyeka Okongwu 10+ points; Memphis Grizzlies Memphis Grizzlies to win",
-  "est_hit": 0.4731,
-  "break_even": 2.11,
+  "est_hit": 0.4685,
+  "break_even": 2.13,
   "priced_legs": "3 of 3",
   "known_price": 1.91,
-  "fair_multi": 1.89,
+  "fair_multi": 1.91,
   "est_price": 2.0,
   "book_prices": {
    "tab": 2.0,
@@ -95,6 +95,6 @@
   "best_book": "tab",
   "best_book_price": 2.0,
   "verdict": "skip",
-  "value": -0.0538
+  "value": -0.063
  }
 ]

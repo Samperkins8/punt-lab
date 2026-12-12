@@ -2,14 +2,14 @@
  "slate_date": "2026-12-13",
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 3-leg $2+ on TAB $2.00 (needs $2.08).",
  "injuries": "Mouhamed Gueye (Out), Luguentz Dort (Out), Asa Newell (Out), Cj Mccollum (Out), Henri Veesaar (Out), Kon Knueppel (Out), Norchad Omier (Out), Nae'Qwan Tomlin (Out), Spencer Jones (Out), Moses Moody (Out), Jimmy Butler Iii (Out), Kristaps Porzingis (Out) and others",
- "graded": "Yesterday: 5 of 8 legs landed; 4-leg $3+ missed, 3-leg $2+ missed, Second pick missed.",
- "next_run": "Built 9:45pm; re-checked before the first tip",
+ "graded": "",
+ "next_run": "Re-checked 10:57pm: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (4 games, 354 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-12T21:45:06.956287+11:00",
+ "updated_at": "2026-12-12T22:57:35.259496+11:00",
  "inj_snapshot": {
   "mouhamed gueye": "Out",
   "luguentz dort": "Out",
@@ -73,5 +73,5 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-13T09:38:00+11:00"
+ "rechecked_at": "2026-12-12T22:57:35.259496+11:00"
 }
