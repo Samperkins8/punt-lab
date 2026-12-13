@@ -56,7 +56,7 @@
    "max_strus_threes1"
   ],
   "legs_text": "Amen Thompson 2+ assists; Brandon Ingram 4+ rebounds; Julius Randle 4+ rebounds; Payton Pritchard 10+ points; Max Strus 1+ threes",
-  "est_hit": 0.3744,
+  "est_hit": 0.3743,
   "break_even": 2.67,
   "priced_legs": "5 of 5",
   "known_price": 2.23,
@@ -68,7 +68,7 @@
   "best_book": "neds",
   "best_book_price": 2.21,
   "verdict": "skip",
-  "value": -0.1726
+  "value": -0.1728
  },
  {
   "multi": "Second pick",
@@ -79,7 +79,7 @@
    "darius_acuff_jr_points20"
   ],
   "legs_text": "Shai Gilgeous-Alexander 25+ points; Zach LaVine 10+ points; Darius Acuff Jr. 20+ points",
-  "est_hit": 0.4628,
+  "est_hit": 0.4627,
   "break_even": 2.16,
   "priced_legs": "3 of 3",
   "known_price": 1.89,
@@ -91,6 +91,6 @@
   "best_book": "neds",
   "best_book_price": 2.02,
   "verdict": "skip",
-  "value": -0.0651
+  "value": -0.0653
  }
 ]

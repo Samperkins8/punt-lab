@@ -2,14 +2,14 @@
  "slate_date": "2026-12-14",
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 3-leg $2+ on TAB $2.05 (needs $2.14). Note: only 5 legs are 80%+ likely at $1.15+, so the long multi is short.",
  "injuries": "Grant Nelson (Out), Moritz Wagner (Out), Nolan Traore (Out), Norman Powell (Out), Caleb Wilson (Out), Paul Reed (Out), Javonte Green (Out), Jalen Duren (Out), Cade Cunningham (Out), Taurean Prince (Out), Quenton Jackson (Out), Ben Sheppard (Out) and others",
- "graded": "Yesterday: 22 of 31 legs landed; 4-leg $3+ missed, 3-leg $2+ landed, Long multi 8+ missed, Second pick landed.",
- "next_run": "Built 7:54pm; re-checked before the first tip",
+ "graded": "",
+ "next_run": "Re-checked 8:45pm: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (4 games, 340 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-13T19:54:04.785240+11:00",
+ "updated_at": "2026-12-13T20:45:01.154302+11:00",
  "inj_snapshot": {
   "paul george": "Day-To-Day",
   "neemias queta": "Day-To-Day",
@@ -54,5 +54,5 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-14T09:38:00+11:00"
+ "rechecked_at": "2026-12-13T20:45:01.154302+11:00"
 }
