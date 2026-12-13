@@ -2877,5 +2877,41 @@
   "landed": false,
   "verdict": "skip",
   "price": 2.38
+ },
+ {
+  "slate_date": "2026-12-13",
+  "multi": "4-leg $3+",
+  "legs": "Terrence Shannon Jr. 10+ points; Ja Morant 15+ points; Devin Booker 20+ points; Jalen Brunson 25+ points",
+  "est_hit": 0.2894,
+  "landed": false,
+  "verdict": "skip",
+  "price": 3.0
+ },
+ {
+  "slate_date": "2026-12-13",
+  "multi": "3-leg $2+",
+  "legs": "Aaron Wiggins 10+ points; Jalen Brunson 20+ points; Onyeka Okongwu 10+ points",
+  "est_hit": 0.4817,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.0
+ },
+ {
+  "slate_date": "2026-12-13",
+  "multi": "Long multi 8+",
+  "legs": "Klay Thompson 1+ threes; Anthony Black 2+ assists; Jamal Murray 1+ threes; Jaime Jaquez Jr. 2+ assists; Brandon Miller 2+ assists; Lauri Markkanen 1+ threes; Jonathan Kuminga 2+ assists; Jaden McDaniels 4+ rebounds",
+  "est_hit": 0.2654,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.37
+ },
+ {
+  "slate_date": "2026-12-13",
+  "multi": "Second pick",
+  "legs": "Aaron Wiggins 10+ points; Onyeka Okongwu 10+ points; Memphis Grizzlies Memphis Grizzlies to win",
+  "est_hit": 0.4685,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.0
  }
 ]

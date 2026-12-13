@@ -3,70 +3,18 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "terrence_shannon_jr_points10",
-   "ja_morant_points15",
-   "devin_booker_points20",
-   "jalen_brunson_points25"
+   "josh_giddey_assists4",
+   "derrick_white_points10",
+   "mikel_brown_jr_points10",
+   "kevin_durant_points20"
   ],
-  "legs_text": "Terrence Shannon Jr. 10+ points; Ja Morant 15+ points; Devin Booker 20+ points; Jalen Brunson 25+ points",
-  "est_hit": 0.2894,
-  "break_even": 3.46,
-  "priced_legs": "4 of 4",
-  "known_price": 2.88,
-  "fair_multi": 3.86,
+  "legs_text": "Josh Giddey 4+ assists; Derrick White 10+ points; Mikel Brown Jr. 10+ points; Kevin Durant 20+ points",
+  "est_hit": 0.3275,
+  "break_even": 3.05,
+  "priced_legs": "3 of 4",
+  "known_price": 2.7,
+  "fair_multi": 3.71,
   "est_price": 3.0,
-  "book_prices": {
-   "neds": 3.0
-  },
-  "best_book": "neds",
-  "best_book_price": 3.0,
-  "verdict": "skip",
-  "value": -0.1318
- },
- {
-  "multi": "3-leg $2+",
-  "rank": 2,
-  "leg_ids": [
-   "aaron_wiggins_points10",
-   "jalen_brunson_points20",
-   "onyeka_okongwu_points10"
-  ],
-  "legs_text": "Aaron Wiggins 10+ points; Jalen Brunson 20+ points; Onyeka Okongwu 10+ points",
-  "est_hit": 0.4817,
-  "break_even": 2.08,
-  "priced_legs": "3 of 3",
-  "known_price": 1.85,
-  "fair_multi": 1.88,
-  "est_price": 2.0,
-  "book_prices": {
-   "tab": 2.0,
-   "neds": 1.7
-  },
-  "best_book": "tab",
-  "best_book_price": 2.0,
-  "verdict": "skip",
-  "value": -0.0366
- },
- {
-  "multi": "Long multi 8+",
-  "rank": 3,
-  "leg_ids": [
-   "klay_thompson_threes1",
-   "anthony_black_assists2",
-   "jamal_murray_threes1",
-   "jaime_jaquez_jr_assists2",
-   "brandon_miller_assists2",
-   "lauri_markkanen_threes1",
-   "jonathan_kuminga_assists2",
-   "jaden_mcdaniels_rebounds4"
-  ],
-  "legs_text": "Klay Thompson 1+ threes; Anthony Black 2+ assists; Jamal Murray 1+ threes; Jaime Jaquez Jr. 2+ assists; Brandon Miller 2+ assists; Lauri Markkanen 1+ threes; Jonathan Kuminga 2+ assists; Jaden McDaniels 4+ rebounds",
-  "est_hit": 0.2654,
-  "break_even": 3.77,
-  "priced_legs": "5 of 8",
-  "known_price": 2.1,
-  "fair_multi": null,
-  "est_price": 3.37,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
@@ -74,27 +22,75 @@
   "value": null
  },
  {
+  "multi": "3-leg $2+",
+  "rank": 2,
+  "leg_ids": [
+   "hou_win",
+   "derrick_white_points10",
+   "jayson_tatum_points20"
+  ],
+  "legs_text": "Houston Rockets Houston Rockets to win; Derrick White 10+ points; Jayson Tatum 20+ points",
+  "est_hit": 0.468,
+  "break_even": 2.14,
+  "priced_legs": "3 of 3",
+  "known_price": 1.92,
+  "fair_multi": 2.0,
+  "est_price": 2.05,
+  "book_prices": {
+   "tab": 2.05,
+   "neds": 1.79
+  },
+  "best_book": "tab",
+  "best_book_price": 2.05,
+  "verdict": "skip",
+  "value": -0.0406
+ },
+ {
+  "multi": "Long multi 8+",
+  "rank": 3,
+  "leg_ids": [
+   "amen_thompson_assists2",
+   "brandon_ingram_rebounds4",
+   "julius_randle_rebounds4",
+   "payton_pritchard_points10",
+   "max_strus_threes1"
+  ],
+  "legs_text": "Amen Thompson 2+ assists; Brandon Ingram 4+ rebounds; Julius Randle 4+ rebounds; Payton Pritchard 10+ points; Max Strus 1+ threes",
+  "est_hit": 0.3744,
+  "break_even": 2.67,
+  "priced_legs": "5 of 5",
+  "known_price": 2.23,
+  "fair_multi": null,
+  "est_price": 2.21,
+  "book_prices": {
+   "neds": 2.21
+  },
+  "best_book": "neds",
+  "best_book_price": 2.21,
+  "verdict": "skip",
+  "value": -0.1726
+ },
+ {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "aaron_wiggins_points10",
-   "onyeka_okongwu_points10",
-   "mem_win"
+   "shai_gilgeous-alexander_points25",
+   "zach_lavine_points10",
+   "darius_acuff_jr_points20"
   ],
-  "legs_text": "Aaron Wiggins 10+ points; Onyeka Okongwu 10+ points; Memphis Grizzlies Memphis Grizzlies to win",
-  "est_hit": 0.4685,
-  "break_even": 2.13,
+  "legs_text": "Shai Gilgeous-Alexander 25+ points; Zach LaVine 10+ points; Darius Acuff Jr. 20+ points",
+  "est_hit": 0.4628,
+  "break_even": 2.16,
   "priced_legs": "3 of 3",
-  "known_price": 1.91,
-  "fair_multi": 1.91,
-  "est_price": 2.0,
+  "known_price": 1.89,
+  "fair_multi": 2.83,
+  "est_price": 2.02,
   "book_prices": {
-   "tab": 2.0,
-   "neds": 1.81
+   "neds": 2.02
   },
-  "best_book": "tab",
-  "best_book_price": 2.0,
+  "best_book": "neds",
+  "best_book_price": 2.02,
   "verdict": "skip",
-  "value": -0.063
+  "value": -0.0651
  }
 ]
