@@ -2913,5 +2913,41 @@
   "landed": true,
   "verdict": "skip",
   "price": 2.0
+ },
+ {
+  "slate_date": "2026-12-14",
+  "multi": "4-leg $3+",
+  "legs": "Josh Giddey 4+ assists; Derrick White 10+ points; Mikel Brown Jr. 10+ points; Kevin Durant 20+ points",
+  "est_hit": 0.3275,
+  "landed": true,
+  "verdict": "check",
+  "price": 3.0
+ },
+ {
+  "slate_date": "2026-12-14",
+  "multi": "3-leg $2+",
+  "legs": "Houston Rockets Houston Rockets to win; Derrick White 10+ points; Jayson Tatum 20+ points",
+  "est_hit": 0.468,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.05
+ },
+ {
+  "slate_date": "2026-12-14",
+  "multi": "Long multi 8+",
+  "legs": "Amen Thompson 2+ assists; Brandon Ingram 4+ rebounds; Julius Randle 4+ rebounds; Payton Pritchard 10+ points; Max Strus 1+ threes",
+  "est_hit": 0.3743,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.21
+ },
+ {
+  "slate_date": "2026-12-14",
+  "multi": "Second pick",
+  "legs": "Shai Gilgeous-Alexander 25+ points; Zach LaVine 10+ points; Darius Acuff Jr. 20+ points",
+  "est_hit": 0.4627,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.02
  }
 ]
