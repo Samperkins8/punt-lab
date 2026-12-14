@@ -2,14 +2,14 @@
  "slate_date": "2026-12-15",
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.04 (needs $2.16).",
  "injuries": "Luguentz Dort (Out), Jalen Johnson (Out), Mouhamed Gueye (Out), Asa Newell (Out), Cj Mccollum (Out), Henri Veesaar (Out), Neemias Queta (Out), Paul George (Out), Payton Pritchard (Out), Grant Nelson (Out), Moritz Wagner (Out), Nolan Traore (Out) and others",
- "graded": "Yesterday: 25 of 30 legs landed; 4-leg $3+ landed, 3-leg $2+ missed, Long multi 8+ missed, Second pick landed.",
- "next_run": "Built 8:11pm; re-checked before the first tip",
+ "graded": "",
+ "next_run": "Re-checked 9:10pm: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (5 games, 324 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-14T20:11:07.160458+11:00",
+ "updated_at": "2026-12-14T21:10:09.049360+11:00",
  "inj_snapshot": {
   "luguentz dort": "Out",
   "jalen johnson": "Out",
@@ -90,5 +90,5 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-15T09:38:00+11:00"
+ "rechecked_at": "2026-12-14T21:10:09.049360+11:00"
 }

@@ -9,7 +9,7 @@
    "julius_randle_points20"
   ],
   "legs_text": "Isaiah Joe 1+ threes; Onyeka Okongwu 10+ points; Nickeil Alexander-Walker 2+ assists; Julius Randle 20+ points",
-  "est_hit": 0.3009,
+  "est_hit": 0.301,
   "break_even": 3.32,
   "priced_legs": "3 of 4",
   "known_price": 2.46,
@@ -30,7 +30,7 @@
    "anthony_davis_points20"
   ],
   "legs_text": "Stephen Curry 1+ threes; Onyeka Okongwu 10+ points; Anthony Davis 20+ points",
-  "est_hit": 0.4245,
+  "est_hit": 0.4243,
   "break_even": 2.36,
   "priced_legs": "2 of 3",
   "known_price": 2.0,
@@ -56,12 +56,12 @@
    "john_collins_threes1"
   ],
   "legs_text": "Jaime Jaquez Jr. 2+ assists; Kevin Huerter 2+ assists; Jaden McDaniels 2+ assists; Grayson Allen 2+ assists; Isaiah Joe 1+ threes; Jonathan Kuminga 10+ points; Brandin Podziemski 10+ points; John Collins 1+ threes",
-  "est_hit": 0.2352,
+  "est_hit": 0.2353,
   "break_even": 4.25,
   "priced_legs": "7 of 8",
   "known_price": 3.02,
   "fair_multi": null,
-  "est_price": 3.71,
+  "est_price": 3.7,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
@@ -76,7 +76,7 @@
    "anthony_davis_points20"
   ],
   "legs_text": "John Collins 1+ threes; Anthony Davis 20+ points",
-  "est_hit": 0.4635,
+  "est_hit": 0.4634,
   "break_even": 2.16,
   "priced_legs": "2 of 2",
   "known_price": 2.04,
@@ -88,6 +88,6 @@
   "best_book": "neds",
   "best_book_price": 2.04,
   "verdict": "skip",
-  "value": -0.0545
+  "value": -0.0547
  }
 ]
