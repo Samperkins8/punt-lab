@@ -2949,5 +2949,41 @@
   "landed": true,
   "verdict": "skip",
   "price": 2.02
+ },
+ {
+  "slate_date": "2026-12-15",
+  "multi": "4-leg $3+",
+  "legs": "Isaiah Joe 1+ threes; Onyeka Okongwu 10+ points; Nickeil Alexander-Walker 2+ assists; Julius Randle 20+ points",
+  "est_hit": 0.301,
+  "landed": true,
+  "verdict": "check",
+  "price": 3.01
+ },
+ {
+  "slate_date": "2026-12-15",
+  "multi": "3-leg $2+",
+  "legs": "Stephen Curry 1+ threes; Onyeka Okongwu 10+ points; Anthony Davis 20+ points",
+  "est_hit": 0.4243,
+  "landed": true,
+  "verdict": "check",
+  "price": 2.22
+ },
+ {
+  "slate_date": "2026-12-15",
+  "multi": "Long multi 8+",
+  "legs": "Jaime Jaquez Jr. 2+ assists; Kevin Huerter 2+ assists; Jaden McDaniels 2+ assists; Grayson Allen 2+ assists; Isaiah Joe 1+ threes; Jonathan Kuminga 10+ points; Brandin Podziemski 10+ points; John Collins 1+ threes",
+  "est_hit": 0.2353,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.7
+ },
+ {
+  "slate_date": "2026-12-15",
+  "multi": "Second pick",
+  "legs": "John Collins 1+ threes; Anthony Davis 20+ points",
+  "est_hit": 0.4634,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.04
  }
 ]
