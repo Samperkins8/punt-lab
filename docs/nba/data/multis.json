@@ -9,8 +9,8 @@
    "cameron_johnson_assists2"
   ],
   "legs_text": "Stephon Castle 4+ rebounds; Peyton Watson 1+ threes; Christian Braun 2+ assists; Cameron Johnson 2+ assists",
-  "est_hit": 0.303,
-  "break_even": 3.3,
+  "est_hit": 0.3036,
+  "break_even": 3.29,
   "priced_legs": "4 of 4",
   "known_price": 3.03,
   "fair_multi": null,
@@ -21,7 +21,7 @@
   "best_book": "neds",
   "best_book_price": 3.06,
   "verdict": "skip",
-  "value": -0.0728
+  "value": -0.071
  },
  {
   "multi": "3-leg $2+",

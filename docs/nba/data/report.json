@@ -2,14 +2,14 @@
  "slate_date": "2026-12-16",
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on TAB $2.12 (needs $2.19). Note: only 1 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Nae'Qwan Tomlin (Out), Spencer Jones (Out), Yang Hansen (Out), Jrue Holiday (Out), Damian Lillard (Out), Vit Krejci (Out), Shaedon Sharpe (Out), Luke Kornet (Out), Jayden Quaintance (Out), De'Aaron Fox (Out), Keldon Johnson (Out)",
- "graded": "Yesterday: 26 of 33 legs landed; 4-leg $3+ landed, 3-leg $2+ landed, Long multi 8+ missed, Second pick missed.",
- "next_run": "Built 2:08am; re-checked before the first tip",
+ "graded": "",
+ "next_run": "Re-checked 3:12am: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (2 games, 308 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-16T02:08:02.448002+11:00",
+ "updated_at": "2026-12-16T03:12:10.767401+11:00",
  "inj_snapshot": {
   "nae'qwan tomlin": "Out",
   "spencer jones": "Out",
@@ -31,5 +31,5 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-16T09:38:00+11:00"
+ "rechecked_at": "2026-12-16T03:12:10.767401+11:00"
 }
