@@ -164,22 +164,6 @@
   "games": 22
  },
  {
-  "leg_id": "jalen_smith_threes1",
-  "player": "Jalen Smith",
-  "team": "CHI",
-  "game": "UTAH @ CHI",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.8177,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 18,
-  "games": 22
- },
- {
   "leg_id": "aaron_nesmith_threes1",
   "player": "Aaron Nesmith",
   "team": "IND",
@@ -193,6 +177,22 @@
   "fair_price": null,
   "questionable": false,
   "hits": 15,
+  "games": 22
+ },
+ {
+  "leg_id": "jalen_smith_threes1",
+  "player": "Jalen Smith",
+  "team": "CHI",
+  "game": "UTAH @ CHI",
+  "stat": "threes",
+  "line": 1,
+  "market": "1+ threes",
+  "model_prob": 0.8157,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 18,
   "games": 22
  },
  {
@@ -1044,6 +1044,22 @@
   "games": 26
  },
  {
+  "leg_id": "norman_powell_points20",
+  "player": "Norman Powell",
+  "team": "CHI",
+  "game": "UTAH @ CHI",
+  "stat": "points",
+  "line": 20,
+  "market": "20+ points",
+  "model_prob": 0.7659,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 7,
+  "games": 15
+ },
+ {
   "leg_id": "jalen_green_points10",
   "player": "Jalen Green",
   "team": "NO",
@@ -1108,22 +1124,6 @@
   "questionable": false,
   "hits": 16,
   "games": 26
- },
- {
-  "leg_id": "norman_powell_points20",
-  "player": "Norman Powell",
-  "team": "CHI",
-  "game": "UTAH @ CHI",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.7644,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 7,
-  "games": 15
  },
  {
   "leg_id": "keegan_murray_threes1",
@@ -1736,7 +1736,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7351,
+  "model_prob": 0.7352,
   "books": null,
   "best_price": null,
   "fair_price": null,
@@ -1916,22 +1916,6 @@
   "games": 20
  },
  {
-  "leg_id": "jalen_smith_rebounds6",
-  "player": "Jalen Smith",
-  "team": "CHI",
-  "game": "UTAH @ CHI",
-  "stat": "rebounds",
-  "line": 6,
-  "market": "6+ rebounds",
-  "model_prob": 0.7215,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 16,
-  "games": 22
- },
- {
   "leg_id": "amen_thompson_points15",
   "player": "Amen Thompson",
   "team": "HOU",
@@ -1961,6 +1945,22 @@
   "fair_price": null,
   "questionable": false,
   "hits": 15,
+  "games": 22
+ },
+ {
+  "leg_id": "jalen_smith_rebounds6",
+  "player": "Jalen Smith",
+  "team": "CHI",
+  "game": "UTAH @ CHI",
+  "stat": "rebounds",
+  "line": 6,
+  "market": "6+ rebounds",
+  "model_prob": 0.7204,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 16,
   "games": 22
  },
  {
@@ -3054,6 +3054,22 @@
   "games": 21
  },
  {
+  "leg_id": "norman_powell_points25",
+  "player": "Norman Powell",
+  "team": "CHI",
+  "game": "UTAH @ CHI",
+  "stat": "points",
+  "line": 25,
+  "market": "25+ points",
+  "model_prob": 0.5149,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 5,
+  "games": 15
+ },
+ {
   "leg_id": "naz_reid_rebounds8",
   "player": "Naz Reid",
   "team": "CHA",
@@ -3084,22 +3100,6 @@
   "questionable": false,
   "hits": 10,
   "games": 27
- },
- {
-  "leg_id": "norman_powell_points25",
-  "player": "Norman Powell",
-  "team": "CHI",
-  "game": "UTAH @ CHI",
-  "stat": "points",
-  "line": 25,
-  "market": "25+ points",
-  "model_prob": 0.5121,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 5,
-  "games": 15
  },
  {
   "leg_id": "payton_pritchard_threes2",
@@ -3173,7 +3173,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.5071,
+  "model_prob": 0.5054,
   "books": null,
   "best_price": null,
   "fair_price": null,
@@ -3360,22 +3360,6 @@
   "games": 25
  },
  {
-  "leg_id": "jalen_smith_rebounds8",
-  "player": "Jalen Smith",
-  "team": "CHI",
-  "game": "UTAH @ CHI",
-  "stat": "rebounds",
-  "line": 8,
-  "market": "8+ rebounds",
-  "model_prob": 0.4937,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 11,
-  "games": 22
- },
- {
   "leg_id": "brandon_ingram_points20",
   "player": "Brandon Ingram",
   "team": "LAC",
@@ -3390,6 +3374,22 @@
   "questionable": false,
   "hits": 2,
   "games": 8
+ },
+ {
+  "leg_id": "jalen_smith_rebounds8",
+  "player": "Jalen Smith",
+  "team": "CHI",
+  "game": "UTAH @ CHI",
+  "stat": "rebounds",
+  "line": 8,
+  "market": "8+ rebounds",
+  "model_prob": 0.4909,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 11,
+  "games": 22
  },
  {
   "leg_id": "brandin_podziemski_points15",

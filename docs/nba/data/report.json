@@ -2,14 +2,14 @@
  "slate_date": "2026-12-17",
  "headline": "3-leg $2+: Isaiah Joe 10+ points; Zach LaVine 10+ points; Victor Wembanyama 30+ points — about 42% to land, est. price $2.06. No app prices every leg yet: worth it at $2.40+. Note: only 4 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Moritz Wagner (Out), Nolan Traore (Out), Kon Knueppel (Out), Leonard Miller (Out), Caleb Wilson (Out), Nae'Qwan Tomlin (Out), Sergio De Larrea (Out), Dereck Lively Ii (Out), Tarik Biberovic (Out), Paul Reed (Out), Javonte Green (Out), Jalen Duren (Out) and others",
- "graded": "Yesterday: 16 of 20 legs landed; 4-leg $3+ missed, 3-leg $2+ landed, Second pick landed.",
- "next_run": "Built 8:20pm; re-checked before the first tip",
+ "graded": "",
+ "next_run": "Re-checked 8:56pm: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (5 games, 292 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-16T20:20:58.152604+11:00",
+ "updated_at": "2026-12-16T20:56:44.352241+11:00",
  "inj_snapshot": {
   "payton pritchard": "Day-To-Day",
   "derrick white": "Day-To-Day",
@@ -103,5 +103,5 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-17T09:38:00+11:00"
+ "rechecked_at": "2026-12-16T20:56:44.352241+11:00"
 }
