@@ -2985,5 +2985,32 @@
   "landed": false,
   "verdict": "skip",
   "price": 2.04
+ },
+ {
+  "slate_date": "2026-12-16",
+  "multi": "4-leg $3+",
+  "legs": "Stephon Castle 4+ rebounds; Peyton Watson 1+ threes; Christian Braun 2+ assists; Cameron Johnson 2+ assists",
+  "est_hit": 0.3036,
+  "landed": false,
+  "verdict": "skip",
+  "price": 3.06
+ },
+ {
+  "slate_date": "2026-12-16",
+  "multi": "3-leg $2+",
+  "legs": "Stephon Castle 4+ rebounds; Deni Avdija 20+ points; Donovan Mitchell 20+ points",
+  "est_hit": 0.4463,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.04
+ },
+ {
+  "slate_date": "2026-12-16",
+  "multi": "Second pick",
+  "legs": "Donovan Mitchell 20+ points; Victor Wembanyama 30+ points",
+  "est_hit": 0.456,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.12
  }
 ]

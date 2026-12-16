@@ -1,21 +1,131 @@
 [
  {
-  "game": "SA @ CLE",
-  "tip": "12:00pm",
-  "start": "2026-12-16T12:00:00+11:00",
-  "favourite": "SA",
+  "game": "WSH @ BOS",
+  "tip": "11:00am",
+  "start": "2026-12-17T11:00:00+11:00",
+  "favourite": "BOS",
+  "spread": -12.5,
+  "total": 218.5,
+  "fav_win_prob": 0.851,
+  "status": "Analysed"
+ },
+ {
+  "game": "LAC @ CHA",
+  "tip": "11:00am",
+  "start": "2026-12-17T11:00:00+11:00",
+  "favourite": "CHA",
+  "spread": -3.5,
+  "total": 213.5,
+  "fav_win_prob": 0.615,
+  "status": "Analysed"
+ },
+ {
+  "game": "PHX @ DET",
+  "tip": "11:00am",
+  "start": "2026-12-17T11:00:00+11:00",
+  "favourite": "DET",
   "spread": -4.5,
-  "total": 224.5,
+  "total": 216.5,
   "fav_win_prob": 0.646,
   "status": "Analysed"
  },
  {
-  "game": "DEN @ POR",
-  "tip": "3:00pm",
-  "start": "2026-12-16T15:00:00+11:00",
-  "favourite": "DEN",
+  "game": "GS @ IND",
+  "tip": "11:00am",
+  "start": "2026-12-17T11:00:00+11:00",
+  "favourite": "IND",
+  "spread": -1.5,
+  "total": 232.5,
+  "fav_win_prob": 0.55,
+  "status": "Analysed"
+ },
+ {
+  "game": "CLE @ ORL",
+  "tip": "11:00am",
+  "start": "2026-12-17T11:00:00+11:00",
+  "favourite": "ORL",
+  "spread": -3.5,
+  "total": 217.5,
+  "fav_win_prob": 0.615,
+  "status": "Analysed"
+ },
+ {
+  "game": "DAL @ BKN",
+  "tip": "11:30am",
+  "start": "2026-12-17T11:30:00+11:00",
+  "favourite": "DAL",
+  "spread": -3.5,
+  "total": 225.5,
+  "fav_win_prob": 0.615,
+  "status": "Analysed"
+ },
+ {
+  "game": "SA @ TOR",
+  "tip": "11:30am",
+  "start": "2026-12-17T11:30:00+11:00",
+  "favourite": "SA",
+  "spread": -1.5,
+  "total": 218.5,
+  "fav_win_prob": 0.55,
+  "status": "Analysed"
+ },
+ {
+  "game": "UTAH @ CHI",
+  "tip": "12:00pm",
+  "start": "2026-12-17T12:00:00+11:00",
+  "favourite": "CHI",
+  "spread": -1.5,
+  "total": 235.5,
+  "fav_win_prob": 0.55,
+  "status": "Analysed"
+ },
+ {
+  "game": "MIA @ MEM",
+  "tip": "12:00pm",
+  "start": "2026-12-17T12:00:00+11:00",
+  "favourite": "MIA",
+  "spread": -1.5,
+  "total": 229.5,
+  "fav_win_prob": 0.55,
+  "status": "Analysed"
+ },
+ {
+  "game": "NY @ NO",
+  "tip": "12:00pm",
+  "start": "2026-12-17T12:00:00+11:00",
+  "favourite": "NY",
+  "spread": -6.5,
+  "total": 223.5,
+  "fav_win_prob": 0.706,
+  "status": "Analysed"
+ },
+ {
+  "game": "SAC @ OKC",
+  "tip": "12:00pm",
+  "start": "2026-12-17T12:00:00+11:00",
+  "favourite": "OKC",
+  "spread": -14.5,
+  "total": 226.5,
+  "fav_win_prob": 0.887,
+  "status": "Analysed"
+ },
+ {
+  "game": "MIL @ HOU",
+  "tip": "12:30pm",
+  "start": "2026-12-17T12:30:00+11:00",
+  "favourite": "HOU",
+  "spread": -14.5,
+  "total": 228.5,
+  "fav_win_prob": 0.887,
+  "status": "Analysed"
+ },
+ {
+  "game": "LAL @ MIN",
+  "tip": "1:30pm",
+  "start": "2026-12-17T13:30:00+11:00",
+  "favourite": "MIN",
   "spread": -2.5,
-  "total": 234.5,
+  "total": 225.5,
   "fav_win_prob": 0.583,
   "status": "Analysed"
  }

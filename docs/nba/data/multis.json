@@ -3,71 +3,63 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "stephon_castle_rebounds4",
-   "peyton_watson_threes1",
-   "christian_braun_assists2",
-   "cameron_johnson_assists2"
+   "immanuel_quickley_assists4",
+   "zach_lavine_points10",
+   "scottie_barnes_points20",
+   "shai_gilgeous-alexander_points30"
   ],
-  "legs_text": "Stephon Castle 4+ rebounds; Peyton Watson 1+ threes; Christian Braun 2+ assists; Cameron Johnson 2+ assists",
-  "est_hit": 0.3036,
-  "break_even": 3.29,
-  "priced_legs": "4 of 4",
-  "known_price": 3.03,
+  "legs_text": "Immanuel Quickley 4+ assists; Zach LaVine 10+ points; Scottie Barnes 20+ points; Shai Gilgeous-Alexander 30+ points",
+  "est_hit": 0.2667,
+  "break_even": 3.75,
+  "priced_legs": "2 of 4",
+  "known_price": 2.05,
   "fair_multi": null,
-  "est_price": 3.06,
-  "book_prices": {
-   "neds": 3.06
-  },
-  "best_book": "neds",
-  "best_book_price": 3.06,
-  "verdict": "skip",
-  "value": -0.071
+  "est_price": 3.04,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "stephon_castle_rebounds4",
-   "deni_avdija_points20",
-   "donovan_mitchell_points20"
+   "isaiah_joe_points10",
+   "zach_lavine_points10",
+   "victor_wembanyama_points30"
   ],
-  "legs_text": "Stephon Castle 4+ rebounds; Deni Avdija 20+ points; Donovan Mitchell 20+ points",
-  "est_hit": 0.4463,
-  "break_even": 2.24,
-  "priced_legs": "3 of 3",
-  "known_price": 1.98,
-  "fair_multi": 2.25,
-  "est_price": 2.04,
-  "book_prices": {
-   "tab": 2.04,
-   "neds": 1.9
-  },
-  "best_book": "tab",
-  "best_book_price": 2.04,
-  "verdict": "skip",
-  "value": -0.0895
+  "legs_text": "Isaiah Joe 10+ points; Zach LaVine 10+ points; Victor Wembanyama 30+ points",
+  "est_hit": 0.417,
+  "break_even": 2.4,
+  "priced_legs": "2 of 3",
+  "known_price": 1.46,
+  "fair_multi": null,
+  "est_price": 2.06,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "donovan_mitchell_points20",
-   "victor_wembanyama_points30"
+   "victor_wembanyama_points30",
+   "desmond_bane_threes3"
   ],
-  "legs_text": "Donovan Mitchell 20+ points; Victor Wembanyama 30+ points",
-  "est_hit": 0.456,
-  "break_even": 2.19,
-  "priced_legs": "2 of 2",
-  "known_price": 2.06,
-  "fair_multi": 2.45,
-  "est_price": 2.12,
-  "book_prices": {
-   "tab": 2.12,
-   "neds": 1.98
-  },
-  "best_book": "tab",
-  "best_book_price": 2.12,
-  "verdict": "skip",
-  "value": -0.0333
+  "legs_text": "Victor Wembanyama 30+ points; Desmond Bane 3+ threes",
+  "est_hit": 0.4036,
+  "break_even": 2.48,
+  "priced_legs": "0 of 2",
+  "known_price": null,
+  "fair_multi": null,
+  "est_price": 2.1,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  }
 ]
