@@ -110,5 +110,20 @@
  ],
  "late_log": [
   "12:45pm LAL @ MIN: no new outs"
+ ],
+ "final_games": [
+  "CLE @ ORL",
+  "DAL @ BKN",
+  "GS @ IND",
+  "LAC @ CHA",
+  "LAL @ MIN",
+  "MIA @ MEM",
+  "MIL @ HOU",
+  "NY @ NO",
+  "PHX @ DET",
+  "SA @ TOR",
+  "SAC @ OKC",
+  "UTAH @ CHI",
+  "WSH @ BOS"
  ]
 }

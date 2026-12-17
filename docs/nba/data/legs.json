@@ -46,7 +46,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910129",
-  "athlete_id": "4432816"
+  "athlete_id": "4432816",
+  "actual": 5.0,
+  "landed": true,
+  "minutes_played": 39,
+  "expected_minutes": 29,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 20.4 points tonight, needs 15+. This season 17.9 a game over 20 games; last season 20.2 over 74. Ball averaged 26.2 in the 4 games without Shannon (17.9 across all 20), so he's predicted 3.7 points more tonight. Slower game expected (-1% for pace). Tonight's line is 11 points tougher than his team's usual (underdogs by 1.5), so they're expected to score less (-4%). LAL gives up more to his position than average (+3%). Bookies' line: 19.5.",
@@ -99,7 +104,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910129",
-  "athlete_id": "4432816"
+  "athlete_id": "4432816",
+  "actual": 22.0,
+  "landed": true,
+  "minutes_played": 39,
+  "expected_minutes": 29,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.4 threes tonight, needs 1+. This season 1.6 a game over 26 games; last season 1.4 over 73. Slower game expected (-1% for pace). Tonight's line is 11 points tougher than his team's usual (underdogs by 1.5), so they're expected to score less (-6%). Bookies' line: 1.5.",
@@ -154,7 +164,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910129",
-  "athlete_id": "4431671"
+  "athlete_id": "4431671",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 39,
+  "expected_minutes": 34,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.5 threes tonight, needs 1+. This season 1.6 a game over 26 games; last season 1.0 over 36. Kuminga averaged 2.6 in the 5 games without Shannon (1.6 across all 26), so he's predicted 0.5 threes more tonight. Slower game expected (-1% for pace). Tonight's line is 11 points tougher than his team's usual (underdogs by 1.5), so they're expected to score less (-6%). LAL gives up more to his position than average (+14%). Bookies' line: 1.5.",
@@ -209,7 +224,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910129",
-  "athlete_id": "4433247"
+  "athlete_id": "4433247",
+  "actual": 3.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.5 rebounds tonight, needs 4+. This season 5.5 a game over 26 games; last season 5.6 over 36. Kuminga averaged 7.0 in the 5 games without Shannon (5.5 across all 26), so he's predicted 0.8 rebounds more tonight. Plays a bit worse at home: 0.4 rebounds fewer predicted. Tonight's line is 11 points tougher than his team's usual (underdogs by 1.5), so they're expected to score less (-1%). LAL gives up more to his position than average (+2%). Bookies' line: 5.5.",
@@ -264,6 +284,11 @@
   "step_up": false,
   "note": "",
   "event_id": "401910129",
-  "athlete_id": "4433247"
+  "athlete_id": "4433247",
+  "actual": 5.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 32,
+  "minutes_flag": null
  }
 ]
