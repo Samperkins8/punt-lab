@@ -3,7 +3,7 @@
  "headline": "Long multi 8+: LaMelo Ball 1+ threes; Kevin Durant 15+ points; Jaden McDaniels 4+ rebounds; Alperen Sengun 15+ points; Jonathan Kuminga 10+ points — about 43% to land, est. price $2.11. No app prices every leg yet: worth it at $2.32+. Note: no 3-leg combo pays $2, so it's left out; only 5 legs are 80%+ likely at $1.15+, so the long multi is short.",
  "injuries": "Payton Pritchard (Out), Paul George (Out), Derrick White (Out), Moritz Wagner (Out), Nolan Traore (Out), Kon Knueppel (Out), Caleb Wilson (Out), Nae'Qwan Tomlin (Out), P.J. Washington (Out), Tobi Lawal (Out), Jett Howard (Out), Sergio De Larrea (Out) and others",
  "graded": "",
- "next_run": "Built 12:37pm; re-checked before the first tip",
+ "next_run": "Late check 12:45pm — LAL @ MIN: no new outs",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (2 games, 276 credits left)",
@@ -103,5 +103,11 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-18T09:38:00+11:00"
+ "recheck_at": "2026-12-18T09:38:00+11:00",
+ "late_checked": [
+  "LAL @ MIN"
+ ],
+ "late_log": [
+  "12:45pm LAL @ MIN: no new outs"
+ ]
 }
