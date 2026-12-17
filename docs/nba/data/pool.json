@@ -7,31 +7,13 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.9102,
+  "model_prob": 0.9071,
   "books": null,
   "best_price": null,
   "fair_price": 1.26,
   "questionable": false,
   "hits": 19,
   "games": 20
- },
- {
-  "leg_id": "kevin_durant_points15",
-  "player": "Kevin Durant",
-  "team": "HOU",
-  "game": "MIL @ HOU",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.8315,
-  "books": {
-   "neds": 1.15
-  },
-  "best_price": 1.15,
-  "fair_price": 1.22,
-  "questionable": false,
-  "hits": 24,
-  "games": 26
  },
  {
   "leg_id": "jaden_mcdaniels_rebounds4",
@@ -41,7 +23,7 @@
   "stat": "rebounds",
   "line": 4,
   "market": "4+ rebounds",
-  "model_prob": 0.8258,
+  "model_prob": 0.826,
   "books": {
    "neds": 1.18,
    "tab": 1.17
@@ -53,24 +35,6 @@
   "games": 26
  },
  {
-  "leg_id": "alperen_sengun_points15",
-  "player": "Alperen Sengun",
-  "team": "HOU",
-  "game": "MIL @ HOU",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.8226,
-  "books": {
-   "neds": 1.16
-  },
-  "best_price": 1.16,
-  "fair_price": 1.3,
-  "questionable": false,
-  "hits": 22,
-  "games": 23
- },
- {
   "leg_id": "jonathan_kuminga_points10",
   "player": "Jonathan Kuminga",
   "team": "MIN",
@@ -78,7 +42,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.8159,
+  "model_prob": 0.816,
   "books": {
    "neds": 1.16,
    "tab": 1.17
@@ -115,7 +79,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.751,
+  "model_prob": 0.7509,
   "books": {
    "neds": 1.22,
    "tab": 1.23
@@ -134,7 +98,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7402,
+  "model_prob": 0.74,
   "books": {
    "neds": 1.24,
    "tab": 1.24
@@ -153,7 +117,7 @@
   "stat": "rebounds",
   "line": 4,
   "market": "4+ rebounds",
-  "model_prob": 0.7384,
+  "model_prob": 0.7397,
   "books": {
    "neds": 1.24,
    "tab": 1.25
@@ -165,44 +129,6 @@
   "games": 26
  },
  {
-  "leg_id": "tari_eason_rebounds4",
-  "player": "Tari Eason",
-  "team": "HOU",
-  "game": "MIL @ HOU",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.716,
-  "books": {
-   "tab": 1.26,
-   "neds": 1.25
-  },
-  "best_price": 1.26,
-  "fair_price": 1.32,
-  "questionable": false,
-  "hits": 21,
-  "games": 26
- },
- {
-  "leg_id": "kevin_durant_rebounds4",
-  "player": "Kevin Durant",
-  "team": "HOU",
-  "game": "MIL @ HOU",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.7105,
-  "books": {
-   "tab": 1.3,
-   "neds": 1.26
-  },
-  "best_price": 1.3,
-  "fair_price": 1.42,
-  "questionable": false,
-  "hits": 17,
-  "games": 26
- },
- {
   "leg_id": "lamelo_ball_threes3",
   "player": "LaMelo Ball",
   "team": "MIN",
@@ -210,7 +136,7 @@
   "stat": "threes",
   "line": 3,
   "market": "3+ threes",
-  "model_prob": 0.5231,
+  "model_prob": 0.5242,
   "books": {
    "neds": 1.42,
    "tab": 1.45
@@ -229,7 +155,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.5042,
+  "model_prob": 0.5043,
   "books": {
    "neds": 1.9,
    "tab": 1.95
@@ -248,7 +174,7 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.4536,
+  "model_prob": 0.4561,
   "books": {
    "neds": 1.98,
    "tab": 1.96
