@@ -1,1 +1,75 @@
-[]
+[
+ {
+  "multi": "4-leg $3+",
+  "rank": 1,
+  "leg_ids": [
+   "nickeil_alexander-walker_assists2",
+   "nikola_jokic_threes1",
+   "deni_avdija_points20",
+   "ivica_zubac_rebounds10"
+  ],
+  "legs_text": "Nickeil Alexander-Walker 2+ assists; Nikola Jokic 1+ threes; Deni Avdija 20+ points; Ivica Zubac 10+ rebounds",
+  "est_hit": 0.2705,
+  "break_even": 3.7,
+  "priced_legs": "4 of 4",
+  "known_price": 2.96,
+  "fair_multi": 3.71,
+  "est_price": 3.06,
+  "book_prices": {
+   "tab": 3.06,
+   "neds": 2.84
+  },
+  "best_book": "tab",
+  "best_book_price": 3.06,
+  "verdict": "skip",
+  "value": -0.1723
+ },
+ {
+  "multi": "3-leg $2+",
+  "rank": 2,
+  "leg_ids": [
+   "nickeil_alexander-walker_assists2",
+   "kelly_oubre_jr_points10",
+   "andrew_nembhard_points10"
+  ],
+  "legs_text": "Nickeil Alexander-Walker 2+ assists; Kelly Oubre Jr. 10+ points; Andrew Nembhard 10+ points",
+  "est_hit": 0.4487,
+  "break_even": 2.23,
+  "priced_legs": "3 of 3",
+  "known_price": 1.98,
+  "fair_multi": 2.24,
+  "est_price": 2.01,
+  "book_prices": {
+   "tab": 2.01,
+   "neds": 1.97
+  },
+  "best_book": "tab",
+  "best_book_price": 2.01,
+  "verdict": "skip",
+  "value": -0.0981
+ },
+ {
+  "multi": "Second pick",
+  "rank": 4,
+  "leg_ids": [
+   "cooper_flagg_threes1",
+   "andrew_nembhard_points10",
+   "aaron_nesmith_points10"
+  ],
+  "legs_text": "Cooper Flagg 1+ threes; Andrew Nembhard 10+ points; Aaron Nesmith 10+ points",
+  "est_hit": 0.4314,
+  "break_even": 2.32,
+  "priced_legs": "3 of 3",
+  "known_price": 1.98,
+  "fair_multi": 2.2,
+  "est_price": 2.01,
+  "book_prices": {
+   "tab": 2.01,
+   "neds": 1.97
+  },
+  "best_book": "tab",
+  "best_book_price": 2.01,
+  "verdict": "skip",
+  "value": -0.1329
+ }
+]
