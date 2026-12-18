@@ -3,70 +3,63 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "nikola_jokic_threes1",
-   "jamal_murray_assists4",
-   "cameron_johnson_points10",
-   "den_win"
+   "tristan_da_silva_threes1",
+   "pelle_larsson_assists2",
+   "lauri_markkanen_points20",
+   "payton_pritchard_points15"
   ],
-  "legs_text": "Nikola Jokic 1+ threes; Jamal Murray 4+ assists; Cameron Johnson 10+ points; Denver Nuggets Denver Nuggets to win",
-  "est_hit": 0.2796,
-  "break_even": 3.58,
-  "priced_legs": "3 of 4",
-  "known_price": 2.38,
+  "legs_text": "Tristan da Silva 1+ threes; Pelle Larsson 2+ assists; Lauri Markkanen 20+ points; Payton Pritchard 15+ points",
+  "est_hit": 0.2739,
+  "break_even": 3.65,
+  "priced_legs": "0 of 4",
+  "known_price": null,
   "fair_multi": null,
-  "est_price": 3.0,
+  "est_price": 3.02,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": false
+  "value": null
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "nickeil_alexander-walker_threes1",
-   "christian_braun_assists2",
-   "nikola_jokic_points25"
+   "tristan_da_silva_threes1",
+   "zion_williamson_assists2",
+   "domantas_sabonis_rebounds12"
   ],
-  "legs_text": "Nickeil Alexander-Walker 1+ threes; Christian Braun 2+ assists; Nikola Jokic 25+ points",
-  "est_hit": 0.4822,
-  "break_even": 2.07,
-  "priced_legs": "1 of 3",
-  "known_price": 1.33,
+  "legs_text": "Tristan da Silva 1+ threes; Zion Williamson 2+ assists; Domantas Sabonis 12+ rebounds",
+  "est_hit": 0.4431,
+  "break_even": 2.26,
+  "priced_legs": "0 of 3",
+  "known_price": null,
   "fair_multi": null,
-  "est_price": 2.0,
+  "est_price": 2.01,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": true
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "nickeil_alexander-walker_assists2",
-   "christian_braun_assists2",
-   "onyeka_okongwu_rebounds6"
+   "domantas_sabonis_rebounds12",
+   "zion_williamson_points25"
   ],
-  "legs_text": "Nickeil Alexander-Walker 2+ assists; Christian Braun 2+ assists; Onyeka Okongwu 6+ rebounds",
-  "est_hit": 0.4309,
-  "break_even": 2.32,
-  "priced_legs": "3 of 3",
-  "known_price": 2.03,
-  "fair_multi": 2.12,
-  "est_price": 2.04,
-  "book_prices": {
-   "tab": 2.04,
-   "neds": 2.01
-  },
-  "best_book": "tab",
-  "best_book_price": 2.04,
-  "verdict": "skip",
-  "value": -0.121,
-  "landed": true
+  "legs_text": "Domantas Sabonis 12+ rebounds; Zion Williamson 25+ points",
+  "est_hit": 0.3441,
+  "break_even": 2.91,
+  "priced_legs": "0 of 2",
+  "known_price": null,
+  "fair_multi": null,
+  "est_price": 2.53,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  }
 ]
