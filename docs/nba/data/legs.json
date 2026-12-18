@@ -46,7 +46,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4278039"
+  "athlete_id": "4278039",
+  "actual": 5.0,
+  "landed": true,
+  "minutes_played": 33,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 15.1 points tonight, needs 10+. This season 14.3 a game over 25 games; last season 15.2 over 74. Okongwu averaged 16.8 in the 4 games without Johnson (14.3 across all 25), so he's predicted 1.1 points more tonight. Plays a bit worse on the road: 0.3 points fewer predicted. Faster game expected (+1% for pace). Tonight's line is 4 points tougher than his team's usual (underdogs by 4.5), so they're expected to score less (-1%).",
@@ -95,7 +100,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4431680"
+  "athlete_id": "4431680",
+  "actual": 17.0,
+  "landed": true,
+  "minutes_played": 29,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.8 assists tonight, needs 2+. This season 2.8 a game over 25 games; last season 3.7 over 78. Faster game expected (+1% for pace). DEN gives up less to his position than average (-6%). Bookies' line: 2.5.",
@@ -150,7 +160,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4278039"
+  "athlete_id": "4278039",
+  "actual": 4.0,
+  "landed": true,
+  "minutes_played": 33,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.5 threes tonight, needs 1+. This season 1.3 a game over 24 games; last season 1.7 over 66. Faster game expected (+1% for pace). Tonight's line is 2 points easier than his team's usual (favourites by 4.5), so they're expected to score more (+1%). Bookies' line: 1.5.",
@@ -205,7 +220,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "3112335"
+  "athlete_id": "3112335",
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 39,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 12.1 points tonight, needs 10+. This season 14.2 a game over 25 games; last season 9.4 over 65. Wiggins averaged 14.6 in the 21 games with Flemings (14.2 across all 25), so he's predicted 0.4 points more tonight. Plays a bit worse on the road: 1.0 points fewer predicted. Faster game expected (+1% for pace). Tonight's line is 4 points tougher than his team's usual (underdogs by 4.5), so they're expected to score less (-1%). DEN gives up less to his position than average (-3%).",
@@ -254,7 +274,17 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4397183"
+  "athlete_id": "4397183",
+  "actual": 2.0,
+  "landed": false,
+  "minutes_played": 11,
+  "expected_minutes": 26,
+  "minutes_flag": "injured",
+  "left_early": {
+   "minutes": 11,
+   "expected": 26,
+   "injury": "Day-To-Day Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes."
+  }
  },
  {
   "why": "Predicted 5.6 assists tonight, needs 4+. This season 5.1 a game over 23 games; last season 7.1 over 77. Faster game expected (+1% for pace). ATL gives up more to his position than average (+4%). Bookies' line: 5.5.",
@@ -309,7 +339,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "3936299"
+  "athlete_id": "3936299",
+  "actual": 10.0,
+  "landed": true,
+  "minutes_played": 39,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 12.1 points tonight, needs 10+. This season 13.2 a game over 23 games; last season 12.0 over 44. Faster game expected (+1% for pace). ATL gives up less to his position than average (-7%).",
@@ -358,7 +393,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4431767"
+  "athlete_id": "4431767",
+  "actual": 6.0,
+  "landed": false,
+  "minutes_played": 33,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 24.4 points tonight, needs 20+. This season 25.6 a game over 23 games; last season 24.8 over 77. Plays a bit worse at home: 1.3 points fewer predicted. Faster game expected (+1% for pace).",
@@ -407,7 +447,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "3936299"
+  "athlete_id": "3936299",
+  "actual": 33.0,
+  "landed": true,
+  "minutes_played": 39,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 11.8 points tonight, needs 10+. This season 12.2 a game over 21 games; last season 12.2 over 54. Plays a bit worse at home: 0.7 points fewer predicted. Faster game expected (+1% for pace).",
@@ -456,7 +501,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "3138196"
+  "athlete_id": "3138196",
+  "actual": 8.0,
+  "landed": false,
+  "minutes_played": 27,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.5 assists tonight, needs 2+. This season 2.6 a game over 23 games; last season 2.7 over 44. Faster game expected (+1% for pace). ATL gives up less to his position than average (-8%). Bookies' line: 2.5.",
@@ -511,7 +561,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4431767"
+  "athlete_id": "4431767",
+  "actual": 3.0,
+  "landed": true,
+  "minutes_played": 33,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 8.1 rebounds tonight, needs 6+. This season 7.9 a game over 25 games; last season 7.6 over 74. Okongwu averaged 10.2 in the 4 games without Johnson (7.9 across all 25), so he's predicted 1.1 rebounds more tonight. Plays better on the road: 0.3 rebounds more predicted. DEN gives up less to his position than average (-4%). Bookies' line: 7.5.",
@@ -566,7 +621,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4431680"
+  "athlete_id": "4431680",
+  "actual": 8.0,
+  "landed": true,
+  "minutes_played": 29,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.8 assists tonight, needs 2+. This season 2.6 a game over 25 games; last season 3.1 over 74. Faster game expected (+1% for pace). DEN gives up more to his position than average (+5%). Bookies' line: 2.5.",
@@ -621,7 +681,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4431680"
+  "athlete_id": "4431680",
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 29,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 23.0 points tonight, needs 20+. This season 20.3 a game over 25 games; last season 20.8 over 78. Alexander-Walker averaged 25.8 in the 4 games without Johnson (20.3 across all 25), so he's predicted 2.4 points more tonight. Faster game expected (+1% for pace). Tonight's line is 4 points tougher than his team's usual (underdogs by 4.5), so they're expected to score less (-1%). DEN gives up more to his position than average (+4%).",
@@ -670,7 +735,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4278039"
+  "athlete_id": "4278039",
+  "actual": 32.0,
+  "landed": true,
+  "minutes_played": 33,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.5 threes tonight, needs 2+. This season 2.8 a game over 25 games; last season 1.5 over 65. Faster game expected (+1% for pace). Tonight's line is 4 points tougher than his team's usual (underdogs by 4.5), so they're expected to score less (-2%). DEN gives up less to his position than average (-2%). Bookies' line: 2.5.",
@@ -725,7 +795,17 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4397183"
+  "athlete_id": "4397183",
+  "actual": 0.0,
+  "landed": false,
+  "minutes_played": 11,
+  "expected_minutes": 26,
+  "minutes_flag": "injured",
+  "left_early": {
+   "minutes": 11,
+   "expected": 26,
+   "injury": "Day-To-Day Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes."
+  }
  },
  {
   "why": "Predicted 1.3 threes tonight, needs 1+. This season 1.7 a game over 23 games; last season 1.0 over 44. Faster game expected (+1% for pace). Tonight's line is 2 points easier than his team's usual (favourites by 4.5), so they're expected to score more (+1%). ATL gives up less to his position than average (-8%). Bookies' line: 1.5.",
@@ -780,7 +860,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "4431767"
+  "athlete_id": "4431767",
+  "actual": 0.0,
+  "landed": false,
+  "minutes_played": 33,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 28.5 points tonight, needs 25+. This season 24.1 a game over 24 games; last season 27.3 over 66. Plays better at home: 1.2 points more predicted. Faster game expected (+1% for pace). ATL gives up more to his position than average (+7%).",
@@ -829,7 +914,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910132",
-  "athlete_id": "3112335"
+  "athlete_id": "3112335",
+  "actual": 29.0,
+  "landed": true,
+  "minutes_played": 39,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Denver Nuggets are 4.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 62% chance to win, fair price $1.61. Pays $1.56 at TAB.",
@@ -884,6 +974,8 @@
   "step_up": false,
   "note": "4.5-point favourite",
   "event_id": "401910132",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 0,
+  "landed": false
  }
 ]
