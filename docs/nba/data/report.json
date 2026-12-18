@@ -1,15 +1,15 @@
 {
  "slate_date": "2026-12-18",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 3-leg $2+ on TAB $2.01 (needs $2.23). Note: only 3 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on TAB $2.04 (needs $2.32). Note: only 1 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Mouhamed Gueye (Out), Cj Mccollum (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out), Tobi Lawal (Out), Sergio De Larrea (Out), Jett Howard (Out), Kyrie Irving (Out), P.J. Washington (Out), Dereck Lively Ii (Out), Tarik Biberovic (Out) and others",
- "graded": "Yesterday: 5 of 5 legs landed; .",
- "next_run": "Built 10:54am; re-checked before the first tip",
+ "graded": "",
+ "next_run": "Re-checked 12:42pm: 3 multi(s) changed: 4-leg $3+, 3-leg $2+, Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (3 games, 260 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-18T10:54:12.438712+11:00",
+ "updated_at": "2026-12-18T12:42:16.187291+11:00",
  "inj_snapshot": {
   "mouhamed gueye": "Out",
   "cj mccollum": "Out",
@@ -45,5 +45,5 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-19T09:38:00+11:00"
+ "rechecked_at": "2026-12-18T12:42:16.187291+11:00"
 }
