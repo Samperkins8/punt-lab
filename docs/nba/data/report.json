@@ -114,5 +114,19 @@
  ],
  "late_log": [
   "11:18am LAC @ MIA, HOU @ MEM, PHX @ MIL, LAL @ MIN, SAC @ NO, CHI @ SA: no new outs; 4 new legs worth a look"
+ ],
+ "final_games": [
+  "CHI @ SA",
+  "CLE @ DET",
+  "GS @ TOR",
+  "HOU @ MEM",
+  "LAC @ MIA",
+  "LAL @ MIN",
+  "NY @ WSH",
+  "OKC @ CHA",
+  "ORL @ BKN",
+  "PHX @ MIL",
+  "SAC @ NO",
+  "UTAH @ BOS"
  ]
 }
