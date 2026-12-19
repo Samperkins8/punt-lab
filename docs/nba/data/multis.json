@@ -1,1 +1,68 @@
-[]
+[
+ {
+  "multi": "4-leg $3+",
+  "rank": 1,
+  "leg_ids": [
+   "nickeil_alexander-walker_threes1",
+   "nikola_jokic_assists6",
+   "den_win",
+   "dyson_daniels_rebounds8"
+  ],
+  "legs_text": "Nickeil Alexander-Walker 1+ threes; Nikola Jokic 6+ assists; Denver Nuggets Denver Nuggets to win; Dyson Daniels 8+ rebounds",
+  "est_hit": 0.3087,
+  "break_even": 3.24,
+  "priced_legs": "2 of 4",
+  "known_price": 2.24,
+  "fair_multi": null,
+  "est_price": 3.05,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
+ },
+ {
+  "multi": "3-leg $2+",
+  "rank": 2,
+  "leg_ids": [
+   "nickeil_alexander-walker_threes1",
+   "desmond_bane_points15",
+   "jamal_murray_points20"
+  ],
+  "legs_text": "Nickeil Alexander-Walker 1+ threes; Desmond Bane 15+ points; Jamal Murray 20+ points",
+  "est_hit": 0.4643,
+  "break_even": 2.15,
+  "priced_legs": "1 of 3",
+  "known_price": 1.34,
+  "fair_multi": null,
+  "est_price": 2.03,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
+ },
+ {
+  "multi": "Second pick",
+  "rank": 4,
+  "leg_ids": [
+   "jamal_murray_points20",
+   "dal_win"
+  ],
+  "legs_text": "Jamal Murray 20+ points; Dallas Mavericks Dallas Mavericks to win",
+  "est_hit": 0.4713,
+  "break_even": 2.12,
+  "priced_legs": "2 of 2",
+  "known_price": 1.98,
+  "fair_multi": 2.26,
+  "est_price": 2.01,
+  "book_prices": {
+   "tab": 2.01,
+   "neds": 1.95
+  },
+  "best_book": "tab",
+  "best_book_price": 2.01,
+  "verdict": "skip",
+  "value": -0.0527
+ }
+]
