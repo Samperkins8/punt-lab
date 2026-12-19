@@ -3,7 +3,7 @@
  "headline": "3-leg $2+: Tristan da Silva 1+ threes; Zion Williamson 2+ assists; Domantas Sabonis 12+ rebounds — about 44% to land, est. price $2.01. No app prices every leg yet: worth it at $2.26+. Note: only 2 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Baylor Scheierman (Out), Egor Demin (Out), Nolan Traore (Out), Coby White (Out), Kon Knueppel (Out), Caleb Wilson (Out), Nae'Qwan Tomlin (Out), Javonte Green (Out), Paul Reed (Out), Cade Cunningham (Out), Taurean Prince (Out), De'Anthony Melton (Out) and others",
  "graded": "Yesterday: 11 of 17 legs landed; 4-leg $3+ missed, 3-leg $2+ landed, Second pick landed.",
- "next_run": "Built 10:54am; re-checked before the first tip",
+ "next_run": "Late check 11:18am — LAC @ MIA, HOU @ MEM, PHX @ MIL, LAL @ MIN, SAC @ NO, CHI @ SA: no new outs; 4 new legs worth a look",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (4 games, 244 credits left)",
@@ -100,5 +100,16 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-20T09:38:00+11:00"
+ "recheck_at": "2026-12-20T09:38:00+11:00",
+ "late_checked": [
+  "CHI @ SA",
+  "HOU @ MEM",
+  "LAC @ MIA",
+  "LAL @ MIN",
+  "PHX @ MIL",
+  "SAC @ NO"
+ ],
+ "late_log": [
+  "11:18am LAC @ MIA, HOU @ MEM, PHX @ MIL, LAL @ MIN, SAC @ NO, CHI @ SA: no new outs; 4 new legs worth a look"
+ ]
 }
