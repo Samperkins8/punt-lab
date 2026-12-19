@@ -456,7 +456,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910147",
-  "athlete_id": "5041939"
+  "athlete_id": "5041939",
+  "late_checked": "10:49am",
+  "late_was": null
  },
  {
   "why": "Predicted 7.8 rebounds tonight, needs 6+. This season 6.2 a game over 26 games; last season 6.9 over 55. Gafford averaged 7.8 in the 6 games without Irving (6.2 across all 26), so he's predicted 0.9 rebounds more tonight. Plays better at home: 0.5 rebounds more predicted. Bookies' line: 7.5.",
@@ -511,7 +513,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910147",
-  "athlete_id": "4278049"
+  "athlete_id": "4278049",
+  "late_checked": "10:49am",
+  "late_was": null
  },
  {
   "why": "Predicted 17.4 points tonight, needs 15+. This season 18.6 a game over 25 games; last season 20.2 over 84. Bane averaged 19.8 in the 21 games with Black (18.6 across all 25), so he's predicted 0.9 points more tonight. Plays better on the road: 0.4 points more predicted. Slower game expected (-2% for pace). ATL gives up less to his position than average (-8%). Expected minutes 32.5 vs his usual 34.2.",
@@ -811,7 +815,9 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910147",
-  "athlete_id": "4711294"
+  "athlete_id": "4711294",
+  "late_checked": "10:49am",
+  "late_was": null
  },
  {
   "why": "Predicted 2.8 assists tonight, needs 2+. This season 2.6 a game over 26 games; last season 3.1 over 74. Slower game expected (-2% for pace). ORL gives up more to his position than average (+5%). Bookies' line: 2.5.",

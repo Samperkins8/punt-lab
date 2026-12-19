@@ -3,7 +3,7 @@
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on TAB $2.01 (needs $2.12). Note: only 2 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Aaron Wiggins (Out), Mouhamed Gueye (Out), Cj Mccollum (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out), Kon Knueppel (Out), Caleb Wilson (Out), Sergio De Larrea (Out), Tarik Biberovic (Out), Jett Howard (Out), Kyrie Irving (Out) and others",
  "graded": "",
- "next_run": "Built 10:34am; re-checked before the first tip",
+ "next_run": "Late check 10:49am — CHI @ DAL: no new outs",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (3 games, 228 credits left)",
@@ -51,5 +51,11 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-21T09:38:00+11:00"
+ "recheck_at": "2026-12-21T09:38:00+11:00",
+ "late_checked": [
+  "CHI @ DAL"
+ ],
+ "late_log": [
+  "10:49am CHI @ DAL: no new outs"
+ ]
 }
