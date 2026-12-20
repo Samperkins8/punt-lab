@@ -13,21 +13,21 @@
   "game": "ORL @ ATL",
   "tip": "11:00am",
   "start": "2026-12-20T11:00:00+11:00",
-  "favourite": "ATL",
-  "spread": -3.5,
-  "total": 217.5,
-  "fav_win_prob": 0.615,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "CHI @ DAL",
   "tip": "12:00pm",
   "start": "2026-12-20T12:00:00+11:00",
-  "favourite": "DAL",
-  "spread": -5.5,
-  "total": 227.5,
-  "fav_win_prob": 0.677,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "LAL @ DEN",
@@ -35,7 +35,7 @@
   "start": "2026-12-20T13:00:00+11:00",
   "favourite": "DEN",
   "spread": -7.5,
-  "total": 231.5,
+  "total": 232.5,
   "fav_win_prob": 0.734,
   "status": "Analysed"
  }
