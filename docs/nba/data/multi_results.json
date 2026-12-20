@@ -3039,5 +3039,32 @@
   "landed": true,
   "verdict": "skip",
   "price": 2.04
+ },
+ {
+  "slate_date": "2026-12-20",
+  "multi": "4-leg $3+",
+  "legs": "Jamal Murray 4+ assists; Denver Nuggets Denver Nuggets to win; Christian Braun 1+ threes; Nikola Jokic 25+ points",
+  "est_hit": 0.2566,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.41
+ },
+ {
+  "slate_date": "2026-12-20",
+  "multi": "3-leg $2+",
+  "legs": "Jamal Murray 4+ assists; Austin Reaves 1+ threes; Nikola Jokic 25+ points",
+  "est_hit": 0.3936,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.14
+ },
+ {
+  "slate_date": "2026-12-20",
+  "multi": "Second pick",
+  "legs": "Denver Nuggets Denver Nuggets to win; Nikola Jokic 25+ points",
+  "est_hit": 0.4104,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.35
  }
 ]

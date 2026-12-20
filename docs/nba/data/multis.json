@@ -3,69 +3,63 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "jamal_murray_assists4",
-   "den_win",
-   "christian_braun_threes1",
-   "nikola_jokic_points25"
+   "nickeil_alexander-walker_threes1",
+   "rui_hachimura_rebounds4",
+   "darius_garland_points20",
+   "shai_gilgeous-alexander_points30"
   ],
-  "legs_text": "Jamal Murray 4+ assists; Denver Nuggets Denver Nuggets to win; Christian Braun 1+ threes; Nikola Jokic 25+ points",
-  "est_hit": 0.2566,
-  "break_even": 3.9,
-  "priced_legs": "2 of 4",
-  "known_price": 2.33,
+  "legs_text": "Nickeil Alexander-Walker 1+ threes; Rui Hachimura 4+ rebounds; Darius Garland 20+ points; Shai Gilgeous-Alexander 30+ points",
+  "est_hit": 0.2798,
+  "break_even": 3.57,
+  "priced_legs": "1 of 4",
+  "known_price": 1.58,
   "fair_multi": null,
-  "est_price": 3.41,
+  "est_price": 3.07,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": false
+  "value": null
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "jamal_murray_assists4",
-   "austin_reaves_threes1",
-   "nikola_jokic_points25"
+   "nickeil_alexander-walker_threes1",
+   "onyeka_okongwu_assists2",
+   "dylan_harper_points20"
   ],
-  "legs_text": "Jamal Murray 4+ assists; Austin Reaves 1+ threes; Nikola Jokic 25+ points",
-  "est_hit": 0.3936,
-  "break_even": 2.54,
-  "priced_legs": "1 of 3",
-  "known_price": 1.69,
+  "legs_text": "Nickeil Alexander-Walker 1+ threes; Onyeka Okongwu 2+ assists; Dylan Harper 20+ points",
+  "est_hit": 0.4387,
+  "break_even": 2.28,
+  "priced_legs": "0 of 3",
+  "known_price": null,
   "fair_multi": null,
-  "est_price": 2.14,
+  "est_price": 2.02,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": false
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "den_win",
-   "nikola_jokic_points25"
+   "dylan_harper_points20",
+   "michael_porter_jr_points20"
   ],
-  "legs_text": "Denver Nuggets Denver Nuggets to win; Nikola Jokic 25+ points",
-  "est_hit": 0.4104,
-  "break_even": 2.44,
-  "priced_legs": "2 of 2",
-  "known_price": 2.33,
-  "fair_multi": 2.63,
-  "est_price": 2.35,
-  "book_prices": {
-   "neds": 2.35,
-   "tab": 2.3
-  },
-  "best_book": "neds",
-  "best_book_price": 2.35,
-  "verdict": "skip",
-  "value": -0.0356,
-  "landed": false
+  "legs_text": "Dylan Harper 20+ points; Michael Porter Jr. 20+ points",
+  "est_hit": 0.3252,
+  "break_even": 3.08,
+  "priced_legs": "0 of 2",
+  "known_price": null,
+  "fair_multi": null,
+  "est_price": 2.68,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  }
 ]

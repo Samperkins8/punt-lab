@@ -1,8 +1,38 @@
 [
  {
-  "game": "POR @ CHA",
+  "game": "WSH @ BKN",
+  "tip": "7:00am",
+  "start": "2026-12-21T07:00:00+11:00",
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
+ },
+ {
+  "game": "HOU @ TOR",
+  "tip": "7:30am",
+  "start": "2026-12-21T07:30:00+11:00",
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
+ },
+ {
+  "game": "PHX @ MEM",
+  "tip": "8:00am",
+  "start": "2026-12-21T08:00:00+11:00",
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
+ },
+ {
+  "game": "UTAH @ CLE",
   "tip": "10:00am",
-  "start": "2026-12-20T10:00:00+11:00",
+  "start": "2026-12-21T10:00:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -10,33 +40,63 @@
   "status": "Started"
  },
  {
-  "game": "ORL @ ATL",
+  "game": "SAC @ MIA",
+  "tip": "10:00am",
+  "start": "2026-12-21T10:00:00+11:00",
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
+ },
+ {
+  "game": "OKC @ ATL",
   "tip": "11:00am",
-  "start": "2026-12-20T11:00:00+11:00",
-  "favourite": null,
-  "spread": null,
-  "total": null,
-  "fav_win_prob": null,
-  "status": "Started"
+  "start": "2026-12-21T11:00:00+11:00",
+  "favourite": "ATL",
+  "spread": -1.5,
+  "total": 228.5,
+  "fav_win_prob": 0.55,
+  "status": "Analysed"
  },
  {
-  "game": "CHI @ DAL",
+  "game": "SA @ NO",
+  "tip": "11:00am",
+  "start": "2026-12-21T11:00:00+11:00",
+  "favourite": "SA",
+  "spread": -10.5,
+  "total": 225.5,
+  "fav_win_prob": 0.809,
+  "status": "Analysed"
+ },
+ {
+  "game": "DET @ BOS",
   "tip": "12:00pm",
-  "start": "2026-12-20T12:00:00+11:00",
-  "favourite": null,
-  "spread": null,
-  "total": null,
-  "fav_win_prob": null,
-  "status": "Started"
+  "start": "2026-12-21T12:00:00+11:00",
+  "favourite": "BOS",
+  "spread": -8.5,
+  "total": 213.5,
+  "fav_win_prob": 0.761,
+  "status": "Analysed"
  },
  {
-  "game": "LAL @ DEN",
-  "tip": "1:00pm",
-  "start": "2026-12-20T13:00:00+11:00",
-  "favourite": "DEN",
+  "game": "GS @ MIL",
+  "tip": "12:00pm",
+  "start": "2026-12-21T12:00:00+11:00",
+  "favourite": "GS",
   "spread": -7.5,
-  "total": 232.5,
+  "total": 231.5,
   "fav_win_prob": 0.734,
+  "status": "Analysed"
+ },
+ {
+  "game": "IND @ LAC",
+  "tip": "2:00pm",
+  "start": "2026-12-21T14:00:00+11:00",
+  "favourite": "IND",
+  "spread": -4.5,
+  "total": 224.5,
+  "fav_win_prob": 0.646,
   "status": "Analysed"
  }
 ]
