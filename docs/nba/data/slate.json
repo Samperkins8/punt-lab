@@ -53,41 +53,41 @@
   "game": "OKC @ ATL",
   "tip": "11:00am",
   "start": "2026-12-21T11:00:00+11:00",
-  "favourite": "ATL",
-  "spread": -1.5,
-  "total": 228.5,
-  "fav_win_prob": 0.55,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "SA @ NO",
   "tip": "11:00am",
   "start": "2026-12-21T11:00:00+11:00",
-  "favourite": "SA",
-  "spread": -10.5,
-  "total": 225.5,
-  "fav_win_prob": 0.809,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "DET @ BOS",
   "tip": "12:00pm",
   "start": "2026-12-21T12:00:00+11:00",
-  "favourite": "BOS",
-  "spread": -8.5,
-  "total": 213.5,
-  "fav_win_prob": 0.761,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "GS @ MIL",
   "tip": "12:00pm",
   "start": "2026-12-21T12:00:00+11:00",
-  "favourite": "GS",
-  "spread": -7.5,
-  "total": 231.5,
-  "fav_win_prob": 0.734,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "IND @ LAC",
@@ -95,7 +95,7 @@
   "start": "2026-12-21T14:00:00+11:00",
   "favourite": "IND",
   "spread": -4.5,
-  "total": 224.5,
+  "total": 225.5,
   "fav_win_prob": 0.646,
   "status": "Analysed"
  }

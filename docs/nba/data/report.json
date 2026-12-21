@@ -1,15 +1,15 @@
 {
  "slate_date": "2026-12-21",
- "headline": "3-leg $2+: Nickeil Alexander-Walker 1+ threes; Onyeka Okongwu 2+ assists; Dylan Harper 20+ points — about 44% to land, est. price $2.02. No app prices every leg yet: worth it at $2.28+. Note: only 4 legs are 80%+ likely at $1.15+, not enough for a long multi.",
- "injuries": "Aaron Wiggins (Out), Mouhamed Gueye (Out), Cj Mccollum (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out), Neemias Queta (Out), Nolan Traore (Out), Nae'Qwan Tomlin (Out), Jalen Duren (Out), Javonte Green (Out), Paul Reed (Out) and others",
- "graded": "Yesterday: 6 of 9 legs landed; 4-leg $3+ missed, 3-leg $2+ missed, Second pick missed.",
- "next_run": "Late check 11:20am — DET @ BOS, GS @ MIL: no new outs; 4 new legs worth a look",
+ "headline": "3-leg $2+: Kelly Oubre Jr. 1+ threes; Andrew Nembhard 10+ points; Indiana Pacers Indiana Pacers to win — about 40% to land, est. price $2.10. No app prices every leg yet: worth it at $2.47+. Note: only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "injuries": "Aaron Wiggins (Out), Mouhamed Gueye (Out), Cj Mccollum (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out), Neemias Queta (Out), Nolan Traore (Out), Nae'Qwan Tomlin (Out), Jalen Duren (Out), Cade Cunningham (Out), Taurean Prince (Out) and others",
+ "graded": "",
+ "next_run": "Re-checked 12:30pm: 3 multi(s) changed: 4-leg $3+, 3-leg $2+, Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (3 games, 216 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-21T10:52:24.050686+11:00",
+ "updated_at": "2026-12-21T12:30:57.869195+11:00",
  "inj_snapshot": {
   "aaron wiggins": "Out",
   "mouhamed gueye": "Out",
@@ -21,14 +21,10 @@
   "nolan traore": "Out",
   "nae'qwan tomlin": "Out",
   "jalen duren": "Out",
-  "javonte green": "Out",
-  "paul reed": "Out",
   "cade cunningham": "Out",
   "taurean prince": "Out",
-  "gui santos": "Day-To-Day",
+  "de'anthony melton": "Out",
   "draymond green": "Out",
-  "de'anthony melton": "Day-To-Day",
-  "stephen curry": "Day-To-Day",
   "moses moody": "Out",
   "jimmy butler iii": "Out",
   "kristaps porzingis": "Out",
@@ -53,7 +49,7 @@
   "gg jackson": "Out",
   "richie saunders": "Out",
   "andrew wiggins": "Out",
-  "tyler herro": "Day-To-Day",
+  "tyler herro": "Out",
   "caris levert": "Out",
   "nate ament": "Out",
   "jaime jaquez jr.": "Out",
@@ -96,12 +92,7 @@
   "SAME_GAME_OTHER": 0.039,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-22T09:38:00+11:00",
- "final_games": [
-  "HOU @ TOR",
-  "PHX @ MEM",
-  "WSH @ BKN"
- ],
+ "rechecked_at": "2026-12-21T12:30:57.869195+11:00",
  "late_checked": [
   "DET @ BOS",
   "GS @ MIL"

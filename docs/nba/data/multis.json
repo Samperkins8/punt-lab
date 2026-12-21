@@ -3,66 +3,64 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "nickeil_alexander-walker_threes1",
-   "rui_hachimura_rebounds4",
-   "darius_garland_points20",
-   "shai_gilgeous-alexander_points30"
+   "andrew_nembhard_points10",
+   "brandon_ingram_threes1",
+   "pascal_siakam_rebounds4",
+   "darius_garland_points20"
   ],
-  "legs_text": "Nickeil Alexander-Walker 1+ threes; Rui Hachimura 4+ rebounds; Darius Garland 20+ points; Shai Gilgeous-Alexander 30+ points",
-  "est_hit": 0.2798,
-  "break_even": 3.57,
-  "priced_legs": "1 of 4",
-  "known_price": 1.58,
+  "legs_text": "Andrew Nembhard 10+ points; Brandon Ingram 1+ threes; Pascal Siakam 4+ rebounds; Darius Garland 20+ points",
+  "est_hit": 0.2592,
+  "break_even": 3.86,
+  "priced_legs": "0 of 4",
+  "known_price": null,
   "fair_multi": null,
-  "est_price": 3.07,
+  "est_price": 3.05,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": null
+  "value": null
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "nickeil_alexander-walker_threes1",
-   "onyeka_okongwu_assists2",
-   "dylan_harper_points20"
+   "kelly_oubre_jr_threes1",
+   "andrew_nembhard_points10",
+   "ind_win"
   ],
-  "legs_text": "Nickeil Alexander-Walker 1+ threes; Onyeka Okongwu 2+ assists; Dylan Harper 20+ points",
-  "est_hit": 0.4387,
-  "break_even": 2.28,
-  "priced_legs": "0 of 3",
-  "known_price": null,
+  "legs_text": "Kelly Oubre Jr. 1+ threes; Andrew Nembhard 10+ points; Indiana Pacers Indiana Pacers to win",
+  "est_hit": 0.4045,
+  "break_even": 2.47,
+  "priced_legs": "1 of 3",
+  "known_price": 1.54,
   "fair_multi": null,
-  "est_price": 2.02,
+  "est_price": 2.1,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": null
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "dylan_harper_points20",
-   "michael_porter_jr_points20"
+   "aaron_nesmith_points10",
+   "ivica_zubac_rebounds8",
+   "ind_win"
   ],
-  "legs_text": "Dylan Harper 20+ points; Michael Porter Jr. 20+ points",
-  "est_hit": 0.3252,
-  "break_even": 3.08,
-  "priced_legs": "0 of 2",
-  "known_price": null,
+  "legs_text": "Aaron Nesmith 10+ points; Ivica Zubac 8+ rebounds; Indiana Pacers Indiana Pacers to win",
+  "est_hit": 0.3637,
+  "break_even": 2.75,
+  "priced_legs": "1 of 3",
+  "known_price": 1.54,
   "fair_multi": null,
-  "est_price": 2.68,
+  "est_price": 2.35,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": null
+  "value": null
  }
 ]
