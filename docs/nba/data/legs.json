@@ -46,7 +46,12 @@
   "step_up": false,
   "note": "came off the bench in his last 2 games",
   "event_id": "401910158",
-  "athlete_id": "3133603"
+  "athlete_id": "3133603",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 26,
+  "expected_minutes": 27,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 20.8 points tonight, needs 15+. This season 19.6 a game over 26 games; last season 18.8 over 46. Garland averaged 20.7 in the 22 games with Hachimura (19.6 across all 26), so he's predicted 0.9 points more tonight. Plays better at home: 0.8 points more predicted. IND gives up more to his position than average (+4%).",
@@ -95,7 +100,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "4396907"
+  "athlete_id": "4396907",
+  "actual": 18.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.8 rebounds tonight, needs 4+. This season 6.2 a game over 22 games; last season 3.3 over 68. Plays better at home: 0.4 rebounds more predicted. IND gives up less to his position than average (-2%).",
@@ -144,7 +154,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "4066648"
+  "athlete_id": "4066648",
+  "actual": null,
+  "landed": null
  },
  {
   "why": "Predicted 1.7 threes tonight, needs 1+. This season 1.8 a game over 20 games; last season 2.8 over 12. IND gives up less to his position than average (-4%).",
@@ -193,7 +205,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "4065778"
+  "athlete_id": "4065778",
+  "actual": 7.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 24,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 13.5 points tonight, needs 10+. This season 13.1 a game over 23 games; last season 16.9 over 57. Nembhard averaged 14.5 in the 16 games without Haliburton (13.1 across all 23), so he's predicted 1.0 points more tonight. Tonight's line is 7 points easier than his team's usual (favourites by 4.5), so they're expected to score more (+2%). LAC gives up less to his position than average (-4%).",
@@ -242,7 +259,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "4395712"
+  "athlete_id": "4395712",
+  "actual": 21.0,
+  "landed": true,
+  "minutes_played": 33,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 14.0 points tonight, needs 10+. This season 12.5 a game over 24 games; last season 13.8 over 45. Nesmith averaged 13.0 in the 21 games with Nembhard (12.5 across all 24), so he's predicted 0.4 points more tonight. Plays a bit worse on the road: 0.4 points fewer predicted. Tonight's line is 7 points easier than his team's usual (favourites by 4.5), so they're expected to score more (+2%).",
@@ -291,7 +313,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "4396909"
+  "athlete_id": "4396909",
+  "actual": 16.0,
+  "landed": true,
+  "minutes_played": 31,
+  "expected_minutes": 29,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.6 threes tonight, needs 1+. This season 1.9 a game over 23 games; last season 1.9 over 57. Tonight's line is 7 points easier than his team's usual (favourites by 4.5), so they're expected to score more (+5%). LAC gives up less to his position than average (-4%).",
@@ -340,7 +367,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "4395712"
+  "athlete_id": "4395712",
+  "actual": 3.0,
+  "landed": true,
+  "minutes_played": 33,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 13.0 points tonight, needs 10+. This season 14.0 a game over 22 games; last season 11.5 over 68. Plays a bit worse at home: 0.4 points fewer predicted.",
@@ -389,7 +421,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "4066648"
+  "athlete_id": "4066648",
+  "actual": null,
+  "landed": null
  },
  {
   "why": "Predicted 19.1 points tonight, needs 15+. This season 16.7 a game over 10 games; last season 20.9 over 79. Ingram averaged 18.0 in the 9 games with Jones (16.7 across all 10), so he's predicted 0.8 points more tonight.",
@@ -438,7 +472,12 @@
   "step_up": false,
   "note": "Day-To-Day: Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer",
   "event_id": "401910158",
-  "athlete_id": "3913176"
+  "athlete_id": "3913176",
+  "actual": 22.0,
+  "landed": true,
+  "minutes_played": 30,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.2 rebounds tonight, needs 4+. This season 5.2 a game over 10 games; last season 5.5 over 79.",
@@ -487,7 +526,12 @@
   "step_up": false,
   "note": "Day-To-Day: Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer",
   "event_id": "401910158",
-  "athlete_id": "3913176"
+  "athlete_id": "3913176",
+  "actual": 3.0,
+  "landed": false,
+  "minutes_played": 30,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.3 threes tonight, needs 1+. This season 1.2 a game over 10 games; last season 1.7 over 79. IND gives up less to his position than average (-7%).",
@@ -536,7 +580,12 @@
   "step_up": false,
   "note": "Day-To-Day: Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer",
   "event_id": "401910158",
-  "athlete_id": "3913176"
+  "athlete_id": "3913176",
+  "actual": 3.0,
+  "landed": true,
+  "minutes_played": 30,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.4 rebounds tonight, needs 4+. This season 5.3 a game over 26 games; last season 6.5 over 64. Siakam averaged 4.7 in the 22 games with Zubac (5.3 across all 26), so he's predicted 0.5 rebounds fewer tonight. Plays better on the road: 0.7 rebounds more predicted.",
@@ -585,7 +634,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "3149673"
+  "athlete_id": "3149673",
+  "actual": 5.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.3 threes tonight, needs 1+. This season 1.6 a game over 26 games; last season 1.5 over 76. Lopez averaged 1.1 in the 10 games with Ingram (1.6 across all 26), so he's predicted 0.3 threes fewer tonight. IND gives up more to his position than average (+6%).",
@@ -634,7 +688,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "3448"
+  "athlete_id": "3448",
+  "actual": 3.0,
+  "landed": true,
+  "minutes_played": 28,
+  "expected_minutes": 24,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 10.6 rebounds tonight, needs 8+. This season 10.2 a game over 22 games; last season 10.6 over 48. Zubac averaged 10.8 in the 20 games with Nembhard (10.2 across all 22), so he's predicted 0.5 rebounds more tonight. Plays a bit worse on the road: 0.8 rebounds fewer predicted.",
@@ -683,7 +742,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "4017837"
+  "athlete_id": "4017837",
+  "actual": 13.0,
+  "landed": true,
+  "minutes_played": 29,
+  "expected_minutes": 26,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 20.8 points tonight, needs 20+. This season 19.6 a game over 26 games; last season 18.8 over 46. Garland averaged 20.7 in the 22 games with Hachimura (19.6 across all 26), so he's predicted 0.9 points more tonight. Plays better at home: 0.8 points more predicted. IND gives up more to his position than average (+4%).",
@@ -732,7 +796,12 @@
   "step_up": true,
   "note": "",
   "event_id": "401910158",
-  "athlete_id": "4396907"
+  "athlete_id": "4396907",
+  "actual": 18.0,
+  "landed": false,
+  "minutes_played": 37,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Indiana Pacers are 4.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 63% chance to win, fair price $1.60. Pays $1.55 at Neds.",
@@ -787,6 +856,8 @@
   "step_up": false,
   "note": "4.5-point favourite",
   "event_id": "401910158",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 1,
+  "landed": true
  }
 ]
