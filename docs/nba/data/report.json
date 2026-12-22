@@ -3,7 +3,7 @@
  "headline": "3-leg $2+: Denver Nuggets Denver Nuggets to win; Los Angeles Lakers Los Angeles Lakers to win; Jamal Murray 20+ points — about 46% to land, est. price $2.07. No app prices every leg yet: worth it at $2.18+. Note: only 3 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Day'Ron Sharpe (Out), Mikel Brown Jr. (Out), Trey Murphy Iii (Out), Nolan Traore (Out), Kon Knueppel (Out), Jalen Smith (Out), Caleb Wilson (Out), Peyton Watson (Out), Nae'Qwan Tomlin (Out), Trevon Brazile (Out), T.J. Mcconnell (Out), Braden Smith (Out) and others",
  "graded": "Yesterday: 12 of 14 legs landed; 4-leg $3+ missed, 3-leg $2+ landed, Second pick landed.",
- "next_run": "Built 1:25pm; re-checked before the first tip",
+ "next_run": "Late check 1:37pm — IND @ LAL, DEN @ LAC: no new outs; 1 new leg worth a look",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (1 games, 208 credits left)",
@@ -85,5 +85,18 @@
   "SAME_GAME_OTHER": 0.038,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-23T09:38:00+11:00"
+ "recheck_at": "2026-12-23T09:38:00+11:00",
+ "final_games": [
+  "NY @ CLE",
+  "PHI @ CHA",
+  "SAC @ ORL"
+ ],
+ "close_fetches": 1,
+ "late_checked": [
+  "DEN @ LAC",
+  "IND @ LAL"
+ ],
+ "late_log": [
+  "1:37pm IND @ LAL, DEN @ LAC: no new outs; 1 new leg worth a look"
+ ]
 }
