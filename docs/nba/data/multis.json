@@ -19,7 +19,8 @@
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null
+  "value": null,
+  "landed": false
  },
  {
   "multi": "3-leg $2+",
@@ -40,7 +41,8 @@
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null
+  "value": null,
+  "landed": false
  },
  {
   "multi": "Second pick",
@@ -61,6 +63,7 @@
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null
+  "value": null,
+  "landed": false
  }
 ]

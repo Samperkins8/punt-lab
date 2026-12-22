@@ -46,7 +46,12 @@
   "step_up": false,
   "note": "second night of a back-to-back; blowout risk (DEN -10.5, he is on the underdog)",
   "event_id": "401910168",
-  "athlete_id": "3913176"
+  "athlete_id": "3913176",
+  "actual": 6.0,
+  "landed": false,
+  "minutes_played": 24,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.2 threes tonight, needs 1+. This season 2.0 a game over 21 games; last season 2.8 over 12. Tonight's line is 7 points tougher than his team's usual (underdogs by 10.5), so they're expected to score less (-5%). Expected minutes 23.6 vs his usual 24.8. Bookies' line: 2.5.",
@@ -95,7 +100,12 @@
   "step_up": false,
   "note": "second night of a back-to-back; blowout risk (DEN -10.5, he is on the underdog)",
   "event_id": "401910168",
-  "athlete_id": "4065778"
+  "athlete_id": "4065778",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 20,
+  "expected_minutes": 24,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.9 threes tonight, needs 1+. This season 2.3 a game over 22 games; last season 1.7 over 68. Tonight's line is 7 points tougher than his team's usual (underdogs by 10.5), so they're expected to score less (-5%). DEN gives up more to his position than average (+3%). Expected minutes 28.2 vs his usual 29.7. Bookies' line: 1.5.",
@@ -144,7 +154,12 @@
   "step_up": false,
   "note": "second night of a back-to-back; blowout risk (DEN -10.5, he is on the underdog)",
   "event_id": "401910168",
-  "athlete_id": "4066648"
+  "athlete_id": "4066648",
+  "actual": 4.0,
+  "landed": true,
+  "minutes_played": 22,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.9 threes tonight, needs 1+. This season 2.0 a game over 23 games; last season 2.0 over 54. Tonight's line is 14 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+6%). LAC gives up less to his position than average (-8%). Bookies' line: 1.5.",
@@ -193,7 +208,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910168",
-  "athlete_id": "3138196"
+  "athlete_id": "3138196",
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 20,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.6 assists tonight, needs 2+. This season 2.6 a game over 25 games; last season 2.7 over 44. Tonight's line is 14 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+3%). Bookies' line: 2.5.",
@@ -242,7 +262,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910168",
-  "athlete_id": "4431767"
+  "athlete_id": "4431767",
+  "actual": 1.0,
+  "landed": false,
+  "minutes_played": 19,
+  "expected_minutes": 33,
+  "minutes_flag": "blowout"
  },
  {
   "why": "Predicted 2.8 threes tonight, needs 1+. This season 3.1 a game over 25 games; last season 3.2 over 77. Tonight's line is 14 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+6%). Bookies' line: 2.5.",
@@ -291,7 +316,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910168",
-  "athlete_id": "3936299"
+  "athlete_id": "3936299",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 26,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.7 threes tonight, needs 1+. This season 1.4 a game over 11 games; last season 1.7 over 79. Tonight's line is 7 points tougher than his team's usual (underdogs by 10.5), so they're expected to score less (-5%). DEN gives up more to his position than average (+15%). Expected minutes 28.3 vs his usual 29.7.",
@@ -340,7 +370,12 @@
   "step_up": false,
   "note": "second night of a back-to-back; blowout risk (DEN -10.5, he is on the underdog)",
   "event_id": "401910168",
-  "athlete_id": "3913176"
+  "athlete_id": "3913176",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 24,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.3 threes tonight, needs 1+. This season 1.3 a game over 26 games; last season 1.7 over 66. Tonight's line is 14 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+6%). LAC gives up more to his position than average (+3%).",
@@ -389,7 +424,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910168",
-  "athlete_id": "3112335"
+  "athlete_id": "3112335",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 29,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 25.0 points tonight, needs 20+. This season 24.0 a game over 26 games; last season 27.3 over 66. Plays a bit worse on the road: 0.9 points fewer predicted. Tonight's line is 14 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+4%). LAC gives up more to his position than average (+4%). Bookies' line: 24.5.",
@@ -438,7 +478,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910168",
-  "athlete_id": "3112335"
+  "athlete_id": "3112335",
+  "actual": 13.0,
+  "landed": false,
+  "minutes_played": 29,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 12.4 points tonight, needs 10+. This season 12.1 a game over 23 games; last season 12.2 over 54. Plays better on the road: 0.6 points more predicted. Tonight's line is 14 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+4%). LAC gives up less to his position than average (-3%). Bookies' line: 12.5.",
@@ -487,7 +532,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910168",
-  "athlete_id": "3138196"
+  "athlete_id": "3138196",
+  "actual": 12.0,
+  "landed": true,
+  "minutes_played": 20,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 12.4 points tonight, needs 10+. This season 14.0 a game over 22 games; last season 11.5 over 68. Plays a bit worse at home: 0.4 points fewer predicted. Tonight's line is 7 points tougher than his team's usual (underdogs by 10.5), so they're expected to score less (-2%). Expected minutes 28.2 vs his usual 29.7. Bookies' line: 12.5.",
@@ -536,7 +586,12 @@
   "step_up": false,
   "note": "second night of a back-to-back; blowout risk (DEN -10.5, he is on the underdog)",
   "event_id": "401910168",
-  "athlete_id": "4066648"
+  "athlete_id": "4066648",
+  "actual": 23.0,
+  "landed": true,
+  "minutes_played": 22,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.4 threes tonight, needs 1+. This season 1.7 a game over 27 games; last season 1.5 over 76. Tonight's line is 7 points tougher than his team's usual (underdogs by 10.5), so they're expected to score less (-5%). DEN gives up less to his position than average (-10%). Expected minutes 23 vs his usual 24.1. Bookies' line: 1.5.",
@@ -585,7 +640,12 @@
   "step_up": false,
   "note": "second night of a back-to-back; blowout risk (DEN -10.5, he is on the underdog)",
   "event_id": "401910168",
-  "athlete_id": "3448"
+  "athlete_id": "3448",
+  "actual": 4.0,
+  "landed": true,
+  "minutes_played": 20,
+  "expected_minutes": 23,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.5 threes tonight, needs 1+. This season 1.6 a game over 25 games; last season 1.0 over 44. Tonight's line is 14 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+6%). LAC gives up less to his position than average (-6%).",
@@ -634,7 +694,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910168",
-  "athlete_id": "4431767"
+  "athlete_id": "4431767",
+  "actual": 0.0,
+  "landed": false,
+  "minutes_played": 19,
+  "expected_minutes": 33,
+  "minutes_flag": "blowout"
  },
  {
   "why": "Predicted 25.4 points tonight, needs 20+. This season 26.0 a game over 25 games; last season 24.8 over 77. Murray averaged 25.6 in the 23 games with Gordon (26.0 across all 25), so he's predicted 0.4 points fewer tonight. Plays better on the road: 0.8 points more predicted. Tonight's line is 14 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+4%). Bookies' line: 24.5.",
@@ -683,7 +748,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910168",
-  "athlete_id": "3936299"
+  "athlete_id": "3936299",
+  "actual": 15.0,
+  "landed": false,
+  "minutes_played": 26,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 10.6 rebounds tonight, needs 8+. This season 10.2 a game over 26 games; last season 12.7 over 66. Tonight's line is 14 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+1%). Bookies' line: 10.5.",
@@ -732,7 +802,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910168",
-  "athlete_id": "3112335"
+  "athlete_id": "3112335",
+  "actual": 8.0,
+  "landed": true,
+  "minutes_played": 29,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.4 rebounds tonight, needs 4+. This season 6.2 a game over 22 games; last season 3.3 over 68. Plays better at home: 0.4 rebounds more predicted. DEN gives up more to his position than average (+2%). Expected minutes 28.2 vs his usual 29.7. Bookies' line: 5.5.",
@@ -781,7 +856,12 @@
   "step_up": false,
   "note": "second night of a back-to-back; blowout risk (DEN -10.5, he is on the underdog)",
   "event_id": "401910168",
-  "athlete_id": "4066648"
+  "athlete_id": "4066648",
+  "actual": 4.0,
+  "landed": true,
+  "minutes_played": 22,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.4 assists tonight, needs 4+. This season 5.5 a game over 25 games; last season 7.1 over 77. Murray averaged 5.1 in the 23 games with Gordon (5.5 across all 25), so he's predicted 0.3 assists fewer tonight. Plays a bit worse on the road: 0.4 assists fewer predicted. Tonight's line is 14 points easier than his team's usual (favourites by 10.5), so they're expected to score more (+3%). Bookies' line: 5.5.",
@@ -830,7 +910,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910168",
-  "athlete_id": "3936299"
+  "athlete_id": "3936299",
+  "actual": 5.0,
+  "landed": true,
+  "minutes_played": 26,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 17.6 points tonight, needs 15+. This season 17.2 a game over 11 games; last season 20.9 over 79. Ingram averaged 18.0 in the 9 games with Jones (17.2 across all 11), so he's predicted 0.5 points more tonight. Plays better at home: 0.3 points more predicted. Tonight's line is 7 points tougher than his team's usual (underdogs by 10.5), so they're expected to score less (-2%). DEN gives up more to his position than average (+4%). Expected minutes 28.3 vs his usual 29.7. Bookies' line: 16.5.",
@@ -879,7 +964,12 @@
   "step_up": true,
   "note": "second night of a back-to-back; blowout risk (DEN -10.5, he is on the underdog)",
   "event_id": "401910168",
-  "athlete_id": "3913176"
+  "athlete_id": "3913176",
+  "actual": 6.0,
+  "landed": false,
+  "minutes_played": 24,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Denver Nuggets are 10.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 79% chance to win, fair price $1.26. Pays $1.22 at Neds.",
@@ -934,6 +1024,8 @@
   "step_up": false,
   "note": "10.5-point favourite",
   "event_id": "401910168",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 1,
+  "landed": true
  }
 ]

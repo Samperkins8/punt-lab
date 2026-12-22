@@ -94,5 +94,17 @@
  "late_log": [
   "1:37pm IND @ LAL, DEN @ LAC: no new outs; 1 new leg worth a look"
  ],
- "close_fetches": 1
+ "close_fetches": 1,
+ "final_games": [
+  "CHI @ MIA",
+  "DEN @ LAC",
+  "IND @ LAL",
+  "MEM @ NO",
+  "MIL @ SA",
+  "NY @ CLE",
+  "PHI @ CHA",
+  "PHX @ MIN",
+  "POR @ BKN",
+  "SAC @ ORL"
+ ]
 }
