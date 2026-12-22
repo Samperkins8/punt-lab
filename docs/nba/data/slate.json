@@ -83,11 +83,11 @@
   "game": "IND @ LAL",
   "tip": "2:00pm",
   "start": "2026-12-22T14:00:00+11:00",
-  "favourite": "LAL",
-  "spread": -10.5,
-  "total": 232.5,
-  "fav_win_prob": 0.809,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "DEN @ LAC",
@@ -95,7 +95,7 @@
   "start": "2026-12-22T14:30:00+11:00",
   "favourite": "DEN",
   "spread": -10.5,
-  "total": 228.5,
+  "total": 229.5,
   "fav_win_prob": 0.809,
   "status": "Analysed"
  }

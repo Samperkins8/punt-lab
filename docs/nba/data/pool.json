@@ -7,10 +7,10 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.8613,
+  "model_prob": 0.8604,
   "books": null,
   "best_price": null,
-  "fair_price": 1.23,
+  "fair_price": 1.22,
   "questionable": false,
   "hits": 9,
   "games": 11
@@ -23,10 +23,10 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.856,
+  "model_prob": 0.8536,
   "books": null,
   "best_price": null,
-  "fair_price": 1.21,
+  "fair_price": 1.22,
   "questionable": false,
   "hits": 19,
   "games": 21
@@ -39,10 +39,10 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.8255,
+  "model_prob": 0.8253,
   "books": null,
   "best_price": null,
-  "fair_price": 1.25,
+  "fair_price": 1.26,
   "questionable": false,
   "hits": 21,
   "games": 22
@@ -55,31 +55,13 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.8192,
+  "model_prob": 0.8203,
   "books": null,
   "best_price": null,
   "fair_price": 1.26,
   "questionable": false,
   "hits": 21,
   "games": 23
- },
- {
-  "leg_id": "pascal_siakam_points15",
-  "player": "Pascal Siakam",
-  "team": "IND",
-  "game": "IND @ LAL",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.8128,
-  "books": {
-   "tab": 1.17
-  },
-  "best_price": 1.17,
-  "fair_price": 1.21,
-  "questionable": false,
-  "hits": 23,
-  "games": 27
  },
  {
   "leg_id": "christian_braun_assists2",
@@ -89,10 +71,10 @@
   "stat": "assists",
   "line": 2,
   "market": "2+ assists",
-  "model_prob": 0.7993,
+  "model_prob": 0.8003,
   "books": null,
   "best_price": null,
-  "fair_price": 1.24,
+  "fair_price": 1.25,
   "questionable": false,
   "hits": 20,
   "games": 25
@@ -124,7 +106,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7889,
+  "model_prob": 0.7885,
   "books": null,
   "best_price": null,
   "fair_price": 1.32,
@@ -140,32 +122,13 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.783,
+  "model_prob": 0.7834,
   "books": null,
   "best_price": null,
   "fair_price": null,
   "questionable": false,
   "hits": 7,
   "games": 11
- },
- {
-  "leg_id": "lal_win",
-  "player": "Los Angeles Lakers",
-  "team": "LAL",
-  "game": "IND @ LAL",
-  "stat": "win",
-  "line": 1,
-  "market": "Los Angeles Lakers to win",
-  "model_prob": 0.7782,
-  "books": {
-   "tab": 1.26,
-   "neds": 1.26
-  },
-  "best_price": 1.26,
-  "fair_price": 1.29,
-  "questionable": false,
-  "hits": 0,
-  "games": 0
  },
  {
   "leg_id": "nikola_jokic_threes1",
@@ -175,7 +138,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.772,
+  "model_prob": 0.778,
   "books": null,
   "best_price": null,
   "fair_price": null,
@@ -191,49 +154,13 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.7665,
+  "model_prob": 0.7667,
   "books": null,
   "best_price": null,
   "fair_price": 1.4,
   "questionable": false,
   "hits": 16,
   "games": 26
- },
- {
-  "leg_id": "aaron_nesmith_points10",
-  "player": "Aaron Nesmith",
-  "team": "IND",
-  "game": "IND @ LAL",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7637,
-  "books": {
-   "tab": 1.25
-  },
-  "best_price": 1.25,
-  "fair_price": 1.27,
-  "questionable": false,
-  "hits": 16,
-  "games": 25
- },
- {
-  "leg_id": "andrew_nembhard_points10",
-  "player": "Andrew Nembhard",
-  "team": "IND",
-  "game": "IND @ LAL",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7594,
-  "books": {
-   "tab": 1.26
-  },
-  "best_price": 1.26,
-  "fair_price": 1.28,
-  "questionable": false,
-  "hits": 18,
-  "games": 24
  },
  {
   "leg_id": "cameron_johnson_points10",
@@ -243,7 +170,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7585,
+  "model_prob": 0.7527,
   "books": null,
   "best_price": null,
   "fair_price": 1.42,
@@ -259,31 +186,13 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7508,
+  "model_prob": 0.7442,
   "books": null,
   "best_price": null,
-  "fair_price": 1.39,
+  "fair_price": 1.38,
   "questionable": false,
   "hits": 17,
   "games": 22
- },
- {
-  "leg_id": "kelly_oubre_jr_points10",
-  "player": "Kelly Oubre Jr.",
-  "team": "IND",
-  "game": "IND @ LAL",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7438,
-  "books": {
-   "tab": 1.29
-  },
-  "best_price": 1.29,
-  "fair_price": 1.34,
-  "questionable": false,
-  "hits": 19,
-  "games": 26
  },
  {
   "leg_id": "brook_lopez_threes1",
@@ -293,31 +202,13 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.74,
+  "model_prob": 0.7408,
   "books": null,
   "best_price": null,
   "fair_price": 1.31,
   "questionable": false,
   "hits": 23,
   "games": 27
- },
- {
-  "leg_id": "ivica_zubac_points10",
-  "player": "Ivica Zubac",
-  "team": "IND",
-  "game": "IND @ LAL",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7361,
-  "books": {
-   "tab": 1.3
-  },
-  "best_price": 1.3,
-  "fair_price": 1.33,
-  "questionable": false,
-  "hits": 15,
-  "games": 23
  },
  {
   "leg_id": "christian_braun_threes1",
@@ -327,7 +218,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7353,
+  "model_prob": 0.74,
   "books": null,
   "best_price": null,
   "fair_price": null,
@@ -343,7 +234,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.734,
+  "model_prob": 0.7383,
   "books": null,
   "best_price": null,
   "fair_price": 1.48,
@@ -359,7 +250,7 @@
   "stat": "rebounds",
   "line": 8,
   "market": "8+ rebounds",
-  "model_prob": 0.729,
+  "model_prob": 0.7285,
   "books": null,
   "best_price": null,
   "fair_price": 1.31,
@@ -375,48 +266,10 @@
   "stat": "rebounds",
   "line": 4,
   "market": "4+ rebounds",
-  "model_prob": 0.7287,
+  "model_prob": 0.7281,
   "books": null,
   "best_price": null,
   "fair_price": 1.36,
-  "questionable": false,
-  "hits": 17,
-  "games": 22
- },
- {
-  "leg_id": "austin_reaves_assists4",
-  "player": "Austin Reaves",
-  "team": "LAL",
-  "game": "IND @ LAL",
-  "stat": "assists",
-  "line": 4,
-  "market": "4+ assists",
-  "model_prob": 0.7067,
-  "books": {
-   "tab": 1.33,
-   "neds": 1.26
-  },
-  "best_price": 1.33,
-  "fair_price": 1.37,
-  "questionable": false,
-  "hits": 19,
-  "games": 22
- },
- {
-  "leg_id": "austin_reaves_points20",
-  "player": "Austin Reaves",
-  "team": "LAL",
-  "game": "IND @ LAL",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.7043,
-  "books": {
-   "tab": 1.38,
-   "neds": 1.35
-  },
-  "best_price": 1.38,
-  "fair_price": 1.49,
   "questionable": false,
   "hits": 17,
   "games": 22
@@ -429,7 +282,7 @@
   "stat": "assists",
   "line": 4,
   "market": "4+ assists",
-  "model_prob": 0.7034,
+  "model_prob": 0.7098,
   "books": null,
   "best_price": null,
   "fair_price": 1.25,
@@ -445,10 +298,10 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.6677,
+  "model_prob": 0.6632,
   "books": null,
   "best_price": null,
-  "fair_price": 1.66,
+  "fair_price": 1.65,
   "questionable": false,
   "hits": 8,
   "games": 11
@@ -461,7 +314,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.5926,
+  "model_prob": 0.594,
   "books": null,
   "best_price": null,
   "fair_price": 1.59,
@@ -477,7 +330,7 @@
   "stat": "rebounds",
   "line": 10,
   "market": "10+ rebounds",
-  "model_prob": 0.5733,
+  "model_prob": 0.5699,
   "books": null,
   "best_price": null,
   "fair_price": 1.66,
@@ -493,31 +346,13 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.5303,
+  "model_prob": 0.5315,
   "books": null,
   "best_price": null,
   "fair_price": 1.54,
   "questionable": false,
   "hits": 9,
   "games": 21
- },
- {
-  "leg_id": "nikola_jokic_points25",
-  "player": "Nikola Jokic",
-  "team": "DEN",
-  "game": "DEN @ LAC",
-  "stat": "points",
-  "line": 25,
-  "market": "25+ points",
-  "model_prob": 0.5097,
-  "books": {
-   "neds": 1.87
-  },
-  "best_price": 1.87,
-  "fair_price": 1.99,
-  "questionable": false,
-  "hits": 13,
-  "games": 26
  },
  {
   "leg_id": "jamal_murray_points25",
@@ -527,7 +362,7 @@
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.5093,
+  "model_prob": 0.5103,
   "books": {
    "neds": 1.88
   },
@@ -538,23 +373,22 @@
   "games": 25
  },
  {
-  "leg_id": "austin_reaves_points25",
-  "player": "Austin Reaves",
-  "team": "LAL",
-  "game": "IND @ LAL",
+  "leg_id": "nikola_jokic_points25",
+  "player": "Nikola Jokic",
+  "team": "DEN",
+  "game": "DEN @ LAC",
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.4853,
+  "model_prob": 0.5099,
   "books": {
-   "tab": 1.9,
-   "neds": 1.98
+   "neds": 1.87
   },
-  "best_price": 1.98,
-  "fair_price": 2.18,
+  "best_price": 1.87,
+  "fair_price": 1.99,
   "questionable": false,
   "hits": 13,
-  "games": 22
+  "games": 26
  },
  {
   "leg_id": "cameron_johnson_threes2",
@@ -564,7 +398,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.4591,
+  "model_prob": 0.4563,
   "books": {
    "neds": 1.6
   },
@@ -582,7 +416,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.4532,
+  "model_prob": 0.4536,
   "books": {
    "neds": 1.6
   },
@@ -593,24 +427,6 @@
   "games": 22
  },
  {
-  "leg_id": "aaron_nesmith_points15",
-  "player": "Aaron Nesmith",
-  "team": "IND",
-  "game": "IND @ LAL",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4476,
-  "books": {
-   "tab": 1.95
-  },
-  "best_price": 1.95,
-  "fair_price": 2.04,
-  "questionable": false,
-  "hits": 10,
-  "games": 25
- },
- {
   "leg_id": "rui_hachimura_rebounds6",
   "player": "Rui Hachimura",
   "team": "LAC",
@@ -618,7 +434,7 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.4387,
+  "model_prob": 0.4359,
   "books": {
    "neds": 2.1
   },
@@ -629,42 +445,6 @@
   "games": 22
  },
  {
-  "leg_id": "andrew_nembhard_points15",
-  "player": "Andrew Nembhard",
-  "team": "IND",
-  "game": "IND @ LAL",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4263,
-  "books": {
-   "tab": 2.0
-  },
-  "best_price": 2.0,
-  "fair_price": 2.23,
-  "questionable": false,
-  "hits": 10,
-  "games": 24
- },
- {
-  "leg_id": "kelly_oubre_jr_points15",
-  "player": "Kelly Oubre Jr.",
-  "team": "IND",
-  "game": "IND @ LAL",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4227,
-  "books": {
-   "tab": 2.0
-  },
-  "best_price": 2.0,
-  "fair_price": 2.35,
-  "questionable": false,
-  "hits": 11,
-  "games": 26
- },
- {
   "leg_id": "brandon_ingram_threes2",
   "player": "Brandon Ingram",
   "team": "LAC",
@@ -672,7 +452,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.4157,
+  "model_prob": 0.4163,
   "books": null,
   "best_price": null,
   "fair_price": null,
