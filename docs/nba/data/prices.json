@@ -1,4635 +1,550 @@
 {
- "slate_date": "2026-12-21",
+ "slate_date": "2026-12-22",
  "books": [
   [
-   "corey kispert",
+   "matisse thybulle",
    "points",
-   8,
-   {
-    "neds": 1.13,
-    "tab": 1.19
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   10,
-   {
-    "tab": 1.35,
-    "neds": 1.26
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   12,
-   {
-    "neds": 1.46,
-    "tab": 1.56
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   15,
-   {
-    "tab": 2.1,
-    "neds": 1.98
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   18,
-   {
-    "neds": 3.0,
-    "tab": 2.85
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   8,
-   {
-    "neds": 1.19,
-    "tab": 1.14
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   10,
-   {
-    "tab": 1.38,
-    "neds": 1.36
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   12,
-   {
-    "neds": 1.62,
-    "tab": 1.57
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   15,
-   {
-    "tab": 2.6,
-    "neds": 2.3
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   18,
-   {
-    "neds": 3.8,
-    "tab": 3.65
-   }
-  ],
-  [
-   "corey kispert",
-   "rebounds",
-   3,
-   {
-    "neds": 1.44,
-    "tab": 1.5
-   }
-  ],
-  [
-   "corey kispert",
-   "rebounds",
-   5,
-   {
-    "neds": 2.8,
-    "tab": 2.95
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   5,
-   {
-    "neds": 1.04
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   7,
-   {
-    "neds": 1.3,
-    "tab": 1.26
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   10,
-   {
-    "tab": 2.2,
-    "neds": 2.2
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   12,
-   {
-    "tab": 3.45,
-    "neds": 3.5
-   }
-  ],
-  [
-   "corey kispert",
-   "threes",
-   2,
-   {
-    "tab": 1.42,
-    "neds": 1.33
-   }
-  ],
-  [
-   "corey kispert",
-   "threes",
-   3,
-   {
-    "tab": 2.06,
-    "neds": 2.0
-   }
-  ],
-  [
-   "corey kispert",
-   "threes",
-   4,
-   {
-    "tab": 3.25,
-    "neds": 3.35
-   }
-  ],
-  [
-   "bennett stirtz",
-   "points",
-   5,
-   {
-    "tab": 1.12,
-    "neds": 1.1
-   }
-  ],
-  [
-   "bennett stirtz",
-   "points",
-   8,
-   {
-    "neds": 1.35,
-    "tab": 1.42
-   }
-  ],
-  [
-   "bennett stirtz",
-   "points",
-   10,
-   {
-    "tab": 1.8,
-    "neds": 1.62
-   }
-  ],
-  [
-   "bennett stirtz",
-   "points",
-   12,
-   {
-    "neds": 2.1,
-    "tab": 2.3
-   }
-  ],
-  [
-   "bennett stirtz",
-   "points",
-   15,
-   {
-    "tab": 3.5,
-    "neds": 3.45
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   5,
-   {
-    "tab": 1.06,
-    "neds": 1.07
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   8,
-   {
-    "neds": 1.28,
-    "tab": 1.24
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   10,
-   {
-    "tab": 1.58,
-    "neds": 1.5
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   12,
-   {
-    "tab": 1.95,
-    "neds": 1.91
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   15,
-   {
-    "tab": 3.3,
-    "neds": 2.9
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   5,
-   {
-    "tab": 1.09,
-    "neds": 1.13
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   8,
-   {
-    "neds": 1.44,
-    "tab": 1.45
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   10,
-   {
-    "tab": 1.93,
-    "neds": 1.83
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   12,
-   {
-    "neds": 2.35,
-    "tab": 2.75
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   10,
-   {
-    "tab": 1.12,
-    "neds": 1.11
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   12,
-   {
-    "neds": 1.22,
-    "tab": 1.24
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   15,
-   {
-    "tab": 1.48,
-    "neds": 1.5
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   18,
-   {
-    "tab": 2.05,
-    "neds": 1.98
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   20,
-   {
-    "tab": 2.6,
-    "neds": 2.5
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   5,
-   {
-    "tab": 1.1,
-    "neds": 1.1
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   8,
-   {
-    "neds": 1.33,
-    "tab": 1.34
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   10,
-   {
-    "tab": 1.7,
-    "neds": 1.62
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   12,
-   {
-    "neds": 2.1,
-    "tab": 2.16
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   15,
-   {
-    "tab": 3.5,
-    "neds": 3.4
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   8,
-   {
-    "neds": 1.15,
-    "tab": 1.14
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   10,
-   {
-    "tab": 1.32,
-    "neds": 1.3
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   12,
-   {
-    "neds": 1.52,
-    "tab": 1.54
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   15,
-   {
-    "tab": 2.25,
-    "neds": 2.1
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   18,
-   {
-    "neds": 3.25,
-    "tab": 3.45
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   8,
-   {
-    "neds": 1.2,
-    "tab": 1.23
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   10,
-   {
-    "tab": 1.45,
-    "neds": 1.38
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   12,
-   {
-    "neds": 1.67,
-    "tab": 1.76
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   15,
-   {
-    "tab": 2.5,
-    "neds": 2.4
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   18,
-   {
-    "neds": 4.0,
-    "tab": 4.1
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   18,
-   {
-    "neds": 1.26,
-    "tab": 1.27
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   20,
-   {
-    "tab": 1.48,
-    "neds": 1.42
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   25,
-   {
-    "tab": 2.2,
-    "neds": 2.15
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   30,
-   {
-    "tab": 4.0,
-    "neds": 4.0
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   35,
-   {
-    "tab": 8.0,
-    "neds": 9.75
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   10,
-   {
-    "tab": 1.2,
-    "neds": 1.17
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   12,
-   {
-    "neds": 1.32,
-    "tab": 1.36
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   15,
-   {
-    "tab": 1.8,
-    "neds": 1.67
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   18,
-   {
-    "neds": 2.35,
-    "tab": 2.55
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   20,
-   {
-    "tab": 3.3,
-    "neds": 3.1
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   20,
-   {
-    "tab": 1.02,
-    "neds": 1.03
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   25,
-   {
-    "tab": 1.22,
-    "neds": 1.2
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   30,
-   {
-    "tab": 1.61,
-    "neds": 1.55
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   35,
-   {
-    "tab": 2.5,
-    "neds": 2.25
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   40,
-   {
-    "tab": 4.25,
-    "neds": 3.9
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   5,
-   {
-    "neds": 1.04,
-    "tab": 1.08
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   7,
-   {
-    "neds": 1.3,
-    "tab": 1.29
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   10,
-   {
-    "tab": 2.14,
-    "neds": 2.2
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   12,
-   {
-    "tab": 3.45,
-    "neds": 3.5
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   7,
-   {
-    "neds": 1.04,
-    "tab": 1.11
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   10,
-   {
-    "tab": 1.5,
-    "neds": 1.4
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   12,
-   {
-    "tab": 2.14,
-    "neds": 2.0
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   15,
-   {
-    "tab": 4.4
-   }
-  ],
-  [
-   "jared mccain",
-   "rebounds",
-   3,
-   {
-    "neds": 1.48,
-    "tab": 1.54
-   }
-  ],
-  [
-   "jared mccain",
-   "rebounds",
-   5,
-   {
-    "neds": 3.0,
-    "tab": 3.5
-   }
-  ],
-  [
-   "kenrich williams",
-   "rebounds",
-   3,
-   {
-    "neds": 1.13,
-    "tab": 1.16
-   }
-  ],
-  [
-   "kenrich williams",
-   "rebounds",
-   5,
-   {
-    "neds": 1.77,
-    "tab": 1.77
-   }
-  ],
-  [
-   "kenrich williams",
-   "rebounds",
-   7,
-   {
-    "neds": 3.05,
-    "tab": 3.5
-   }
-  ],
-  [
-   "kingston flemings",
-   "rebounds",
-   3,
-   {
-    "neds": 1.32,
-    "tab": 1.35
-   }
-  ],
-  [
-   "kingston flemings",
-   "rebounds",
-   5,
-   {
-    "tab": 2.65,
-    "neds": 2.35
-   }
-  ],
-  [
-   "luguentz dort",
-   "rebounds",
-   3,
-   {
-    "neds": 1.38,
-    "tab": 1.38
-   }
-  ],
-  [
-   "luguentz dort",
-   "rebounds",
-   5,
-   {
-    "neds": 2.6,
-    "tab": 2.8
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "rebounds",
-   3,
-   {
-    "neds": 1.38,
-    "tab": 1.42
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "rebounds",
-   5,
-   {
-    "neds": 2.6,
-    "tab": 3.0
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   5,
-   {
-    "neds": 1.13,
-    "tab": 1.17
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   7,
-   {
-    "neds": 1.52,
-    "tab": 1.6
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   10,
-   {
-    "tab": 3.25,
-    "neds": 2.9
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   12,
-   {
-    "tab": 5.8,
-    "neds": 5.2
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "rebounds",
-   3,
-   {
-    "neds": 1.2,
-    "tab": 1.3
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "rebounds",
-   5,
-   {
-    "tab": 2.48,
-    "neds": 2.1
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "rebounds",
-   7,
-   {
-    "neds": 3.9,
-    "tab": 5.8
-   }
-  ],
-  [
-   "bennett stirtz",
-   "threes",
-   1,
-   {
-    "tab": 1.12,
-    "neds": 1.08
-   }
-  ],
-  [
-   "bennett stirtz",
-   "threes",
-   2,
-   {
-    "tab": 1.55,
-    "neds": 1.55
-   }
-  ],
-  [
-   "bennett stirtz",
-   "threes",
-   3,
-   {
-    "tab": 2.5,
-    "neds": 2.5
-   }
-  ],
-  [
-   "jared mccain",
-   "threes",
-   2,
-   {
-    "tab": 1.3,
-    "neds": 1.32
-   }
-  ],
-  [
-   "jared mccain",
-   "threes",
-   3,
-   {
-    "tab": 1.88,
-    "neds": 1.96
-   }
-  ],
-  [
-   "jared mccain",
-   "threes",
-   4,
-   {
-    "tab": 3.0,
-    "neds": 3.2
-   }
-  ],
-  [
-   "kenrich williams",
-   "threes",
-   1,
-   {
-    "tab": 1.2,
-    "neds": 1.19
-   }
-  ],
-  [
-   "kenrich williams",
-   "threes",
-   2,
-   {
-    "tab": 1.92,
-    "neds": 1.9
-   }
-  ],
-  [
-   "kenrich williams",
-   "threes",
-   3,
-   {
-    "tab": 3.6,
-    "neds": 3.45
-   }
-  ],
-  [
-   "kingston flemings",
-   "threes",
-   1,
-   {
-    "tab": 1.5,
-    "neds": 1.53
-   }
-  ],
-  [
-   "kingston flemings",
-   "threes",
-   2,
-   {
-    "tab": 3.25,
-    "neds": 3.3
-   }
-  ],
-  [
-   "kingston flemings",
-   "threes",
-   3,
-   {
-    "tab": 4.25,
-    "neds": 8.75
-   }
-  ],
-  [
-   "luguentz dort",
-   "threes",
-   2,
-   {
-    "tab": 1.55,
-    "neds": 1.52
-   }
-  ],
-  [
-   "luguentz dort",
-   "threes",
-   3,
-   {
-    "tab": 2.55,
-    "neds": 2.45
-   }
-  ],
-  [
-   "luguentz dort",
-   "threes",
-   4,
-   {
-    "tab": 4.6,
-    "neds": 4.5
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "threes",
-   3,
-   {
-    "tab": 1.42,
-    "neds": 1.44
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "threes",
-   4,
-   {
-    "tab": 2.0,
-    "neds": 2.02
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "threes",
-   5,
-   {
-    "tab": 3.0,
-    "neds": 3.1
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "threes",
-   1,
-   {
-    "tab": 1.11,
-    "neds": 1.09
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "threes",
-   2,
-   {
-    "tab": 1.5,
-    "neds": 1.58
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "threes",
-   3,
-   {
-    "tab": 2.43,
-    "neds": 2.6
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "threes",
-   1,
-   {
-    "tab": 1.13,
-    "neds": 1.09
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "threes",
-   2,
-   {
-    "tab": 1.65,
-    "neds": 1.58
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "threes",
-   3,
-   {
-    "tab": 2.75,
-    "neds": 2.6
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   13,
-   {
-    "tab": 1.87,
-    "neds": 1.91
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   13,
-   {
-    "tab": 1.85
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   17,
-   {
-    "neds": 1.83
-   }
-  ],
-  [
-   "bennett stirtz",
-   "points",
-   11,
-   {
-    "tab": 1.75,
-    "neds": 1.88
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   11,
-   {
-    "tab": 1.9,
-    "neds": 1.87
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   24,
+   6,
    {
     "neds": 1.95,
-    "tab": 1.93
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   14,
-   {
-    "neds": 1.82,
-    "tab": 1.85
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   33,
-   {
-    "tab": 1.9
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   14,
-   {
-    "neds": 2.05,
     "tab": 2.0
    }
   ],
   [
-   "nickeil alexander-walker",
-   "rebounds",
-   4,
-   {
-    "tab": 1.97,
-    "neds": 1.92
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   9,
-   {
-    "tab": 1.87,
-    "neds": 1.88
-   }
-  ],
-  [
-   "luguentz dort",
-   "rebounds",
-   4,
-   {
-    "tab": 1.88,
-    "neds": 1.92
-   }
-  ],
-  [
-   "kingston flemings",
-   "rebounds",
-   4,
-   {
-    "tab": 1.82,
-    "neds": 1.78
-   }
-  ],
-  [
-   "corey kispert",
-   "rebounds",
-   4,
-   {
-    "tab": 2.05,
-    "neds": 2.05
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
+   "luka doncic",
+   "assists",
    8,
    {
-    "tab": 1.94,
-    "neds": 1.92
+    "neds": 1.98,
+    "tab": 1.9
    }
   ],
   [
-   "jared mccain",
-   "rebounds",
-   4,
-   {
-    "tab": 2.23,
-    "neds": 2.15
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
+   "luka doncic",
    "points",
-   32,
+   35,
    {
-    "neds": 1.83,
+    "neds": 1.88,
     "tab": 1.85
    }
   ],
   [
-   "zuby ejiofor",
+   "austin reaves",
    "points",
-   8,
+   24,
    {
-    "tab": 1.94,
+    "neds": 1.87,
+    "tab": 1.87
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   9,
+   {
     "neds": 1.9
    }
   ],
   [
-   "aday mara",
-   "points",
-   13,
+   "austin reaves",
+   "threes",
+   3,
    {
-    "tab": 1.75,
-    "neds": 1.85
+    "neds": 1.92,
+    "tab": 1.75
    }
   ],
   [
-   "nikola topic",
+   "jake laravia",
    "points",
-   10,
+   7,
    {
-    "tab": 3.2
+    "neds": 1.82,
+    "tab": 1.75
    }
   ],
   [
-   "zuby ejiofor",
+   "sandro mamukelashvili",
    "points",
-   10,
+   7,
    {
-    "tab": 2.8,
-    "neds": 2.6
+    "neds": 1.78
    }
   ],
   [
-   "isaiah hartenstein",
+   "ziaire williams",
    "points",
-   15,
+   7,
    {
-    "tab": 4.0,
-    "neds": 4.25
+    "neds": 1.8,
+    "tab": 1.85
    }
   ],
   [
-   "nickeil alexander-walker",
-   "points",
-   15,
-   {
-    "tab": 1.14,
-    "neds": 1.1
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "points",
-   15,
-   {
-    "tab": 8.0,
-    "neds": 10.0
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   20,
-   {
-    "tab": 6.5,
-    "neds": 5.75
-   }
-  ],
-  [
-   "bennett stirtz",
-   "points",
-   20,
-   {
-    "tab": 9.0,
-    "neds": 12.0
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   20,
-   {
-    "tab": 9.0,
-    "neds": 11.5
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   20,
-   {
-    "tab": 4.25,
-    "neds": 4.25
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   20,
-   {
-    "tab": 5.25,
-    "neds": 4.75
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   20,
-   {
-    "tab": 6.0,
-    "neds": 6.2
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   20,
-   {
-    "tab": 9.0,
-    "neds": 8.5
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   25,
-   {
-    "tab": 5.25,
-    "neds": 5.6
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   25,
-   {
-    "neds": 14.0
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   25,
-   {
-    "tab": 8.5,
-    "neds": 8.0
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   30,
-   {
-    "tab": 9.0,
-    "neds": 17.0
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   30,
-   {
-    "neds": 31.0
-   }
-  ],
-  [
-   "aday mara",
-   "points",
+   "luka doncic",
+   "threes",
    5,
    {
-    "neds": 1.03
+    "neds": 1.98,
+    "tab": 1.82
    }
   ],
   [
-   "corey kispert",
-   "points",
+   "austin reaves",
+   "rebounds",
    5,
    {
-    "neds": 1.01
+    "neds": 2.15
    }
   ],
   [
-   "kingston flemings",
-   "points",
+   "jake laravia",
+   "rebounds",
    5,
    {
-    "neds": 1.02
+    "neds": 2.15
    }
   ],
   [
-   "luguentz dort",
-   "points",
-   5,
+   "quentin grimes",
+   "assists",
+   3,
    {
-    "tab": 1.04,
-    "neds": 1.04
+    "neds": 1.88,
+    "tab": 1.83
    }
   ],
   [
-   "zuby ejiofor",
-   "points",
-   5,
-   {
-    "tab": 1.38,
-    "neds": 1.28
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   45,
-   {
-    "tab": 9.0,
-    "neds": 8.0
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   50,
-   {
-    "neds": 19.0
-   }
-  ],
-  [
-   "nikola topic",
-   "points",
-   4,
-   {
-    "tab": 1.25
-   }
-  ],
-  [
-   "nikola topic",
-   "points",
-   6,
-   {
-    "tab": 1.62
-   }
-  ],
-  [
-   "nikola topic",
-   "points",
-   8,
-   {
-    "tab": 2.18
-   }
-  ],
-  [
-   "nikola topic",
+   "walker kessler",
    "points",
    12,
    {
-    "tab": 4.8
+    "neds": 1.92,
+    "tab": 1.85
    }
   ],
   [
-   "shai gilgeous-alexander",
-   "points",
-   22,
+   "luka doncic",
+   "rebounds",
+   7,
    {
-    "neds": 1.09,
-    "tab": 1.12
+    "neds": 1.82
    }
   ],
   [
-   "shai gilgeous-alexander",
-   "points",
-   24,
+   "austin reaves",
+   "assists",
+   6,
    {
-    "neds": 1.16,
-    "tab": 1.19
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   26,
-   {
-    "neds": 1.25,
-    "tab": 1.29
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   28,
-   {
-    "neds": 1.38,
-    "tab": 1.43
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   34,
-   {
+    "neds": 2.1,
     "tab": 2.15
    }
   ],
   [
-   "shai gilgeous-alexander",
-   "points",
-   36,
+   "kris dunn",
+   "assists",
+   3,
    {
-    "tab": 2.55
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   38,
-   {
-    "tab": 3.15
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   42,
-   {
-    "tab": 4.8
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   44,
-   {
-    "tab": 6.0
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   14,
-   {
-    "neds": 1.07,
-    "tab": 1.09
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   16,
-   {
-    "neds": 1.15,
-    "tab": 1.17
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   22,
-   {
-    "neds": 1.64,
-    "tab": 1.64
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   23,
-   {
-    "tab": 1.85,
-    "neds": 1.83
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   26,
-   {
-    "neds": 2.4,
-    "tab": 2.32
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   28,
-   {
-    "neds": 3.05,
-    "tab": 2.85
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   32,
-   {
-    "tab": 4.5
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   34,
-   {
-    "tab": 5.8
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   14,
-   {
-    "neds": 1.38,
-    "tab": 1.42
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   16,
-   {
-    "neds": 1.62,
-    "tab": 1.68
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   22,
-   {
-    "neds": 3.3,
-    "tab": 3.35
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   24,
-   {
-    "neds": 4.6,
-    "tab": 4.4
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   26,
-   {
-    "neds": 6.8,
-    "tab": 5.8
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   6,
-   {
-    "neds": 1.12,
-    "tab": 1.09
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   7,
-   {
-    "neds": 1.19
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   9,
-   {
-    "neds": 1.36
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   14,
-   {
-    "neds": 2.45,
-    "tab": 2.55
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   16,
-   {
-    "neds": 3.45,
-    "tab": 3.6
-   }
-  ],
-  [
-   "dyson daniels",
-   "points",
-   18,
-   {
-    "neds": 5.2,
-    "tab": 5.2
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   6,
-   {
-    "neds": 1.2,
-    "tab": 1.19
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   7,
-   {
-    "neds": 1.3
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   9,
-   {
-    "neds": 1.58
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   14,
-   {
-    "neds": 3.4,
-    "tab": 4.0
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   16,
-   {
-    "neds": 5.4,
-    "tab": 6.25
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   8,
-   {
-    "neds": 1.07,
-    "tab": 1.1
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   9,
-   {
-    "neds": 1.11
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   14,
-   {
-    "neds": 1.53,
-    "tab": 1.63
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   16,
-   {
-    "tab": 2.0,
     "neds": 1.9
    }
   ],
   [
-   "onyeka okongwu",
-   "points",
-   22,
+   "aaron gordon",
+   "assists",
+   3,
    {
-    "neds": 4.25,
-    "tab": 4.4
+    "neds": 1.7
    }
   ],
   [
-   "onyeka okongwu",
-   "points",
-   24,
+   "max strus",
+   "assists",
+   3,
    {
-    "neds": 6.4,
-    "tab": 5.8
+    "neds": 1.75
    }
   ],
   [
-   "kingston flemings",
-   "points",
-   7,
+   "christian braun",
+   "assists",
+   3,
    {
-    "neds": 1.09
+    "neds": 1.87
    }
   ],
   [
-   "kingston flemings",
+   "demar derozan",
    "points",
-   9,
+   10,
    {
-    "neds": 1.22
+    "neds": 1.9
    }
   ],
   [
-   "kingston flemings",
+   "kobe sanders",
    "points",
-   14,
+   10,
    {
-    "neds": 1.91,
-    "tab": 1.93
+    "neds": 1.91
    }
   ],
   [
-   "kingston flemings",
+   "aaron gordon",
    "points",
-   16,
+   13,
    {
-    "neds": 2.4,
-    "tab": 2.55
+    "neds": 1.92
    }
   ],
   [
-   "luguentz dort",
+   "cameron johnson",
    "points",
+   13,
+   {
+    "neds": 1.95
+   }
+  ],
+  [
+   "rui hachimura",
+   "points",
+   13,
+   {
+    "neds": 1.85
+   }
+  ],
+  [
+   "brook lopez",
+   "points",
+   12,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "christian braun",
+   "points",
+   12,
+   {
+    "neds": 1.9
+   }
+  ],
+  [
+   "max strus",
+   "points",
+   11,
+   {
+    "neds": 1.88
+   }
+  ],
+  [
+   "nikola jokic",
+   "rebounds",
+   11,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "jamal murray",
+   "assists",
    6,
    {
-    "neds": 1.08,
-    "tab": 1.1
+    "neds": 1.82
    }
   ],
   [
-   "luguentz dort",
-   "points",
-   7,
-   {
-    "neds": 1.14
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   9,
-   {
-    "neds": 1.28
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   14,
-   {
-    "neds": 2.1,
-    "tab": 2.25
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   16,
-   {
-    "neds": 2.85,
-    "tab": 3.0
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
+   "rui hachimura",
+   "rebounds",
    6,
    {
-    "neds": 1.16,
-    "tab": 1.15
+    "neds": 2.1
    }
   ],
   [
-   "kenrich williams",
-   "points",
-   7,
-   {
-    "neds": 1.24
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   9,
-   {
-    "neds": 1.46
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   14,
-   {
-    "neds": 2.85,
-    "tab": 2.9
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   16,
-   {
-    "neds": 4.2,
-    "tab": 4.0
-   }
-  ],
-  [
-   "kenrich williams",
-   "points",
-   18,
-   {
-    "neds": 6.75,
-    "tab": 5.8
-   }
-  ],
-  [
-   "bennett stirtz",
-   "points",
+   "aaron gordon",
+   "rebounds",
    6,
    {
-    "neds": 1.17,
-    "tab": 1.21
+    "neds": 1.98
    }
   ],
   [
-   "bennett stirtz",
+   "nikola jokic",
    "points",
-   7,
+   25,
    {
-    "neds": 1.24
+    "neds": 1.87
    }
   ],
   [
-   "bennett stirtz",
+   "jamal murray",
    "points",
-   9,
+   25,
    {
-    "neds": 1.48
+    "neds": 1.88
    }
   ],
   [
-   "bennett stirtz",
-   "points",
-   14,
-   {
-    "neds": 2.9,
-    "tab": 3.1
-   }
-  ],
-  [
-   "bennett stirtz",
-   "points",
-   16,
-   {
-    "neds": 4.25,
-    "tab": 4.3
-   }
-  ],
-  [
-   "bennett stirtz",
-   "points",
-   18,
-   {
-    "neds": 6.8,
-    "tab": 6.0
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   7,
-   {
-    "neds": 1.08
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   9,
-   {
-    "neds": 1.19
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   16,
-   {
-    "neds": 2.25,
-    "tab": 2.28
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   22,
-   {
-    "neds": 6.4,
-    "tab": 4.8
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   24,
-   {
-    "neds": 10.5,
-    "tab": 6.25
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "points",
+   "brandon ingram",
+   "assists",
    4,
    {
-    "tab": 1.22
+    "neds": 1.85
    }
   ],
   [
-   "zuby ejiofor",
-   "points",
-   6,
+   "keaton wagler",
+   "assists",
+   4,
    {
-    "neds": 1.42,
-    "tab": 1.5
+    "neds": 1.7
    }
   ],
   [
-   "zuby ejiofor",
+   "keaton wagler",
    "points",
-   7,
+   16,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "julian strawther",
+   "points",
+   8,
+   {
+    "neds": 1.9
+   }
+  ],
+  [
+   "derrick jones jr.",
+   "points",
+   8,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "baba miller",
+   "points",
+   8,
+   {
+    "neds": 1.9
+   }
+  ],
+  [
+   "cameron johnson",
+   "rebounds",
+   4,
+   {
+    "neds": 2.1
+   }
+  ],
+  [
+   "kobe sanders",
+   "rebounds",
+   4,
+   {
+    "neds": 2.15
+   }
+  ],
+  [
+   "derrick jones jr.",
+   "rebounds",
+   4,
+   {
+    "neds": 2.05
+   }
+  ],
+  [
+   "max strus",
+   "threes",
+   3,
+   {
+    "neds": 2.1
+   }
+  ],
+  [
+   "jamal murray",
+   "threes",
+   3,
+   {
+    "neds": 1.91
+   }
+  ],
+  [
+   "brandon ingram",
+   "points",
+   17,
+   {
+    "neds": 1.85
+   }
+  ],
+  [
+   "nikola jokic",
+   "assists",
+   10,
+   {
+    "neds": 1.94
+   }
+  ],
+  [
+   "brook lopez",
+   "threes",
+   2,
+   {
+    "neds": 1.95
+   }
+  ],
+  [
+   "kobe sanders",
+   "threes",
+   2,
+   {
+    "neds": 1.91
+   }
+  ],
+  [
+   "rui hachimura",
+   "threes",
+   2,
    {
     "neds": 1.6
    }
   ],
   [
-   "zuby ejiofor",
-   "points",
-   9,
-   {
-    "neds": 2.15
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "points",
-   12,
-   {
-    "neds": 4.1,
-    "tab": 3.8
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "points",
-   14,
-   {
-    "neds": 7.25,
-    "tab": 5.5
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   7,
-   {
-    "neds": 1.12
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   9,
-   {
-    "neds": 1.26
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   16,
-   {
-    "neds": 2.7,
-    "tab": 2.65
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "rebounds",
-   4,
-   {
-    "tab": 1.72,
-    "neds": 1.5
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "rebounds",
-   5,
-   {
-    "tab": 2.17,
-    "neds": 2.05
-   }
-  ],
-  [
-   "kenrich williams",
-   "rebounds",
-   4,
-   {
-    "tab": 1.38,
-    "neds": 1.35
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   4,
-   {
-    "neds": 1.02,
-    "tab": 1.06
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "rebounds",
-   4,
-   {
-    "tab": 1.67,
-    "neds": 1.5
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   6,
-   {
-    "tab": 1.18,
-    "neds": 1.15
-   }
-  ],
-  [
-   "kenrich williams",
-   "rebounds",
-   6,
-   {
-    "tab": 2.43,
-    "neds": 2.2
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "rebounds",
-   6,
-   {
-    "tab": 3.75,
-    "neds": 2.75
-   }
-  ],
-  [
-   "jared mccain",
-   "rebounds",
-   6,
-   {
-    "tab": 5.75,
-    "neds": 4.75
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   6,
-   {
-    "tab": 1.16,
-    "neds": 1.15
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   6,
-   {
-    "tab": 1.34,
-    "neds": 1.3
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "rebounds",
-   6,
-   {
-    "tab": 2.95,
-    "neds": 2.7
-   }
-  ],
-  [
-   "kingston flemings",
-   "rebounds",
-   6,
-   {
-    "tab": 4.1,
-    "neds": 3.45
-   }
-  ],
-  [
-   "corey kispert",
-   "rebounds",
-   6,
-   {
-    "tab": 4.5,
-    "neds": 4.4
-   }
-  ],
-  [
-   "luguentz dort",
-   "rebounds",
-   6,
-   {
-    "tab": 4.3,
-    "neds": 3.9
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "rebounds",
-   6,
-   {
-    "tab": 4.8,
-    "neds": 3.9
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   8,
-   {
-    "tab": 1.52,
-    "neds": 1.5
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   8,
-   {
-    "tab": 1.19,
-    "neds": 1.13
-   }
-  ],
-  [
-   "kenrich williams",
-   "rebounds",
-   8,
-   {
-    "tab": 5.1,
-    "neds": 4.4
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "rebounds",
-   8,
-   {
-    "tab": 6.0,
-    "neds": 6.0
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   8,
-   {
-    "tab": 1.48,
-    "neds": 1.5
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "rebounds",
-   8,
-   {
-    "tab": 5.75,
-    "neds": 5.8
-   }
-  ],
-  [
-   "kingston flemings",
-   "rebounds",
-   8,
-   {
-    "tab": 6.5,
-    "neds": 8.75
-   }
-  ],
-  [
-   "luguentz dort",
-   "rebounds",
-   8,
-   {
-    "tab": 6.5
-   }
-  ],
-  [
-   "kenrich williams",
-   "rebounds",
-   10,
-   {
-    "tab": 6.0,
-    "neds": 10.0
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   14,
-   {
-    "tab": 3.4,
-    "neds": 2.85
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   14,
-   {
-    "tab": 6.0,
-    "neds": 6.2
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   14,
-   {
-    "tab": 6.0,
-    "neds": 6.2
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   14,
-   {
-    "tab": 7.0,
-    "neds": 10.0
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   16,
-   {
-    "tab": 5.75,
-    "neds": 4.5
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   16,
-   {
-    "neds": 12.0
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   16,
-   {
-    "neds": 12.0
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   16,
-   {
-    "neds": 23.0
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "rebounds",
-   2,
-   {
-    "tab": 1.14,
-    "neds": 1.1
-   }
-  ],
-  [
-   "jared mccain",
-   "rebounds",
-   2,
-   {
-    "tab": 1.18,
-    "neds": 1.15
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   11,
-   {
-    "tab": 2.65
-   }
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   13,
-   {
-    "tab": 4.4
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   9,
-   {
-    "neds": 1.25,
-    "tab": 1.33
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   11,
-   {
-    "tab": 1.78
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   13,
-   {
-    "tab": 2.65
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   9,
-   {
-    "tab": 2.5,
-    "neds": 2.3
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   11,
-   {
-    "tab": 4.4
-   }
-  ],
-  [
-   "kingston flemings",
-   "rebounds",
-   2,
-   {
-    "tab": 1.11,
-    "neds": 1.07
-   }
-  ],
-  [
-   "kingston flemings",
-   "rebounds",
-   7,
-   {
-    "neds": 5.25,
-    "tab": 6.5
-   }
-  ],
-  [
-   "luguentz dort",
-   "rebounds",
-   2,
-   {
-    "tab": 1.11,
-    "neds": 1.1
-   }
-  ],
-  [
-   "corey kispert",
-   "rebounds",
-   2,
-   {
-    "tab": 1.19,
-    "neds": 1.13
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "rebounds",
-   2,
-   {
-    "tab": 1.14,
-    "neds": 1.03
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "rebounds",
-   3,
-   {
-    "neds": 1.2,
-    "tab": 1.35
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "rebounds",
-   7,
-   {
-    "neds": 3.9,
-    "tab": 4.1
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   9,
-   {
-    "neds": 1.88,
-    "tab": 1.72
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   11,
-   {
-    "tab": 2.65
-   }
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   13,
-   {
-    "tab": 4.5
-   }
-  ],
-  [
-   "jared mccain",
-   "threes",
-   1,
-   {
-    "neds": 1.02
-   }
-  ],
-  [
-   "corey kispert",
-   "threes",
-   1,
-   {
-    "tab": 1.1,
-    "neds": 1.02
-   }
-  ],
-  [
-   "luguentz dort",
-   "threes",
-   1,
-   {
-    "tab": 1.11,
-    "neds": 1.07
-   }
-  ],
-  [
-   "nickeil alexander-walker",
+   "cameron johnson",
    "threes",
    2,
    {
-    "tab": 1.13,
-    "neds": 1.11
+    "neds": 1.6
    }
   ],
   [
-   "bennett stirtz",
-   "threes",
-   4,
-   {
-    "tab": 4.5,
-    "neds": 4.6
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "threes",
-   4,
-   {
-    "tab": 5.2,
-    "neds": 4.8
-   }
-  ],
-  [
-   "kenrich williams",
-   "threes",
-   4,
-   {
-    "tab": 7.0,
-    "neds": 7.25
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "threes",
-   4,
-   {
-    "tab": 4.3,
-    "neds": 4.8
-   }
-  ],
-  [
-   "jared mccain",
-   "threes",
-   5,
-   {
-    "tab": 5.2,
-    "neds": 6.0
-   }
-  ],
-  [
-   "bennett stirtz",
-   "threes",
-   5,
-   {
-    "tab": 6.0,
-    "neds": 9.75
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "threes",
-   5,
-   {
-    "neds": 10.5
-   }
-  ],
-  [
-   "corey kispert",
-   "threes",
-   5,
-   {
-    "tab": 5.5,
-    "neds": 6.25
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "threes",
-   5,
-   {
-    "tab": 5.5,
-    "neds": 10.5
-   }
-  ],
-  [
-   "luguentz dort",
-   "threes",
-   5,
-   {
-    "tab": 5.5,
-    "neds": 9.25
-   }
-  ],
-  [
-   "jared mccain",
-   "threes",
-   6,
-   {
-    "neds": 12.0
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "threes",
-   6,
-   {
-    "neds": 5.2,
-    "tab": 4.9
-   }
-  ],
-  [
-   "corey kispert",
-   "threes",
-   6,
-   {
-    "neds": 13.0
-   }
-  ],
-  [
-   "luguentz dort",
-   "threes",
-   6,
-   {
-    "neds": 21.0
-   }
-  ],
-  [
-   "jared mccain",
-   "threes",
-   7,
-   {
-    "neds": 26.0
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "threes",
-   7,
-   {
-    "neds": 9.25
-   }
-  ],
-  [
-   "corey kispert",
-   "threes",
-   7,
-   {
-    "neds": 29.0
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "threes",
-   8,
-   {
-    "neds": 19.0
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   22,
-   {
-    "neds": 9.25,
-    "tab": 7.0
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   6,
-   {
-    "neds": 1.07
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   26,
-   {
-    "neds": 19.0
-   }
-  ],
-  [
-   "corey kispert",
-   "points",
-   6,
-   {
-    "neds": 1.04
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   18,
-   {
-    "neds": 9.25
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   28,
-   {
-    "neds": 11.0
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   8,
-   {
-    "neds": 1.03
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   9,
-   {
-    "neds": 1.06
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   22,
-   {
-    "neds": 7.25,
-    "tab": 6.75
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   6,
-   {
-    "neds": 1.05
-   }
-  ],
-  [
-   "luguentz dort",
-   "points",
-   22,
-   {
-    "neds": 10.0
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   12,
-   {
-    "neds": 1.01
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   26,
-   {
-    "neds": 10.0
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   6,
-   {
-    "neds": 1.01
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   7,
-   {
-    "neds": 1.03
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "points",
-   16,
-   {
-    "neds": 14.0
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "rebounds",
-   2,
-   {
-    "neds": 1.03,
-    "tab": 1.09
-   }
-  ],
-  [
-   "jalen wilson",
-   "points",
-   5,
-   {
-    "tab": 1.85
-   }
-  ],
-  [
-   "bennett stirtz",
-   "rebounds",
-   4,
-   {
-    "tab": 2.45
-   }
-  ],
-  [
-   "bennett stirtz",
-   "rebounds",
-   2,
-   {
-    "tab": 1.26
-   }
-  ],
-  [
-   "bennett stirtz",
-   "rebounds",
-   6,
-   {
-    "tab": 5.5
-   }
-  ],
-  [
-   "dyson daniels",
-   "threes",
-   1,
-   {
-    "tab": 1.95
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "threes",
-   1,
-   {
-    "tab": 1.58
-   }
-  ],
-  [
-   "zuby ejiofor",
+   "keaton wagler",
    "threes",
    2,
    {
-    "tab": 2.9
-   }
-  ],
-  [
-   "dyson daniels",
-   "threes",
-   2,
-   {
-    "tab": 4.0
-   }
-  ],
-  [
-   "jared mccain",
-   "points",
-   7,
-   {
-    "neds": 1.01
-   }
-  ],
-  [
-   "onyeka okongwu",
-   "points",
-   28,
-   {
-    "neds": 17.0
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   26,
-   {
-    "neds": 21.0
-   }
-  ],
-  [
-   "aday mara",
-   "points",
-   26,
-   {
-    "neds": 31.0
-   }
-  ],
-  [
-   "kingston flemings",
-   "points",
-   24,
-   {
-    "neds": 12.0
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   20,
-   {
-    "neds": 15.0
-   }
-  ],
-  [
-   "kenrich williams",
-   "rebounds",
-   9,
-   {
-    "neds": 6.5
-   }
-  ],
-  [
-   "zuby ejiofor",
-   "rebounds",
-   9,
-   {
-    "neds": 9.25
-   }
-  ],
-  [
-   "shai gilgeous-alexander",
-   "rebounds",
-   9,
-   {
-    "neds": 9.5
-   }
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   18,
-   {
-    "neds": 8.0
-   }
-  ],
-  [
-   "nickeil alexander-walker",
-   "rebounds",
-   7,
-   {
-    "neds": 6.25
-   }
-  ],
-  [
-   "luguentz dort",
-   "rebounds",
-   7,
-   {
-    "neds": 6.25,
-    "tab": 7.0
-   }
-  ],
-  [
-   "corey kispert",
-   "rebounds",
-   7,
-   {
-    "neds": 7.0,
-    "tab": 6.75
-   }
-  ],
-  [
-   "jared mccain",
-   "rebounds",
-   7,
-   {
-    "neds": 8.0
-   }
-  ],
-  [
-   "carter bryant",
-   "rebounds",
-   4,
-   {
-    "tab": 1.66,
-    "neds": 1.72
-   }
-  ],
-  [
-   "derik queen",
-   "rebounds",
-   7,
-   {
-    "neds": 1.83,
-    "tab": 1.79
-   }
-  ],
-  [
-   "devin vassell",
-   "rebounds",
-   4,
-   {
-    "tab": 1.85,
-    "neds": 1.7
-   }
-  ],
-  [
-   "dylan harper",
-   "rebounds",
-   5,
-   {
-    "tab": 1.82,
-    "neds": 1.88
-   }
-  ],
-  [
-   "jalen green",
-   "rebounds",
-   4,
-   {
-    "tab": 1.78,
-    "neds": 1.8
-   }
-  ],
-  [
-   "jeremiah fears",
-   "rebounds",
-   4,
-   {
-    "tab": 1.75,
-    "neds": 1.78
-   }
-  ],
-  [
-   "julian champagnie",
-   "rebounds",
-   6,
-   {
-    "tab": 1.91,
-    "neds": 2.02
-   }
-  ],
-  [
-   "michael porter jr.",
-   "rebounds",
-   7,
-   {
-    "tab": 2.25,
-    "neds": 2.02
-   }
-  ],
-  [
-   "saddiq bey",
-   "rebounds",
-   4,
-   {
-    "tab": 1.67,
-    "neds": 1.77
-   }
-  ],
-  [
-   "stephon castle",
-   "rebounds",
-   6,
-   {
-    "tab": 2.3,
-    "neds": 1.98
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   13,
-   {
-    "tab": 1.85,
-    "neds": 1.9
-   }
-  ],
-  [
-   "yves missi",
-   "rebounds",
-   6,
-   {
-    "tab": 1.74,
-    "neds": 1.8
-   }
-  ],
-  [
-   "zion williamson",
-   "rebounds",
-   6,
-   {
-    "tab": 1.88,
-    "neds": 1.95
-   }
-  ],
-  [
-   "carter bryant",
-   "rebounds",
-   2,
-   {
-    "tab": 1.1,
-    "neds": 1.06
-   }
-  ],
-  [
-   "carter bryant",
-   "rebounds",
-   6,
-   {
-    "tab": 3.25,
-    "neds": 3.25
-   }
-  ],
-  [
-   "carter bryant",
-   "rebounds",
-   8,
-   {
-    "neds": 7.75
-   }
-  ],
-  [
-   "derik queen",
-   "rebounds",
-   10,
-   {
-    "tab": 3.65,
-    "neds": 3.75
-   }
-  ],
-  [
-   "derik queen",
-   "rebounds",
-   12,
-   {
-    "tab": 6.5,
-    "neds": 7.25
-   }
-  ],
-  [
-   "derik queen",
-   "rebounds",
-   4,
-   {
-    "tab": 1.16,
-    "neds": 1.08
-   }
-  ],
-  [
-   "derik queen",
-   "rebounds",
-   6,
-   {
-    "tab": 1.5,
-    "neds": 1.44
-   }
-  ],
-  [
-   "derik queen",
-   "rebounds",
-   8,
-   {
-    "tab": 2.23,
-    "neds": 2.2
-   }
-  ],
-  [
-   "devin vassell",
-   "rebounds",
-   2,
-   {
-    "tab": 1.08,
-    "neds": 1.06
-   }
-  ],
-  [
-   "devin vassell",
-   "rebounds",
-   6,
-   {
-    "tab": 3.6,
-    "neds": 3.15
-   }
-  ],
-  [
-   "devin vassell",
-   "rebounds",
-   8,
-   {
-    "neds": 7.5
-   }
-  ],
-  [
-   "dylan harper",
-   "rebounds",
-   2,
-   {
-    "neds": 1.01
-   }
-  ],
-  [
-   "dylan harper",
-   "rebounds",
-   4,
-   {
-    "tab": 1.4,
-    "neds": 1.42
-   }
-  ],
-  [
-   "dylan harper",
-   "rebounds",
-   6,
-   {
-    "tab": 2.5,
-    "neds": 2.4
-   }
-  ],
-  [
-   "dylan harper",
-   "rebounds",
-   8,
-   {
-    "tab": 5.5,
-    "neds": 5.0
-   }
-  ],
-  [
-   "jalen green",
-   "rebounds",
-   2,
-   {
-    "tab": 1.1,
-    "neds": 1.08
-   }
-  ],
-  [
-   "jalen green",
-   "rebounds",
-   6,
-   {
-    "tab": 3.9,
-    "neds": 3.5
-   }
-  ],
-  [
-   "jalen green",
-   "rebounds",
-   8,
-   {
-    "neds": 8.75
-   }
-  ],
-  [
-   "jeremiah fears",
-   "rebounds",
-   2,
-   {
-    "tab": 1.08,
-    "neds": 1.07
-   }
-  ],
-  [
-   "jeremiah fears",
-   "rebounds",
-   6,
-   {
-    "tab": 3.35,
-    "neds": 3.45
-   }
-  ],
-  [
-   "jeremiah fears",
-   "rebounds",
-   8,
-   {
-    "tab": 6.5,
-    "neds": 8.5
-   }
-  ],
-  [
-   "julian champagnie",
-   "rebounds",
-   10,
-   {
-    "neds": 7.25
-   }
-  ],
-  [
-   "julian champagnie",
-   "rebounds",
-   4,
-   {
-    "tab": 1.23,
-    "neds": 1.25
-   }
-  ],
-  [
-   "julian champagnie",
-   "rebounds",
-   8,
-   {
-    "tab": 3.6,
-    "neds": 3.5
-   }
-  ],
-  [
-   "michael porter jr.",
-   "rebounds",
-   10,
-   {
-    "tab": 6.1,
-    "neds": 4.4
-   }
-  ],
-  [
-   "michael porter jr.",
-   "rebounds",
-   4,
-   {
-    "tab": 1.18,
-    "neds": 1.12
-   }
-  ],
-  [
-   "michael porter jr.",
-   "rebounds",
-   6,
-   {
-    "tab": 1.72,
-    "neds": 1.55
-   }
-  ],
-  [
-   "michael porter jr.",
-   "rebounds",
-   8,
-   {
-    "tab": 3.05,
-    "neds": 2.45
-   }
-  ],
-  [
-   "saddiq bey",
-   "rebounds",
-   2,
-   {
-    "tab": 1.1,
-    "neds": 1.07
-   }
-  ],
-  [
-   "saddiq bey",
-   "rebounds",
-   6,
-   {
-    "tab": 3.35,
-    "neds": 3.35
-   }
-  ],
-  [
-   "saddiq bey",
-   "rebounds",
-   8,
-   {
-    "neds": 8.25
-   }
-  ],
-  [
-   "stephon castle",
-   "rebounds",
-   10,
-   {
-    "tab": 8.5,
-    "neds": 6.8
-   }
-  ],
-  [
-   "stephon castle",
-   "rebounds",
-   4,
-   {
-    "tab": 1.3,
-    "neds": 1.24
-   }
-  ],
-  [
-   "stephon castle",
-   "rebounds",
-   8,
-   {
-    "tab": 3.75,
-    "neds": 3.35
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   10,
-   {
-    "tab": 1.24,
-    "neds": 1.22
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   12,
-   {
-    "tab": 1.57,
-    "neds": 1.57
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   14,
-   {
-    "tab": 2.2,
-    "neds": 2.15
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   16,
-   {
-    "tab": 3.3,
-    "neds": 3.25
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   8,
-   {
-    "tab": 1.08,
-    "neds": 1.03
-   }
-  ],
-  [
-   "yves missi",
-   "rebounds",
-   10,
-   {
-    "tab": 5.1,
-    "neds": 5.6
-   }
-  ],
-  [
-   "yves missi",
-   "rebounds",
-   12,
-   {
-    "neds": 12.5
-   }
-  ],
-  [
-   "yves missi",
-   "rebounds",
-   4,
-   {
-    "tab": 1.23,
-    "neds": 1.18
-   }
-  ],
-  [
-   "yves missi",
-   "rebounds",
-   8,
-   {
-    "tab": 2.85,
-    "neds": 2.9
-   }
-  ],
-  [
-   "zion williamson",
-   "rebounds",
-   10,
-   {
-    "tab": 5.25,
-    "neds": 6.75
-   }
-  ],
-  [
-   "zion williamson",
-   "rebounds",
-   4,
-   {
-    "tab": 1.22,
-    "neds": 1.24
-   }
-  ],
-  [
-   "zion williamson",
-   "rebounds",
-   8,
-   {
-    "tab": 3.6,
-    "neds": 3.3
-   }
-  ],
-  [
-   "devin vassell",
-   "rebounds",
-   5,
-   {
-    "neds": 2.2,
-    "tab": 2.3
-   }
-  ],
-  [
-   "jeremiah fears",
-   "rebounds",
-   5,
-   {
-    "neds": 2.35,
-    "tab": 2.25
-   }
-  ],
-  [
-   "yves missi",
-   "rebounds",
-   7,
-   {
-    "tab": 2.2,
-    "neds": 2.2
-   }
-  ],
-  [
-   "jeremiah fears",
-   "rebounds",
-   3,
-   {
-    "neds": 1.32,
-    "tab": 1.26
-   }
-  ],
-  [
-   "jeremiah fears",
-   "rebounds",
-   7,
-   {
-    "neds": 5.25,
-    "tab": 5.2
-   }
-  ],
-  [
-   "jalen green",
-   "rebounds",
-   3,
-   {
-    "neds": 1.32,
-    "tab": 1.34
-   }
-  ],
-  [
-   "jalen green",
-   "rebounds",
-   5,
-   {
-    "neds": 2.4,
-    "tab": 2.55
-   }
-  ],
-  [
-   "herb jones",
-   "rebounds",
-   3,
-   {
-    "tab": 2.23,
-    "neds": 2.0
-   }
-  ],
-  [
-   "herb jones",
-   "rebounds",
-   5,
-   {
-    "tab": 6.4
-   }
-  ],
-  [
-   "yves missi",
-   "rebounds",
-   5,
-   {
-    "neds": 1.4,
-    "tab": 1.42
-   }
-  ],
-  [
-   "michael porter jr.",
-   "rebounds",
-   5,
-   {
-    "neds": 1.3,
-    "tab": 1.38
-   }
-  ],
-  [
-   "derik queen",
-   "rebounds",
-   5,
-   {
-    "neds": 1.22,
-    "tab": 1.3
-   }
-  ],
-  [
-   "zion williamson",
-   "rebounds",
-   3,
-   {
-    "neds": 1.06,
-    "tab": 1.08
-   }
-  ],
-  [
-   "zion williamson",
-   "rebounds",
-   5,
-   {
-    "neds": 1.48,
-    "tab": 1.47
-   }
-  ],
-  [
-   "zion williamson",
-   "rebounds",
-   7,
-   {
-    "neds": 2.45,
-    "tab": 2.55
-   }
-  ],
-  [
-   "carter bryant",
-   "rebounds",
-   3,
-   {
-    "neds": 1.28,
-    "tab": 1.3
-   }
-  ],
-  [
-   "carter bryant",
-   "rebounds",
-   5,
-   {
-    "tab": 2.4,
-    "neds": 2.25
-   }
-  ],
-  [
-   "stephon castle",
-   "rebounds",
-   3,
-   {
-    "neds": 1.06
-   }
-  ],
-  [
-   "stephon castle",
-   "rebounds",
-   5,
-   {
-    "neds": 1.48,
-    "tab": 1.42
-   }
-  ],
-  [
-   "stephon castle",
-   "rebounds",
-   7,
-   {
-    "neds": 2.45,
-    "tab": 2.43
-   }
-  ],
-  [
-   "julian champagnie",
-   "rebounds",
-   3,
-   {
-    "neds": 1.07,
-    "tab": 1.07
-   }
-  ],
-  [
-   "julian champagnie",
-   "rebounds",
-   5,
-   {
-    "neds": 1.52,
-    "tab": 1.48
-   }
-  ],
-  [
-   "julian champagnie",
-   "rebounds",
-   7,
-   {
-    "neds": 2.55,
-    "tab": 2.55
-   }
-  ],
-  [
-   "dylan harper",
-   "rebounds",
-   3,
-   {
-    "neds": 1.16,
-    "tab": 1.15
-   }
-  ],
-  [
-   "dylan harper",
-   "rebounds",
-   7,
-   {
-    "neds": 3.4,
-    "tab": 3.65
-   }
-  ],
-  [
-   "devin vassell",
-   "rebounds",
-   3,
-   {
-    "neds": 1.26,
-    "tab": 1.27
-   }
-  ],
-  [
-   "devin vassell",
-   "rebounds",
-   7,
-   {
-    "neds": 4.75,
-    "tab": 5.4
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   15,
-   {
-    "tab": 2.7
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   18,
-   {
-    "neds": 5.25,
-    "tab": 5.3
-   }
-  ],
-  [
-   "luke kornet",
-   "rebounds",
-   4,
-   {
-    "tab": 1.58
-   }
-  ],
-  [
-   "herb jones",
-   "rebounds",
-   4,
-   {
-    "tab": 3.7,
-    "neds": 2.95
-   }
-  ],
-  [
-   "luke kornet",
-   "rebounds",
-   6,
-   {
-    "tab": 2.6
-   }
-  ],
-  [
-   "luke kornet",
-   "rebounds",
-   8,
-   {
-    "tab": 4.5
-   }
-  ],
-  [
-   "dylan harper",
-   "rebounds",
-   10,
-   {
-    "neds": 12.0
-   }
-  ],
-  [
-   "michael porter jr.",
-   "rebounds",
-   12,
-   {
-    "neds": 9.0
-   }
-  ],
-  [
-   "derik queen",
-   "rebounds",
-   14,
-   {
-    "neds": 16.0
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   9,
-   {
-    "neds": 1.11,
-    "tab": 1.14
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   11,
-   {
-    "tab": 1.38
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   17,
-   {
-    "tab": 4.1
-   }
-  ],
-  [
-   "michael porter jr.",
-   "rebounds",
-   9,
-   {
-    "neds": 3.25,
-    "tab": 4.3
-   }
-  ],
-  [
-   "zion williamson",
-   "rebounds",
-   9,
-   {
-    "neds": 4.6,
-    "tab": 5.2
-   }
-  ],
-  [
-   "stephon castle",
-   "rebounds",
-   9,
-   {
-    "neds": 4.75,
-    "tab": 4.9
-   }
-  ],
-  [
-   "jalen green",
-   "rebounds",
-   7,
-   {
-    "neds": 5.4,
-    "tab": 6.25
-   }
-  ],
-  [
-   "julian champagnie",
-   "rebounds",
-   9,
-   {
-    "neds": 5.0,
-    "tab": 5.2
-   }
-  ],
-  [
-   "derik queen",
-   "rebounds",
-   9,
-   {
-    "neds": 2.85,
-    "tab": 2.85
-   }
-  ],
-  [
-   "derik queen",
-   "rebounds",
-   11,
-   {
-    "tab": 4.9
-   }
-  ],
-  [
-   "luke kornet",
-   "rebounds",
-   5,
-   {
-    "tab": 2.1
-   }
-  ],
-  [
-   "saddiq bey",
-   "rebounds",
-   5,
-   {
-    "tab": 2.3,
-    "neds": 2.3
-   }
-  ],
-  [
-   "luke kornet",
-   "rebounds",
-   2,
-   {
-    "tab": 1.06
-   }
-  ],
-  [
-   "herb jones",
-   "rebounds",
-   2,
-   {
-    "tab": 1.44,
-    "neds": 1.33
-   }
-  ],
-  [
-   "harrison barnes",
-   "rebounds",
-   2,
-   {
-    "neds": 1.28
-   }
-  ],
-  [
-   "carter bryant",
-   "rebounds",
-   7,
-   {
-    "neds": 4.8,
-    "tab": 4.8
-   }
-  ],
-  [
-   "saddiq bey",
-   "rebounds",
-   7,
-   {
-    "neds": 5.2,
-    "tab": 5.1
-   }
-  ],
-  [
-   "harrison barnes",
-   "rebounds",
-   5,
-   {
-    "neds": 4.5
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   20,
-   {
-    "neds": 9.5
-   }
-  ],
-  [
-   "yves missi",
-   "rebounds",
-   9,
-   {
-    "neds": 4.0,
-    "tab": 3.8
-   }
-  ],
-  [
-   "dylan harper",
-   "rebounds",
-   9,
-   {
-    "neds": 7.5
-   }
-  ],
-  [
-   "harrison barnes",
-   "rebounds",
-   4,
-   {
-    "neds": 2.7
-   }
-  ],
-  [
-   "michael porter jr.",
-   "rebounds",
-   3,
-   {
-    "neds": 1.01
-   }
-  ],
-  [
-   "yves missi",
-   "rebounds",
-   3,
-   {
-    "neds": 1.04,
-    "tab": 1.1
-   }
-  ],
-  [
-   "saddiq bey",
-   "rebounds",
-   3,
-   {
-    "neds": 1.3,
-    "tab": 1.3
-   }
-  ],
-  [
-   "harrison barnes",
-   "rebounds",
-   3,
-   {
-    "neds": 1.78
-   }
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   19,
-   {
-    "tab": 6.75
-   }
-  ],
-  [
-   "daniss jenkins",
-   "assists",
-   5,
-   {
-    "tab": 1.83,
-    "neds": 1.78
-   }
-  ],
-  [
-   "ausar thompson",
-   "assists",
-   6,
-   {
-    "tab": 1.87,
-    "neds": 1.96
-   }
-  ],
-  [
-   "duncan robinson",
-   "assists",
-   3,
-   {
-    "tab": 2.4,
-    "neds": 2.1
-   }
-  ],
-  [
-   "isaiah joe",
-   "assists",
-   3,
-   {
-    "tab": 1.53,
-    "neds": 1.75
-   }
-  ],
-  [
-   "jayson tatum",
-   "assists",
-   6,
-   {
-    "tab": 1.55,
-    "neds": 1.55
-   }
-  ],
-  [
-   "derrick white",
-   "assists",
-   5,
-   {
-    "tab": 1.66,
     "neds": 1.73
    }
   ],
   [
-   "paul george",
-   "assists",
-   4,
-   {
-    "tab": 1.8,
-    "neds": 1.9
-   }
-  ],
-  [
-   "payton pritchard",
-   "assists",
-   4,
-   {
-    "tab": 1.71,
-    "neds": 1.75
-   }
-  ],
-  [
-   "duncan robinson",
-   "assists",
-   2,
-   {
-    "tab": 1.48,
-    "neds": 1.42
-   }
-  ],
-  [
-   "isaiah joe",
-   "assists",
-   2,
-   {
-    "tab": 1.17,
-    "neds": 1.24
-   }
-  ],
-  [
-   "paul george",
-   "assists",
-   2,
-   {
-    "tab": 1.14,
-    "neds": 1.1
-   }
-  ],
-  [
-   "payton pritchard",
-   "assists",
-   2,
-   {
-    "tab": 1.08,
-    "neds": 1.07
-   }
-  ],
-  [
-   "ausar thompson",
-   "assists",
-   4,
-   {
-    "tab": 1.26,
-    "neds": 1.22
-   }
-  ],
-  [
-   "daniss jenkins",
-   "assists",
-   4,
-   {
-    "tab": 1.4,
-    "neds": 1.35
-   }
-  ],
-  [
-   "isaiah joe",
-   "assists",
-   4,
-   {
-    "tab": 2.28,
-    "neds": 2.45
-   }
-  ],
-  [
-   "duncan robinson",
-   "assists",
-   4,
-   {
-    "tab": 4.4,
-    "neds": 3.4
-   }
-  ],
-  [
-   "derrick white",
-   "assists",
-   4,
-   {
-    "tab": 1.36,
-    "neds": 1.33
-   }
-  ],
-  [
-   "jayson tatum",
-   "assists",
-   4,
-   {
-    "tab": 1.11,
-    "neds": 1.11
-   }
-  ],
-  [
-   "daniss jenkins",
-   "assists",
-   6,
-   {
-    "tab": 2.6,
-    "neds": 2.25
-   }
-  ],
-  [
-   "isaiah joe",
-   "assists",
-   6,
-   {
-    "tab": 6.25,
-    "neds": 6.6
-   }
-  ],
-  [
-   "duncan robinson",
-   "assists",
-   6,
-   {
-    "neds": 11.5
-   }
-  ],
-  [
-   "derrick white",
-   "assists",
-   6,
-   {
-    "tab": 2.23,
-    "neds": 2.2
-   }
-  ],
-  [
-   "payton pritchard",
-   "assists",
-   6,
-   {
-    "tab": 3.75,
-    "neds": 3.35
-   }
-  ],
-  [
-   "paul george",
-   "assists",
-   6,
-   {
-    "tab": 4.2,
-    "neds": 3.8
-   }
-  ],
-  [
-   "ausar thompson",
-   "assists",
-   8,
-   {
-    "tab": 3.7,
-    "neds": 3.4
-   }
-  ],
-  [
-   "daniss jenkins",
-   "assists",
-   8,
-   {
-    "tab": 5.8,
-    "neds": 4.5
-   }
-  ],
-  [
-   "jayson tatum",
-   "assists",
-   8,
-   {
-    "tab": 2.8,
-    "neds": 2.5
-   }
-  ],
-  [
-   "derrick white",
-   "assists",
-   8,
-   {
-    "tab": 4.9,
-    "neds": 4.25
-   }
-  ],
-  [
-   "payton pritchard",
-   "assists",
-   8,
-   {
-    "tab": 7.0,
-    "neds": 8.25
-   }
-  ],
-  [
-   "paul george",
-   "assists",
-   8,
-   {
-    "neds": 10.0
-   }
-  ],
-  [
-   "ausar thompson",
-   "assists",
-   10,
-   {
-    "tab": 5.25,
-    "neds": 7.25
-   }
-  ],
-  [
-   "daniss jenkins",
-   "assists",
-   10,
-   {
-    "tab": 8.5,
-    "neds": 10.5
-   }
-  ],
-  [
-   "jayson tatum",
-   "assists",
-   10,
-   {
-    "tab": 6.0,
-    "neds": 4.75
-   }
-  ],
-  [
-   "derrick white",
-   "assists",
-   10,
-   {
-    "neds": 10.0
-   }
-  ],
-  [
-   "ausar thompson",
-   "assists",
-   12,
-   {
-    "neds": 17.0
-   }
-  ],
-  [
-   "jayson tatum",
-   "assists",
-   12,
-   {
-    "neds": 10.0
-   }
-  ],
-  [
-   "daniss jenkins",
-   "assists",
-   3,
-   {
-    "tab": 1.15,
-    "neds": 1.13
-   }
-  ],
-  [
-   "daniss jenkins",
-   "assists",
-   7,
-   {
-    "tab": 3.85,
-    "neds": 3.15
-   }
-  ],
-  [
-   "ausar thompson",
-   "assists",
-   3,
-   {
-    "neds": 1.06
-   }
-  ],
-  [
-   "ausar thompson",
-   "assists",
+   "baba miller",
+   "rebounds",
    5,
    {
-    "tab": 1.44,
-    "neds": 1.48
+    "neds": 1.83
    }
   ],
   [
-   "ausar thompson",
-   "assists",
-   7,
+   "brook lopez",
+   "rebounds",
+   5,
    {
-    "tab": 2.55,
-    "neds": 2.45
+    "neds": 1.8
    }
   ],
   [
-   "ausar thompson",
+   "jamal murray",
+   "rebounds",
+   5,
+   {
+    "neds": 2.1
+   }
+  ],
+  [
+   "brandon ingram",
+   "rebounds",
+   5,
+   {
+    "neds": 1.88
+   }
+  ],
+  [
+   "christian braun",
+   "rebounds",
+   5,
+   {
+    "neds": 1.91
+   }
+  ],
+  [
+   "max strus",
+   "rebounds",
+   5,
+   {
+    "neds": 1.77
+   }
+  ],
+  [
+   "keaton wagler",
+   "rebounds",
+   5,
+   {
+    "neds": 1.8
+   }
+  ],
+  [
+   "walker kessler",
+   "assists",
+   2,
+   {
+    "tab": 1.62,
+    "neds": 1.55
+   }
+  ],
+  [
+   "jake laravia",
+   "assists",
+   2,
+   {
+    "tab": 1.9,
+    "neds": 1.78
+   }
+  ],
+  [
+   "andrew nembhard",
    "assists",
    9,
    {
-    "tab": 5.5,
-    "neds": 4.8
+    "tab": 2.0
    }
   ],
   [
-   "isaiah joe",
-   "assists",
-   5,
-   {
-    "tab": 3.7,
-    "neds": 3.9
-   }
-  ],
-  [
-   "jayson tatum",
-   "assists",
-   5,
-   {
-    "tab": 1.27,
-    "neds": 1.28
-   }
-  ],
-  [
-   "jayson tatum",
-   "assists",
-   7,
-   {
-    "tab": 2.02,
-    "neds": 2.05
-   }
-  ],
-  [
-   "jayson tatum",
-   "assists",
-   9,
-   {
-    "tab": 4.0,
-    "neds": 3.4
-   }
-  ],
-  [
-   "derrick white",
+   "aaron nesmith",
    "assists",
    3,
    {
-    "tab": 1.12,
-    "neds": 1.11
+    "tab": 2.08
    }
   ],
   [
-   "derrick white",
+   "pascal siakam",
    "assists",
-   7,
+   4,
    {
-    "tab": 3.25,
-    "neds": 3.0
+    "tab": 2.0
    }
   ],
   [
-   "paul george",
+   "ivica zubac",
    "assists",
    3,
    {
-    "tab": 1.33,
-    "neds": 1.36
+    "tab": 2.35
    }
   ],
   [
-   "paul george",
-   "assists",
-   5,
-   {
-    "tab": 2.63,
-    "neds": 2.55
-   }
-  ],
-  [
-   "payton pritchard",
-   "assists",
-   3,
-   {
-    "tab": 1.3,
-    "neds": 1.3
-   }
-  ],
-  [
-   "payton pritchard",
-   "assists",
-   5,
-   {
-    "tab": 2.45,
-    "neds": 2.3
-   }
-  ],
-  [
-   "payton pritchard",
-   "assists",
-   7,
-   {
-    "tab": 6.0,
-    "neds": 5.0
-   }
-  ],
-  [
-   "duncan robinson",
-   "assists",
-   5,
-   {
-    "neds": 6.0
-   }
-  ],
-  [
-   "kevin huerter",
+   "collin sexton",
    "assists",
    2,
    {
-    "tab": 1.16
+    "tab": 1.5,
+    "neds": 1.58
    }
   ],
   [
-   "baylor scheierman",
+   "kelly oubre jr.",
    "assists",
    2,
    {
@@ -4637,574 +552,2936 @@
    }
   ],
   [
-   "john collins",
+   "obi toppin",
    "assists",
    2,
    {
-    "tab": 2.15
+    "tab": 1.78
    }
   ],
   [
-   "mitchell robinson",
+   "aaron nesmith",
    "assists",
    2,
    {
-    "tab": 2.8
+    "tab": 1.38
    }
   ],
   [
-   "jordan walsh",
+   "ivica zubac",
    "assists",
    2,
    {
-    "tab": 4.0
+    "tab": 1.5
    }
   ],
   [
-   "kevin huerter",
+   "pascal siakam",
+   "assists",
+   2,
+   {
+    "tab": 1.13
+   }
+  ],
+  [
+   "quentin grimes",
+   "assists",
+   2,
+   {
+    "tab": 1.3,
+    "neds": 1.28
+   }
+  ],
+  [
+   "aaron nesmith",
    "assists",
    4,
+   {
+    "tab": 3.6
+   }
+  ],
+  [
+   "ivica zubac",
+   "assists",
+   4,
+   {
+    "tab": 4.2
+   }
+  ],
+  [
+   "obi toppin",
+   "assists",
+   4,
+   {
+    "tab": 6.25
+   }
+  ],
+  [
+   "austin reaves",
+   "assists",
+   4,
+   {
+    "tab": 1.33,
+    "neds": 1.26
+   }
+  ],
+  [
+   "luka doncic",
+   "assists",
+   4,
+   {
+    "tab": 1.02,
+    "neds": 1.02
+   }
+  ],
+  [
+   "quentin grimes",
+   "assists",
+   4,
+   {
+    "tab": 2.95,
+    "neds": 2.75
+   }
+  ],
+  [
+   "collin sexton",
+   "assists",
+   4,
+   {
+    "tab": 3.2,
+    "neds": 4.5
+   }
+  ],
+  [
+   "walker kessler",
+   "assists",
+   4,
+   {
+    "tab": 4.9,
+    "neds": 4.25
+   }
+  ],
+  [
+   "jake laravia",
+   "assists",
+   4,
+   {
+    "tab": 6.5,
+    "neds": 6.0
+   }
+  ],
+  [
+   "andrew nembhard",
+   "assists",
+   6,
+   {
+    "tab": 1.17
+   }
+  ],
+  [
+   "pascal siakam",
+   "assists",
+   6,
+   {
+    "tab": 5.2
+   }
+  ],
+  [
+   "luka doncic",
+   "assists",
+   6,
+   {
+    "tab": 1.33,
+    "neds": 1.3
+   }
+  ],
+  [
+   "quentin grimes",
+   "assists",
+   6,
+   {
+    "neds": 8.0
+   }
+  ],
+  [
+   "andrew nembhard",
+   "assists",
+   8,
+   {
+    "tab": 1.6
+   }
+  ],
+  [
+   "austin reaves",
+   "assists",
+   8,
+   {
+    "tab": 4.5,
+    "neds": 3.7
+   }
+  ],
+  [
+   "andrew nembhard",
+   "assists",
+   10,
+   {
+    "tab": 2.6
+   }
+  ],
+  [
+   "luka doncic",
+   "assists",
+   10,
+   {
+    "tab": 3.55,
+    "neds": 3.15
+   }
+  ],
+  [
+   "austin reaves",
+   "assists",
+   10,
+   {
+    "neds": 8.25
+   }
+  ],
+  [
+   "andrew nembhard",
+   "assists",
+   12,
+   {
+    "tab": 4.8
+   }
+  ],
+  [
+   "luka doncic",
+   "assists",
+   12,
+   {
+    "tab": 6.5,
+    "neds": 6.0
+   }
+  ],
+  [
+   "luka doncic",
+   "assists",
+   14,
+   {
+    "neds": 13.0
+   }
+  ],
+  [
+   "luka doncic",
+   "assists",
+   5,
+   {
+    "neds": 1.13,
+    "tab": 1.12
+   }
+  ],
+  [
+   "luka doncic",
+   "assists",
+   7,
+   {
+    "neds": 1.53,
+    "tab": 1.5
+   }
+  ],
+  [
+   "luka doncic",
+   "assists",
+   9,
+   {
+    "neds": 2.4,
+    "tab": 2.55
+   }
+  ],
+  [
+   "luka doncic",
+   "assists",
+   11,
+   {
+    "tab": 5.1
+   }
+  ],
+  [
+   "austin reaves",
+   "assists",
+   3,
+   {
+    "neds": 1.08,
+    "tab": 1.07
+   }
+  ],
+  [
+   "austin reaves",
+   "assists",
+   5,
+   {
+    "neds": 1.55,
+    "tab": 1.55
+   }
+  ],
+  [
+   "austin reaves",
+   "assists",
+   7,
+   {
+    "neds": 2.65,
+    "tab": 3.0
+   }
+  ],
+  [
+   "walker kessler",
+   "assists",
+   3,
+   {
+    "neds": 2.45,
+    "tab": 2.63
+   }
+  ],
+  [
+   "jake laravia",
+   "assists",
+   3,
+   {
+    "neds": 3.1,
+    "tab": 3.35
+   }
+  ],
+  [
+   "quentin grimes",
+   "assists",
+   5,
+   {
+    "neds": 4.5,
+    "tab": 5.1
+   }
+  ],
+  [
+   "andrew nembhard",
+   "assists",
+   7,
+   {
+    "tab": 1.34
+   }
+  ],
+  [
+   "andrew nembhard",
+   "assists",
+   11,
+   {
+    "tab": 3.5
+   }
+  ],
+  [
+   "andrew nembhard",
+   "assists",
+   13,
+   {
+    "tab": 6.75
+   }
+  ],
+  [
+   "aaron nesmith",
+   "assists",
+   5,
+   {
+    "tab": 6.5
+   }
+  ],
+  [
+   "pascal siakam",
+   "assists",
+   3,
+   {
+    "tab": 1.42
+   }
+  ],
+  [
+   "pascal siakam",
+   "assists",
+   5,
+   {
+    "tab": 3.15
+   }
+  ],
+  [
+   "collin sexton",
+   "assists",
+   3,
+   {
+    "neds": 2.5
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   34,
+   {
+    "tab": 1.73
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   11,
+   {
+    "tab": 1.85
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   11,
+   {
+    "tab": 1.85,
+    "neds": 1.88
+   }
+  ],
+  [
+   "andrew nembhard",
+   "points",
+   14,
+   {
+    "tab": 1.8
+   }
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   15,
    {
     "tab": 1.95
    }
   ],
   [
-   "baylor scheierman",
-   "assists",
-   4,
+   "pascal siakam",
+   "points",
+   22,
    {
-    "tab": 5.0
+    "tab": 1.9
    }
   ],
   [
-   "kevin huerter",
-   "assists",
-   6,
+   "ivica zubac",
+   "points",
+   14,
+   {
+    "tab": 1.89
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "points",
+   14,
+   {
+    "tab": 1.9
+   }
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   10,
+   {
+    "tab": 1.25
+   }
+  ],
+  [
+   "andrew nembhard",
+   "points",
+   10,
+   {
+    "tab": 1.26
+   }
+  ],
+  [
+   "ivica zubac",
+   "points",
+   10,
+   {
+    "tab": 1.3
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "points",
+   10,
+   {
+    "tab": 1.29
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   10,
+   {
+    "tab": 1.57
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   10,
+   {
+    "tab": 1.62,
+    "neds": 1.62
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   10,
+   {
+    "tab": 1.65,
+    "neds": 1.5
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   10,
+   {
+    "tab": 1.95,
+    "neds": 2.15
+   }
+  ],
+  [
+   "jake laravia",
+   "points",
+   10,
+   {
+    "tab": 3.4,
+    "neds": 3.15
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "points",
+   10,
+   {
+    "tab": 3.0,
+    "neds": 3.05
+   }
+  ],
+  [
+   "matisse thybulle",
+   "points",
+   10,
+   {
+    "tab": 4.2
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   15,
+   {
+    "tab": 1.17
+   }
+  ],
+  [
+   "andrew nembhard",
+   "points",
+   15,
+   {
+    "tab": 2.0
+   }
+  ],
+  [
+   "ivica zubac",
+   "points",
+   15,
+   {
+    "tab": 2.2
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "points",
+   15,
+   {
+    "tab": 2.0
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   15,
+   {
+    "tab": 2.6
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   15,
+   {
+    "tab": 1.06,
+    "neds": 1.08
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   15,
+   {
+    "tab": 3.3,
+    "neds": 3.45
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   15,
+   {
+    "tab": 4.0,
+    "neds": 2.9
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   15,
+   {
+    "tab": 3.75,
+    "neds": 6.4
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "points",
+   15,
+   {
+    "tab": 9.0
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   20,
+   {
+    "tab": 1.6
+   }
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   20,
+   {
+    "tab": 3.75
+   }
+  ],
+  [
+   "andrew nembhard",
+   "points",
+   20,
    {
     "tab": 4.0
    }
   ],
   [
-   "paul george",
-   "assists",
+   "kelly oubre jr.",
+   "points",
+   20,
+   {
+    "tab": 4.4
+   }
+  ],
+  [
+   "ivica zubac",
+   "points",
+   20,
+   {
+    "tab": 4.7
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   20,
+   {
+    "tab": 6.75
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   20,
+   {
+    "tab": 1.38,
+    "neds": 1.35
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   20,
+   {
+    "neds": 12.0
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   20,
+   {
+    "neds": 8.5
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   25,
+   {
+    "tab": 2.5
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   25,
+   {
+    "tab": 1.1,
+    "neds": 1.11
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   25,
+   {
+    "tab": 1.9,
+    "neds": 1.98
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   30,
+   {
+    "tab": 4.8
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   30,
+   {
+    "tab": 1.38,
+    "neds": 1.36
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   30,
+   {
+    "tab": 3.6,
+    "neds": 3.5
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   35,
+   {
+    "tab": 8.0,
+    "neds": 8.0
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   40,
+   {
+    "tab": 2.9,
+    "neds": 2.85
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   40,
+   {
+    "neds": 23.0
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   5,
+   {
+    "tab": 1.03
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   5,
+   {
+    "tab": 1.16,
+    "neds": 1.2
+   }
+  ],
+  [
+   "jake laravia",
+   "points",
+   5,
+   {
+    "tab": 1.42,
+    "neds": 1.36
+   }
+  ],
+  [
+   "matisse thybulle",
+   "points",
+   5,
+   {
+    "tab": 1.65,
+    "neds": 1.6
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   5,
+   {
+    "tab": 1.05,
+    "neds": 1.1
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "points",
+   5,
+   {
+    "tab": 1.4,
+    "neds": 1.35
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   5,
+   {
+    "tab": 1.07,
+    "neds": 1.07
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   45,
+   {
+    "tab": 5.25,
+    "neds": 5.0
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   50,
+   {
+    "neds": 11.0
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   24,
+   {
+    "neds": 1.08,
+    "tab": 1.12
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   26,
+   {
+    "neds": 1.15,
+    "tab": 1.18
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   28,
+   {
+    "neds": 1.24,
+    "tab": 1.27
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   32,
+   {
+    "tab": 1.54
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   36,
+   {
+    "tab": 2.0
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   38,
+   {
+    "tab": 2.33
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   42,
+   {
+    "tab": 3.35
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   44,
+   {
+    "tab": 4.0
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   46,
+   {
+    "tab": 4.9
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   16,
+   {
+    "neds": 1.11,
+    "tab": 1.14
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   18,
+   {
+    "neds": 1.22,
+    "tab": 1.24
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   22,
+   {
+    "neds": 1.55,
+    "tab": 1.57
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   26,
+   {
+    "neds": 2.2,
+    "tab": 2.23
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   28,
+   {
+    "neds": 2.75,
+    "tab": 2.75
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   32,
+   {
+    "tab": 4.4
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   34,
+   {
+    "tab": 5.5
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   6,
+   {
+    "neds": 1.12,
+    "tab": 1.08
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
    7,
    {
-    "tab": 6.75,
+    "neds": 1.19
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   8,
+   {
+    "neds": 1.28,
+    "tab": 1.22
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   9,
+   {
+    "neds": 1.36
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   14,
+   {
+    "neds": 2.45,
+    "tab": 2.5
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   16,
+   {
+    "neds": 3.45,
+    "tab": 3.5
+   }
+  ],
+  [
+   "walker kessler",
+   "points",
+   18,
+   {
+    "neds": 5.2,
+    "tab": 5.1
+   }
+  ],
+  [
+   "jake laravia",
+   "points",
+   4,
+   {
+    "tab": 1.24
+   }
+  ],
+  [
+   "jake laravia",
+   "points",
+   6,
+   {
+    "neds": 1.53,
+    "tab": 1.57
+   }
+  ],
+  [
+   "jake laravia",
+   "points",
+   8,
+   {
+    "neds": 2.1,
+    "tab": 2.18
+   }
+  ],
+  [
+   "jake laravia",
+   "points",
+   9,
+   {
+    "neds": 2.5
+   }
+  ],
+  [
+   "jake laravia",
+   "points",
+   12,
+   {
+    "neds": 5.4,
+    "tab": 5.0
+   }
+  ],
+  [
+   "matisse thybulle",
+   "points",
+   4,
+   {
+    "tab": 1.41
+   }
+  ],
+  [
+   "matisse thybulle",
+   "points",
+   7,
+   {
+    "neds": 2.35
+   }
+  ],
+  [
+   "matisse thybulle",
+   "points",
+   8,
+   {
+    "neds": 2.95,
+    "tab": 2.55
+   }
+  ],
+  [
+   "matisse thybulle",
+   "points",
+   9,
+   {
+    "neds": 3.9
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   6,
+   {
+    "neds": 1.16,
+    "tab": 1.15
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   7,
+   {
+    "neds": 1.24
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   8,
+   {
+    "neds": 1.35,
+    "tab": 1.32
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   9,
+   {
+    "neds": 1.46
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   12,
+   {
+    "neds": 2.1,
+    "tab": 2.08
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   14,
+   {
+    "neds": 2.85,
+    "tab": 2.75
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   16,
+   {
+    "neds": 4.2,
+    "tab": 3.8
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   18,
+   {
+    "neds": 6.8,
+    "tab": 5.4
+   }
+  ],
+  [
+   "andrew nembhard",
+   "points",
+   8,
+   {
+    "tab": 1.11
+   }
+  ],
+  [
+   "andrew nembhard",
+   "points",
+   12,
+   {
+    "tab": 1.44
+   }
+  ],
+  [
+   "andrew nembhard",
+   "points",
+   16,
+   {
+    "tab": 2.28
+   }
+  ],
+  [
+   "andrew nembhard",
+   "points",
+   18,
+   {
+    "tab": 3.0
+   }
+  ],
+  [
+   "andrew nembhard",
+   "points",
+   22,
+   {
+    "tab": 5.5
+   }
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   8,
+   {
+    "tab": 1.1
+   }
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   12,
+   {
+    "tab": 1.42
+   }
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   14,
+   {
+    "tab": 1.71
+   }
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   16,
+   {
+    "tab": 2.14
+   }
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   18,
+   {
+    "tab": 2.75
+   }
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   22,
+   {
+    "tab": 5.0
+   }
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   24,
+   {
+    "tab": 6.5
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   14,
+   {
+    "tab": 1.12
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   16,
+   {
+    "tab": 1.23
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   18,
+   {
+    "tab": 1.38
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   24,
+   {
+    "tab": 2.33
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   26,
+   {
+    "tab": 2.9
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   28,
+   {
+    "tab": 3.7
+   }
+  ],
+  [
+   "pascal siakam",
+   "points",
+   32,
+   {
+    "tab": 6.25
+   }
+  ],
+  [
+   "ivica zubac",
+   "points",
+   8,
+   {
+    "tab": 1.12
+   }
+  ],
+  [
+   "ivica zubac",
+   "points",
+   12,
+   {
+    "tab": 1.51
+   }
+  ],
+  [
+   "ivica zubac",
+   "points",
+   16,
+   {
+    "tab": 2.48
+   }
+  ],
+  [
+   "ivica zubac",
+   "points",
+   18,
+   {
+    "tab": 3.4
+   }
+  ],
+  [
+   "ivica zubac",
+   "points",
+   22,
+   {
+    "tab": 6.5
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "points",
+   8,
+   {
+    "tab": 1.14
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "points",
+   12,
+   {
+    "tab": 1.53
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "points",
+   16,
+   {
+    "tab": 2.43
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "points",
+   18,
+   {
+    "tab": 3.25
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "points",
+   22,
+   {
+    "tab": 5.8
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   6,
+   {
+    "tab": 1.15
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   8,
+   {
+    "tab": 1.3
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   12,
+   {
+    "tab": 2.0
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   14,
+   {
+    "tab": 2.63
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   16,
+   {
+    "tab": 3.55
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   18,
+   {
+    "tab": 4.9
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   6,
+   {
+    "neds": 1.3
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   7,
+   {
+    "neds": 1.44
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   8,
+   {
+    "neds": 1.62
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   12,
+   {
+    "neds": 3.1
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   14,
+   {
+    "neds": 4.8
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   16,
+   {
+    "neds": 8.75
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "points",
+   4,
+   {
+    "tab": 1.25
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "points",
+   6,
+   {
+    "neds": 1.52,
+    "tab": 1.57
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "points",
+   8,
+   {
+    "tab": 2.15,
+    "neds": 2.05
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "points",
+   9,
+   {
+    "neds": 2.45
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "points",
+   12,
+   {
+    "neds": 5.2,
+    "tab": 4.4
+   }
+  ],
+  [
+   "jake laravia",
+   "threes",
+   2,
+   {
+    "tab": 2.9,
+    "neds": 3.1
+   }
+  ],
+  [
+   "matisse thybulle",
+   "threes",
+   2,
+   {
+    "tab": 2.4,
+    "neds": 2.4
+   }
+  ],
+  [
+   "quentin grimes",
+   "threes",
+   2,
+   {
+    "tab": 1.71,
+    "neds": 1.73
+   }
+  ],
+  [
+   "andrew nembhard",
+   "threes",
+   2,
+   {
+    "tab": 1.68
+   }
+  ],
+  [
+   "aaron nesmith",
+   "threes",
+   3,
+   {
+    "tab": 2.15
+   }
+  ],
+  [
+   "pascal siakam",
+   "threes",
+   2,
+   {
+    "tab": 1.63
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "threes",
+   2,
+   {
+    "tab": 1.78
+   }
+  ],
+  [
+   "obi toppin",
+   "threes",
+   2,
+   {
+    "tab": 1.93
+   }
+  ],
+  [
+   "collin sexton",
+   "threes",
+   1,
+   {
+    "tab": 1.4,
+    "neds": 1.36
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "threes",
+   1,
+   {
+    "tab": 1.54,
+    "neds": 1.57
+   }
+  ],
+  [
+   "aaron nesmith",
+   "threes",
+   1,
+   {
+    "tab": 1.07
+   }
+  ],
+  [
+   "andrew nembhard",
+   "threes",
+   1,
+   {
+    "tab": 1.14
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "threes",
+   1,
+   {
+    "tab": 1.18
+   }
+  ],
+  [
+   "obi toppin",
+   "threes",
+   1,
+   {
+    "tab": 1.22
+   }
+  ],
+  [
+   "pascal siakam",
+   "threes",
+   1,
+   {
+    "tab": 1.14
+   }
+  ],
+  [
+   "austin reaves",
+   "threes",
+   1,
+   {
+    "neds": 1.01
+   }
+  ],
+  [
+   "jake laravia",
+   "threes",
+   1,
+   {
+    "tab": 1.52,
+    "neds": 1.5
+   }
+  ],
+  [
+   "matisse thybulle",
+   "threes",
+   1,
+   {
+    "tab": 1.4,
+    "neds": 1.33
+   }
+  ],
+  [
+   "quentin grimes",
+   "threes",
+   1,
+   {
+    "tab": 1.17,
+    "neds": 1.14
+   }
+  ],
+  [
+   "aaron nesmith",
+   "threes",
+   2,
+   {
+    "tab": 1.48
+   }
+  ],
+  [
+   "austin reaves",
+   "threes",
+   2,
+   {
+    "tab": 1.3,
+    "neds": 1.3
+   }
+  ],
+  [
+   "luka doncic",
+   "threes",
+   2,
+   {
+    "neds": 1.01
+   }
+  ],
+  [
+   "collin sexton",
+   "threes",
+   2,
+   {
+    "tab": 2.3,
+    "neds": 2.55
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "threes",
+   2,
+   {
+    "tab": 3.25,
+    "neds": 3.5
+   }
+  ],
+  [
+   "andrew nembhard",
+   "threes",
+   3,
+   {
+    "tab": 2.9
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "threes",
+   3,
+   {
+    "tab": 3.2
+   }
+  ],
+  [
+   "pascal siakam",
+   "threes",
+   3,
+   {
+    "tab": 2.8
+   }
+  ],
+  [
+   "obi toppin",
+   "threes",
+   3,
+   {
+    "tab": 3.6
+   }
+  ],
+  [
+   "luka doncic",
+   "threes",
+   3,
+   {
+    "tab": 1.16,
+    "neds": 1.17
+   }
+  ],
+  [
+   "quentin grimes",
+   "threes",
+   3,
+   {
+    "tab": 2.95,
+    "neds": 3.0
+   }
+  ],
+  [
+   "matisse thybulle",
+   "threes",
+   3,
+   {
+    "tab": 4.75,
+    "neds": 5.2
+   }
+  ],
+  [
+   "aaron nesmith",
+   "threes",
+   4,
+   {
+    "tab": 3.65
+   }
+  ],
+  [
+   "andrew nembhard",
+   "threes",
+   4,
+   {
+    "tab": 5.4
+   }
+  ],
+  [
+   "pascal siakam",
+   "threes",
+   4,
+   {
+    "tab": 5.2
+   }
+  ],
+  [
+   "kelly oubre jr.",
+   "threes",
+   4,
+   {
+    "tab": 6.1
+   }
+  ],
+  [
+   "obi toppin",
+   "threes",
+   4,
+   {
+    "tab": 7.0
+   }
+  ],
+  [
+   "luka doncic",
+   "threes",
+   4,
+   {
+    "tab": 1.4,
+    "neds": 1.46
+   }
+  ],
+  [
+   "austin reaves",
+   "threes",
+   4,
+   {
+    "tab": 2.65,
+    "neds": 3.1
+   }
+  ],
+  [
+   "quentin grimes",
+   "threes",
+   4,
+   {
+    "tab": 5.5,
     "neds": 6.0
    }
   ],
   [
-   "derrick white",
-   "assists",
-   9,
+   "aaron nesmith",
+   "threes",
+   5,
    {
-    "neds": 6.4
+    "tab": 6.25
    }
   ],
   [
-   "daniss jenkins",
-   "assists",
-   9,
+   "austin reaves",
+   "threes",
+   5,
    {
-    "neds": 6.8
+    "tab": 4.4,
+    "neds": 5.75
    }
   ],
   [
-   "payton pritchard",
-   "assists",
-   9,
+   "quentin grimes",
+   "threes",
+   5,
    {
-    "neds": 14.0
+    "neds": 13.0
    }
   ],
   [
-   "paul george",
-   "assists",
-   9,
+   "luka doncic",
+   "threes",
+   6,
    {
-    "neds": 17.0
+    "neds": 2.8,
+    "tab": 2.6
    }
   ],
   [
-   "payton pritchard",
-   "assists",
+   "austin reaves",
+   "threes",
+   6,
+   {
+    "neds": 11.5
+   }
+  ],
+  [
+   "luka doncic",
+   "threes",
+   7,
+   {
+    "neds": 4.25,
+    "tab": 3.85
+   }
+  ],
+  [
+   "austin reaves",
+   "threes",
+   7,
+   {
+    "neds": 26.0
+   }
+  ],
+  [
+   "luka doncic",
+   "threes",
+   8,
+   {
+    "neds": 7.0,
+    "tab": 5.8
+   }
+  ],
+  [
+   "luka doncic",
+   "threes",
+   9,
+   {
+    "neds": 12.0
+   }
+  ],
+  [
+   "luka doncic",
+   "threes",
    10,
    {
     "neds": 23.0
    }
   ],
   [
-   "isaiah joe",
+   "sandro mamukelashvili",
    "assists",
-   8,
+   2,
    {
-    "neds": 23.0
+    "tab": 2.3,
+    "neds": 2.2
    }
   ],
   [
-   "isaiah joe",
+   "ziaire williams",
+   "assists",
+   2,
+   {
+    "tab": 2.6
+   }
+  ],
+  [
+   "austin reaves",
+   "points",
+   14,
+   {
+    "neds": 1.04
+   }
+  ],
+  [
+   "jake laravia",
+   "points",
+   14,
+   {
+    "neds": 10.5
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   22,
+   {
+    "neds": 1.03
+   }
+  ],
+  [
+   "luka doncic",
+   "points",
+   48,
+   {
+    "tab": 5.8
+   }
+  ],
+  [
+   "matisse thybulle",
+   "points",
+   12,
+   {
+    "tab": 6.0
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "points",
+   14,
+   {
+    "neds": 9.75,
+    "tab": 6.5
+   }
+  ],
+  [
+   "ziaire williams",
+   "points",
+   10,
+   {
+    "tab": 3.3,
+    "neds": 3.1
+   }
+  ],
+  [
+   "ziaire williams",
+   "points",
+   12,
+   {
+    "neds": 5.25
+   }
+  ],
+  [
+   "ziaire williams",
+   "points",
+   14,
+   {
+    "neds": 10.0
+   }
+  ],
+  [
+   "ziaire williams",
+   "points",
+   5,
+   {
+    "tab": 1.45,
+    "neds": 1.36
+   }
+  ],
+  [
+   "ziaire williams",
+   "points",
+   6,
+   {
+    "neds": 1.53
+   }
+  ],
+  [
+   "ziaire williams",
+   "points",
+   8,
+   {
+    "neds": 2.05
+   }
+  ],
+  [
+   "ziaire williams",
+   "points",
+   9,
+   {
+    "neds": 2.5
+   }
+  ],
+  [
+   "collin sexton",
+   "threes",
+   3,
+   {
+    "tab": 4.25,
+    "neds": 5.8
+   }
+  ],
+  [
+   "jake laravia",
+   "threes",
+   3,
+   {
+    "neds": 8.0,
+    "tab": 6.5
+   }
+  ],
+  [
+   "walker kessler",
+   "assists",
+   5,
+   {
+    "neds": 8.25
+   }
+  ],
+  [
+   "andrew nembhard",
+   "assists",
+   5,
+   {
+    "tab": 1.06
+   }
+  ],
+  [
+   "matisse thybulle",
+   "assists",
+   2,
+   {
+    "tab": 2.6
+   }
+  ],
+  [
+   "jalen slawson",
+   "points",
+   6,
+   {
+    "tab": 1.95,
+    "neds": 1.5
+   }
+  ],
+  [
+   "larry nance jr.",
+   "points",
+   5,
+   {
+    "tab": 1.8
+   }
+  ],
+  [
+   "ziaire williams",
+   "threes",
+   1,
+   {
+    "tab": 1.36,
+    "neds": 1.3
+   }
+  ],
+  [
+   "ziaire williams",
+   "threes",
+   2,
+   {
+    "tab": 2.25,
+    "neds": 2.3
+   }
+  ],
+  [
+   "ziaire williams",
+   "threes",
+   3,
+   {
+    "tab": 4.25,
+    "neds": 4.8
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "threes",
+   3,
+   {
+    "tab": 5.25
+   }
+  ],
+  [
+   "austin reaves",
+   "assists",
+   12,
+   {
+    "neds": 21.0
+   }
+  ],
+  [
+   "quentin grimes",
    "assists",
    7,
+   {
+    "neds": 15.0
+   }
+  ],
+  [
+   "sandro mamukelashvili",
+   "assists",
+   3,
+   {
+    "neds": 4.25
+   }
+  ],
+  [
+   "collin sexton",
+   "assists",
+   5,
+   {
+    "neds": 8.75
+   }
+  ],
+  [
+   "austin reaves",
+   "assists",
+   9,
+   {
+    "neds": 5.4,
+    "tab": 7.0
+   }
+  ],
+  [
+   "jalen slawson",
+   "points",
+   7,
+   {
+    "neds": 1.72
+   }
+  ],
+  [
+   "jalen slawson",
+   "points",
+   14,
+   {
+    "neds": 9.25
+   }
+  ],
+  [
+   "jalen slawson",
+   "points",
+   12,
+   {
+    "neds": 5.0
+   }
+  ],
+  [
+   "jalen slawson",
+   "points",
+   9,
+   {
+    "neds": 2.4
+   }
+  ],
+  [
+   "jalen slawson",
+   "points",
+   5,
+   {
+    "neds": 1.35
+   }
+  ],
+  [
+   "jalen slawson",
+   "points",
+   8,
+   {
+    "neds": 2.0
+   }
+  ],
+  [
+   "jalen slawson",
+   "points",
+   10,
+   {
+    "neds": 2.95
+   }
+  ],
+  [
+   "ziaire williams",
+   "threes",
+   4,
    {
     "neds": 12.0
    }
   ],
   [
-   "jayson tatum",
+   "obi toppin",
    "assists",
-   14,
+   3,
    {
-    "neds": 26.0
+    "tab": 3.2
    }
   ]
  ],
  "market": [
   [
-   "onyeka okongwu",
+   "matisse thybulle",
    "points",
-   14.5,
-   0.5212765957446808,
-   "AU bookies"
-  ],
-  [
-   "isaiah hartenstein",
-   "points",
-   9.5,
-   0.5066666666666666,
-   "AU bookies"
-  ],
-  [
-   "dyson daniels",
-   "points",
-   11.5,
-   0.48930481283422456,
-   "AU bookies"
-  ],
-  [
-   "luguentz dort",
-   "points",
-   12.5,
-   0.483555800672987,
-   "AU bookies"
-  ],
-  [
-   "kingston flemings",
-   "points",
-   12.5,
-   0.5125300318024636,
-   "AU bookies"
-  ],
-  [
-   "jared mccain",
-   "points",
-   16.5,
-   0.5106951871657753,
-   "AU bookies"
-  ],
-  [
-   "bennett stirtz",
-   "points",
-   10.5,
-   0.49399991443728264,
-   "AU bookies"
-  ],
-  [
-   "kenrich williams",
-   "points",
-   10.5,
-   0.5,
-   "AU bookies"
-  ],
-  [
-   "nickeil alexander-walker",
-   "points",
-   22.5,
-   0.5086809269162209,
-   "AU bookies"
-  ],
-  [
-   "corey kispert",
-   "points",
-   13.5,
-   0.5106738536807373,
-   "AU bookies"
-  ],
-  [
-   "shai gilgeous-alexander",
-   "points",
-   31.5,
-   0.5106951871657753,
-   "AU bookies"
-  ],
-  [
-   "aday mara",
-   "points",
-   12.5,
-   0.5086596600308025,
-   "AU bookies"
-  ],
-  [
-   "nickeil alexander-walker",
-   "rebounds",
-   3.5,
-   0.4866310160427808,
-   "AU bookies"
-  ],
-  [
-   "dyson daniels",
-   "rebounds",
-   8.5,
-   0.5,
-   "AU bookies"
-  ],
-  [
-   "luguentz dort",
-   "rebounds",
-   3.5,
-   0.49061662198391415,
-   "AU bookies"
-  ],
-  [
-   "kingston flemings",
-   "rebounds",
-   3.5,
-   0.5265823501117619,
-   "AU bookies"
-  ],
-  [
-   "corey kispert",
-   "rebounds",
-   3.5,
-   0.4547833775419982,
-   "AU bookies"
-  ],
-  [
-   "onyeka okongwu",
-   "rebounds",
-   7.5,
-   0.49198572078734787,
-   "AU bookies"
-  ],
-  [
-   "shai gilgeous-alexander",
-   "rebounds",
-   4.5,
-   0.4473684210526316,
-   "AU bookies"
-  ],
-  [
-   "isaiah hartenstein",
-   "rebounds",
-   11.5,
-   0.4666666666666667,
-   "AU bookies"
-  ],
-  [
-   "kenrich williams",
-   "rebounds",
-   4.5,
-   0.5306666666666666,
-   "AU bookies"
-  ],
-  [
-   "jared mccain",
-   "rebounds",
-   3.5,
-   0.43421052631578944,
-   "AU bookies"
-  ],
-  [
-   "aday mara",
-   "rebounds",
-   9.5,
-   0.4422222222222222,
-   "AU bookies"
-  ],
-  [
-   "zuby ejiofor",
-   "points",
-   7.5,
-   0.4860283687943262,
-   "AU bookies"
-  ],
-  [
-   "jock landale",
-   "points",
-   6.5,
-   0.49734042553191493,
-   "AU bookies"
-  ],
-  [
-   "nikola topic",
-   "points",
-   6.5,
-   0.5159089602024385,
-   "AU bookies"
-  ],
-  [
-   "zuby ejiofor",
-   "rebounds",
-   4.5,
-   0.4533333333333333,
-   "AU bookies"
-  ],
-  [
-   "jock landale",
-   "rebounds",
-   4.5,
-   0.4422743055555555,
-   "AU bookies"
-  ],
-  [
-   "shai gilgeous-alexander",
-   "threes",
-   1.5,
-   0.582010582010582,
-   "AU bookies"
-  ],
-  [
-   "nickeil alexander-walker",
-   "threes",
-   3.5,
-   0.4628847845206685,
-   "AU bookies"
-  ],
-  [
-   "jared mccain",
-   "threes",
-   2.5,
-   0.49465194264569845,
-   "AU bookies"
-  ],
-  [
-   "onyeka okongwu",
-   "threes",
-   1.5,
-   0.5889327521451873,
-   "AU bookies"
-  ],
-  [
-   "luguentz dort",
-   "threes",
-   1.5,
-   0.6020942408376962,
-   "AU bookies"
-  ],
-  [
-   "kenrich williams",
-   "threes",
-   1.5,
-   0.4938692098092643,
-   "AU bookies"
-  ],
-  [
-   "bennett stirtz",
-   "threes",
-   1.5,
-   0.5973513328776486,
-   "AU bookies"
-  ],
-  [
-   "corey kispert",
-   "threes",
-   2.5,
-   0.46306306306306305,
-   "AU bookies"
-  ],
-  [
-   "kingston flemings",
-   "threes",
-   0.5,
-   0.6382195015196069,
-   "AU bookies"
-  ],
-  [
-   "jalen wilson",
-   "points",
-   4.5,
-   0.5066666666666666,
-   "AU bookies"
-  ],
-  [
-   "bennett stirtz",
-   "rebounds",
-   3.5,
-   0.3828715365239294,
-   "AU bookies"
-  ],
-  [
-   "dyson daniels",
-   "threes",
-   0.5,
+   5.5,
    0.48,
    "AU bookies"
   ],
   [
-   "zuby ejiofor",
+   "luka doncic",
+   "assists",
+   7.5,
+   0.4787234042553191,
+   "AU bookies"
+  ],
+  [
+   "luka doncic",
+   "points",
+   34.5,
+   0.4959785522788205,
+   "AU bookies"
+  ],
+  [
+   "austin reaves",
+   "points",
+   23.5,
+   0.5013333333333333,
+   "AU bookies"
+  ],
+  [
+   "collin sexton",
+   "points",
+   8.5,
+   0.49333333333333335,
+   "AU bookies"
+  ],
+  [
+   "austin reaves",
    "threes",
-   0.5,
-   0.6025641025641025,
+   2.5,
+   0.4884196185286104,
    "AU bookies"
   ],
   [
-   "carter bryant",
+   "jake laravia",
+   "points",
+   6.5,
+   0.5133689839572192,
+   "AU bookies"
+  ],
+  [
+   "sandro mamukelashvili",
+   "points",
+   6.5,
+   0.5231286913056227,
+   "AU bookies"
+  ],
+  [
+   "ziaire williams",
+   "points",
+   6.5,
+   0.5187165775401069,
+   "AU bookies"
+  ],
+  [
+   "luka doncic",
+   "threes",
+   4.5,
+   0.4703399629972248,
+   "AU bookies"
+  ],
+  [
+   "austin reaves",
    "rebounds",
-   3.5,
-   0.549738219895288,
+   4.5,
+   0.43717277486910994,
    "AU bookies"
   ],
   [
-   "derik queen",
+   "jake laravia",
+   "rebounds",
+   4.5,
+   0.43421052631578944,
+   "AU bookies"
+  ],
+  [
+   "quentin grimes",
+   "assists",
+   2.5,
+   0.4959785522788205,
+   "AU bookies"
+  ],
+  [
+   "walker kessler",
+   "points",
+   11.5,
+   0.4866310160427808,
+   "AU bookies"
+  ],
+  [
+   "luka doncic",
    "rebounds",
    6.5,
-   0.5139433658784355,
+   0.5133689839572192,
    "AU bookies"
   ],
   [
-   "devin vassell",
+   "austin reaves",
+   "assists",
+   5.5,
+   0.4444444444444444,
+   "AU bookies"
+  ],
+  [
+   "kris dunn",
+   "assists",
+   2.5,
+   0.49061662198391415,
+   "AU bookies"
+  ],
+  [
+   "aaron gordon",
+   "assists",
+   2.5,
+   0.5526315789473685,
+   "AU bookies"
+  ],
+  [
+   "max strus",
+   "assists",
+   2.5,
+   0.5333333333333333,
+   "AU bookies"
+  ],
+  [
+   "christian braun",
+   "assists",
+   2.5,
+   0.5013333333333333,
+   "AU bookies"
+  ],
+  [
+   "demar derozan",
+   "points",
+   9.5,
+   0.49333333333333335,
+   "AU bookies"
+  ],
+  [
+   "kobe sanders",
+   "points",
+   9.5,
+   0.48930481283422456,
+   "AU bookies"
+  ],
+  [
+   "cameron johnson",
+   "points",
+   12.5,
+   0.48,
+   "AU bookies"
+  ],
+  [
+   "rui hachimura",
+   "points",
+   12.5,
+   0.5066666666666666,
+   "AU bookies"
+  ],
+  [
+   "aaron gordon",
+   "points",
+   12.5,
+   0.4866310160427808,
+   "AU bookies"
+  ],
+  [
+   "brook lopez",
+   "points",
+   11.5,
+   0.5093833780160857,
+   "AU bookies"
+  ],
+  [
+   "christian braun",
+   "points",
+   11.5,
+   0.49061662198391415,
+   "AU bookies"
+  ],
+  [
+   "max strus",
+   "points",
+   10.5,
+   0.4986666666666667,
+   "AU bookies"
+  ],
+  [
+   "nikola jokic",
+   "rebounds",
+   10.5,
+   0.5106951871657753,
+   "AU bookies"
+  ],
+  [
+   "jamal murray",
+   "assists",
+   5.5,
+   0.5133689839572192,
+   "AU bookies"
+  ],
+  [
+   "aaron gordon",
+   "rebounds",
+   5.5,
+   0.47340425531914887,
+   "AU bookies"
+  ],
+  [
+   "rui hachimura",
+   "rebounds",
+   5.5,
+   0.4473684210526316,
+   "AU bookies"
+  ],
+  [
+   "nikola jokic",
+   "points",
+   24.5,
+   0.5013333333333333,
+   "AU bookies"
+  ],
+  [
+   "jamal murray",
+   "points",
+   24.5,
+   0.4959785522788205,
+   "AU bookies"
+  ],
+  [
+   "brandon ingram",
+   "assists",
+   3.5,
+   0.5040214477211796,
+   "AU bookies"
+  ],
+  [
+   "keaton wagler",
+   "assists",
+   3.5,
+   0.5466666666666666,
+   "AU bookies"
+  ],
+  [
+   "keaton wagler",
+   "points",
+   15.5,
+   0.5106951871657753,
+   "AU bookies"
+  ],
+  [
+   "derrick jones jr.",
+   "points",
+   7.5,
+   0.5106951871657753,
+   "AU bookies"
+  ],
+  [
+   "julian strawther",
+   "points",
+   7.5,
+   0.49333333333333335,
+   "AU bookies"
+  ],
+  [
+   "baba miller",
+   "points",
+   7.5,
+   0.49333333333333335,
+   "AU bookies"
+  ],
+  [
+   "kobe sanders",
    "rebounds",
    3.5,
-   0.5589824561403509,
+   0.43271767810026385,
    "AU bookies"
   ],
   [
-   "dylan harper",
+   "cameron johnson",
+   "rebounds",
+   3.5,
+   0.4473684210526316,
+   "AU bookies"
+  ],
+  [
+   "derrick jones jr.",
+   "rebounds",
+   3.5,
+   0.4533333333333333,
+   "AU bookies"
+  ],
+  [
+   "max strus",
+   "threes",
+   2.5,
+   0.43548387096774194,
+   "AU bookies"
+  ],
+  [
+   "jamal murray",
+   "threes",
+   2.5,
+   0.4809782608695652,
+   "AU bookies"
+  ],
+  [
+   "brandon ingram",
+   "points",
+   16.5,
+   0.5040214477211796,
+   "AU bookies"
+  ],
+  [
+   "nikola jokic",
+   "assists",
+   9.5,
+   0.48128342245989303,
+   "AU bookies"
+  ],
+  [
+   "brook lopez",
+   "threes",
+   1.5,
+   0.47010869565217395,
+   "AU bookies"
+  ],
+  [
+   "kobe sanders",
+   "threes",
+   1.5,
+   0.4809782608695652,
+   "AU bookies"
+  ],
+  [
+   "rui hachimura",
+   "threes",
+   1.5,
+   0.5733333333333334,
+   "AU bookies"
+  ],
+  [
+   "cameron johnson",
+   "threes",
+   1.5,
+   0.5733333333333334,
+   "AU bookies"
+  ],
+  [
+   "keaton wagler",
+   "threes",
+   1.5,
+   0.529891304347826,
+   "AU bookies"
+  ],
+  [
+   "baba miller",
    "rebounds",
    4.5,
    0.5093833780160857,
    "AU bookies"
   ],
   [
-   "jalen green",
+   "brook lopez",
    "rebounds",
-   3.5,
-   0.5244565217391304,
+   4.5,
+   0.5187165775401069,
    "AU bookies"
   ],
   [
-   "jeremiah fears",
-   "rebounds",
-   3.5,
-   0.5286987522281641,
-   "AU bookies"
-  ],
-  [
-   "julian champagnie",
-   "rebounds",
-   5.5,
-   0.4798927613941019,
-   "AU bookies"
-  ],
-  [
-   "michael porter jr.",
-   "rebounds",
-   6.5,
-   0.4525261596942292,
-   "AU bookies"
-  ],
-  [
-   "saddiq bey",
-   "rebounds",
-   3.5,
-   0.5408970976253298,
-   "AU bookies"
-  ],
-  [
-   "stephon castle",
-   "rebounds",
-   5.5,
-   0.4787234042553191,
-   "AU bookies"
-  ],
-  [
-   "victor wembanyama",
-   "rebounds",
-   12.5,
-   0.49530831099195705,
-   "AU bookies"
-  ],
-  [
-   "yves missi",
-   "rebounds",
-   5.5,
-   0.5276630434782608,
-   "AU bookies"
-  ],
-  [
-   "zion williamson",
-   "rebounds",
-   5.5,
-   0.4880000000000001,
-   "AU bookies"
-  ],
-  [
-   "herb jones",
-   "rebounds",
-   2.5,
-   0.46145004420866487,
-   "AU bookies"
-  ],
-  [
-   "luke kornet",
+   "jamal murray",
    "rebounds",
    4.5,
    0.4444444444444444,
    "AU bookies"
   ],
   [
-   "daniss jenkins",
-   "assists",
+   "brandon ingram",
+   "rebounds",
    4.5,
-   0.5240641711229947,
+   0.4986666666666667,
    "AU bookies"
   ],
   [
-   "ausar thompson",
+   "christian braun",
+   "rebounds",
+   4.5,
+   0.48930481283422456,
+   "AU bookies"
+  ],
+  [
+   "max strus",
+   "rebounds",
+   4.5,
+   0.528,
+   "AU bookies"
+  ],
+  [
+   "keaton wagler",
+   "rebounds",
+   4.5,
+   0.5199999999999999,
+   "AU bookies"
+  ],
+  [
+   "walker kessler",
    "assists",
-   5.5,
-   0.47606315253374076,
+   1.5,
+   0.5963567805116241,
    "AU bookies"
   ],
   [
-   "duncan robinson",
+   "jake laravia",
+   "assists",
+   1.5,
+   0.5027462997224792,
+   "AU bookies"
+  ],
+  [
+   "andrew nembhard",
+   "assists",
+   8.5,
+   0.4730573543015726,
+   "AU bookies"
+  ],
+  [
+   "aaron nesmith",
    "assists",
    2.5,
-   0.3877551020408163,
+   0.4408212046415298,
    "AU bookies"
   ],
   [
-   "isaiah joe",
+   "pascal siakam",
+   "assists",
+   3.5,
+   0.46520623163433833,
+   "AU bookies"
+  ],
+  [
+   "ivica zubac",
    "assists",
    2.5,
-   0.542257217847769,
+   0.3756269290123456,
    "AU bookies"
   ],
   [
-   "jayson tatum",
+   "collin sexton",
    "assists",
-   6.5,
-   0.4576719576719577,
+   1.5,
+   0.5536321271929825,
    "AU bookies"
   ],
   [
-   "derrick white",
+   "kelly oubre jr.",
    "assists",
-   4.5,
+   1.5,
+   0.36651234567901236,
+   "AU bookies"
+  ],
+  [
+   "obi toppin",
+   "assists",
+   1.5,
+   0.5,
+   "AU bookies"
+  ],
+  [
+   "quentin grimes",
+   "points",
+   10.5,
+   0.5079787234042553,
+   "AU bookies"
+  ],
+  [
+   "andrew nembhard",
+   "points",
+   13.5,
+   0.5206382978723403,
+   "AU bookies"
+  ],
+  [
+   "aaron nesmith",
+   "points",
+   14.5,
+   0.4891304347826087,
+   "AU bookies"
+  ],
+  [
+   "pascal siakam",
+   "points",
+   21.5,
+   0.49468085106382986,
+   "AU bookies"
+  ],
+  [
+   "ivica zubac",
+   "points",
+   13.5,
+   0.4880000000000001,
+   "AU bookies"
+  ],
+  [
+   "kelly oubre jr.",
+   "points",
+   13.5,
+   0.49333333333333335,
+   "AU bookies"
+  ],
+  [
+   "obi toppin",
+   "points",
+   10.5,
+   0.5212765957446808,
+   "AU bookies"
+  ],
+  [
+   "jake laravia",
+   "threes",
+   0.5,
+   0.6586772022241734,
+   "AU bookies"
+  ],
+  [
+   "matisse thybulle",
+   "threes",
+   1.5,
+   0.393939393939394,
+   "AU bookies"
+  ],
+  [
+   "quentin grimes",
+   "threes",
+   1.5,
+   0.5305039787798408,
+   "AU bookies"
+  ],
+  [
+   "andrew nembhard",
+   "threes",
+   1.5,
    0.5408970976253298,
    "AU bookies"
   ],
   [
-   "paul george",
-   "assists",
-   3.5,
-   0.49867021276595747,
+   "aaron nesmith",
+   "threes",
+   2.5,
+   0.42105263157894735,
    "AU bookies"
   ],
   [
-   "payton pritchard",
+   "pascal siakam",
+   "threes",
+   1.5,
+   0.5408970976253298,
+   "AU bookies"
+  ],
+  [
+   "kelly oubre jr.",
+   "threes",
+   1.5,
+   0.5,
+   "AU bookies"
+  ],
+  [
+   "obi toppin",
+   "threes",
+   1.5,
+   0.4694960212201591,
+   "AU bookies"
+  ],
+  [
+   "collin sexton",
+   "threes",
+   0.5,
+   0.63408746247408,
+   "AU bookies"
+  ],
+  [
+   "sandro mamukelashvili",
+   "threes",
+   0.5,
+   0.6067708333333334,
+   "AU bookies"
+  ],
+  [
+   "sandro mamukelashvili",
    "assists",
-   3.5,
-   0.5371152154793315,
+   1.5,
+   0.4087403598971723,
+   "AU bookies"
+  ],
+  [
+   "t.j. mcconnell",
+   "assists",
+   4.5,
+   0.49061662198391415,
+   "AU bookies"
+  ],
+  [
+   "ziaire williams",
+   "assists",
+   1.5,
+   0.3844221105527638,
+   "AU bookies"
+  ],
+  [
+   "t.j. mcconnell",
+   "points",
+   7.5,
+   0.5,
+   "AU bookies"
+  ],
+  [
+   "jalen slawson",
+   "points",
+   5.5,
+   0.48,
+   "AU bookies"
+  ],
+  [
+   "larry nance jr.",
+   "points",
+   4.5,
+   0.5199999999999999,
    "AU bookies"
   ]
  ]

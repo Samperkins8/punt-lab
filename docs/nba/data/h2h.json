@@ -1,281 +1,90 @@
 [
  {
-  "game": "Utah Jazz @ Cleveland Cavaliers",
-  "tip": null,
-  "team": "Cleveland Cavaliers",
-  "books": {
-   "pointsbetau": 1.36,
-   "sportsbet": 1.28,
-   "unibet": 1.41,
-   "tab": 1.42,
-   "tabtouch": 1.36
-  },
-  "best_book": "tab",
-  "best_back": 1.42,
-  "lay": 1.45
- },
- {
-  "game": "Utah Jazz @ Cleveland Cavaliers",
-  "tip": null,
-  "team": "Utah Jazz",
-  "books": {
-   "pointsbetau": 3.0,
-   "sportsbet": 3.6,
-   "unibet": 2.88,
-   "tab": 2.8,
-   "tabtouch": 2.95
-  },
-  "best_book": "sportsbet",
-  "best_back": 3.6,
-  "lay": 3.3
- },
- {
-  "game": "Sacramento Kings @ Miami Heat",
-  "tip": null,
-  "team": "Sacramento Kings",
-  "books": {
-   "sportsbet": 17.0,
-   "pointsbetau": 13.0,
-   "tab": 12.0,
-   "tabtouch": 11.0,
-   "unibet": 12.0
-  },
-  "best_book": "sportsbet",
-  "best_back": 17.0,
-  "lay": 17.5
- },
- {
-  "game": "Sacramento Kings @ Miami Heat",
-  "tip": null,
-  "team": "Miami Heat",
-  "books": {
-   "pointsbetau": 1.03,
-   "tab": 1.02,
-   "tabtouch": 1.02,
-   "unibet": 1.03
-  },
-  "best_book": "pointsbetau",
-  "best_back": 1.03,
-  "lay": 1.07
- },
- {
-  "game": "OKC @ ATL",
-  "tip": "11:00am",
-  "team": "Atlanta Hawks",
-  "books": {
-   "swiftbet": 1.89,
-   "betr_au": 1.94,
-   "betright": 1.9,
-   "sportsbet": 1.93,
-   "pointsbetau": 1.9,
-   "picklebet_au": 1.92,
-   "playup": 1.8,
-   "tab": 1.85,
-   "ladbrokes_au": 1.78,
-   "neds": 1.78,
-   "tabtouch": 2.07,
-   "unibet": 1.97
-  },
-  "best_book": "tabtouch",
-  "best_back": 2.07,
-  "lay": 2.02
- },
- {
-  "game": "OKC @ ATL",
-  "tip": "11:00am",
-  "team": "Oklahoma City Thunder",
-  "books": {
-   "swiftbet": 1.89,
-   "betr_au": 1.9,
-   "betright": 1.9,
-   "sportsbet": 1.91,
-   "pointsbetau": 1.9,
-   "picklebet_au": 1.88,
-   "playup": 2.0,
-   "tab": 2.0,
-   "ladbrokes_au": 2.05,
-   "neds": 2.05,
-   "tabtouch": 1.76,
-   "unibet": 1.87
-  },
-  "best_book": "ladbrokes_au",
-  "best_back": 2.05,
-  "lay": 2.0
- },
- {
-  "game": "SA @ NO",
-  "tip": "11:00am",
-  "team": "New Orleans Pelicans",
-  "books": {
-   "playup": 4.4,
-   "pointsbetau": 4.3,
-   "betright": 4.25,
-   "swiftbet": 4.0,
-   "sportsbet": 4.5,
-   "betr_au": 4.5,
-   "picklebet_au": 4.2,
-   "tab": 4.5,
-   "ladbrokes_au": 4.2,
-   "neds": 4.1,
-   "tabtouch": 4.4,
-   "unibet": 4.5
-  },
-  "best_book": "sportsbet",
-  "best_back": 4.5,
-  "lay": 4.9
- },
- {
-  "game": "SA @ NO",
-  "tip": "11:00am",
-  "team": "San Antonio Spurs",
-  "books": {
-   "playup": 1.22,
-   "pointsbetau": 1.24,
-   "betright": 1.23,
-   "swiftbet": 1.2,
-   "sportsbet": 1.22,
-   "betr_au": 1.22,
-   "picklebet_au": 1.24,
-   "tab": 1.22,
-   "ladbrokes_au": 1.24,
-   "neds": 1.24,
-   "tabtouch": 1.21,
-   "unibet": 1.22
-  },
-  "best_book": "pointsbetau",
-  "best_back": 1.24,
-  "lay": 1.27
- },
- {
-  "game": "DET @ BOS",
-  "tip": "12:00pm",
-  "team": "Boston Celtics",
-  "books": {
-   "sportsbet": 1.25,
-   "picklebet_au": 1.28,
-   "playup": 1.27,
-   "pointsbetau": 1.27,
-   "betr_au": 1.27,
-   "swiftbet": 1.23,
-   "betright": 1.28,
-   "tab": 1.28,
-   "tabtouch": 1.25,
-   "unibet": 1.26,
-   "neds": 1.3,
-   "ladbrokes_au": 1.3
-  },
-  "best_book": "neds",
-  "best_back": 1.3,
-  "lay": 1.34
- },
- {
-  "game": "DET @ BOS",
-  "tip": "12:00pm",
-  "team": "Detroit Pistons",
-  "books": {
-   "sportsbet": 4.15,
-   "picklebet_au": 3.6,
-   "playup": 3.9,
-   "pointsbetau": 4.0,
-   "betr_au": 3.95,
-   "swiftbet": 3.85,
-   "betright": 3.7,
-   "tab": 3.8,
-   "tabtouch": 4.0,
-   "unibet": 4.1,
-   "neds": 3.6,
-   "ladbrokes_au": 3.6
-  },
-  "best_book": "sportsbet",
-  "best_back": 4.15,
-  "lay": 4.2
- },
- {
-  "game": "GS @ MIL",
-  "tip": "12:00pm",
-  "team": "Golden State Warriors",
-  "books": {
-   "sportsbet": 1.37,
-   "picklebet_au": 1.5,
-   "betr_au": 1.41,
-   "playup": 1.38,
-   "pointsbetau": 1.4,
-   "betright": 1.36,
-   "swiftbet": 1.35,
-   "tab": 1.37,
-   "neds": 1.4,
-   "ladbrokes_au": 1.4,
-   "tabtouch": 1.38,
-   "unibet": 1.4
-  },
-  "best_book": "picklebet_au",
-  "best_back": 1.5,
-  "lay": 1.43
- },
- {
-  "game": "GS @ MIL",
-  "tip": "12:00pm",
-  "team": "Milwaukee Bucks",
-  "books": {
-   "sportsbet": 3.2,
-   "picklebet_au": 2.5,
-   "betr_au": 3.0,
-   "playup": 3.0,
-   "pointsbetau": 3.1,
-   "betright": 3.0,
-   "swiftbet": 2.9,
-   "tab": 3.2,
-   "neds": 3.0,
-   "ladbrokes_au": 3.0,
-   "tabtouch": 3.05,
-   "unibet": 3.1
-  },
-  "best_book": "sportsbet",
-  "best_back": 3.2,
-  "lay": 3.45
- },
- {
-  "game": "IND @ LAC",
+  "game": "IND @ LAL",
   "tip": "2:00pm",
   "team": "Indiana Pacers",
   "books": {
-   "sportsbet": 1.56,
-   "pointsbetau": 1.56,
-   "playup": 1.53,
-   "tab": 1.52,
-   "betright": 1.55,
-   "swiftbet": 1.46,
-   "betr_au": 1.54,
-   "picklebet_au": 1.55,
-   "tabtouch": 1.5,
-   "unibet": 1.52,
-   "ladbrokes_au": 1.55,
-   "neds": 1.55
+   "sportsbet": 4.3,
+   "pointsbetau": 4.3,
+   "playup": 4.1,
+   "betright": 4.0,
+   "betr_au": 4.15,
+   "swiftbet": 4.0,
+   "picklebet_au": 4.0,
+   "tab": 4.0,
+   "neds": 3.9,
+   "ladbrokes_au": 3.9,
+   "tabtouch": 4.5,
+   "unibet": 4.6
   },
-  "best_book": "sportsbet",
-  "best_back": 1.56,
-  "lay": 1.59
+  "best_book": "unibet",
+  "best_back": 4.6,
+  "lay": 4.6
  },
  {
-  "game": "IND @ LAC",
+  "game": "IND @ LAL",
   "tip": "2:00pm",
-  "team": "Los Angeles Clippers",
+  "team": "Los Angeles Lakers",
   "books": {
-   "sportsbet": 2.51,
-   "pointsbetau": 2.5,
-   "playup": 2.45,
-   "tab": 2.6,
-   "betright": 2.45,
-   "swiftbet": 2.46,
-   "betr_au": 2.55,
-   "picklebet_au": 2.35,
-   "tabtouch": 2.6,
-   "unibet": 2.6,
-   "ladbrokes_au": 2.45,
-   "neds": 2.45
+   "sportsbet": 1.24,
+   "pointsbetau": 1.24,
+   "playup": 1.24,
+   "betright": 1.25,
+   "betr_au": 1.25,
+   "swiftbet": 1.25,
+   "picklebet_au": 1.25,
+   "tab": 1.26,
+   "neds": 1.26,
+   "ladbrokes_au": 1.26,
+   "tabtouch": 1.2,
+   "unibet": 1.21
   },
   "best_book": "tab",
-  "best_back": 2.6,
-  "lay": 2.72
+  "best_back": 1.26,
+  "lay": 1.29
+ },
+ {
+  "game": "DEN @ LAC",
+  "tip": "2:30pm",
+  "team": "Denver Nuggets",
+  "books": {
+   "sportsbet": 1.22,
+   "picklebet_au": 1.22,
+   "pointsbetau": 1.22,
+   "betright": 1.22,
+   "betr_au": 1.22,
+   "swiftbet": 1.2,
+   "playup": 1.2,
+   "tab": 1.2,
+   "neds": 1.22,
+   "ladbrokes_au": 1.22,
+   "tabtouch": 1.17,
+   "unibet": 1.18
+  },
+  "best_book": "sportsbet",
+  "best_back": 1.22,
+  "lay": 1.26
+ },
+ {
+  "game": "DEN @ LAC",
+  "tip": "2:30pm",
+  "team": "Los Angeles Clippers",
+  "books": {
+   "sportsbet": 4.5,
+   "picklebet_au": 4.2,
+   "pointsbetau": 4.5,
+   "betright": 4.3,
+   "betr_au": 4.5,
+   "swiftbet": 4.5,
+   "playup": 4.5,
+   "tab": 4.8,
+   "neds": 4.25,
+   "ladbrokes_au": 4.25,
+   "tabtouch": 5.0,
+   "unibet": 5.1
+  },
+  "best_book": "unibet",
+  "best_back": 5.1,
+  "lay": 5.0
  }
 ]
