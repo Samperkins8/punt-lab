@@ -3093,5 +3093,32 @@
   "landed": true,
   "verdict": "check",
   "price": 2.35
+ },
+ {
+  "slate_date": "2026-12-22",
+  "multi": "4-leg $3+",
+  "legs": "Max Strus 1+ threes; Cameron Johnson 10+ points; Jamal Murray 20+ points; Brandon Ingram 15+ points",
+  "est_hit": 0.3376,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.02
+ },
+ {
+  "slate_date": "2026-12-22",
+  "multi": "3-leg $2+",
+  "legs": "Rui Hachimura 1+ threes; Nikola Jokic 20+ points; Jamal Murray 20+ points",
+  "est_hit": 0.4811,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.03
+ },
+ {
+  "slate_date": "2026-12-22",
+  "multi": "Second pick",
+  "legs": "Nikola Jokic 20+ points; Rui Hachimura 10+ points; Christian Braun 1+ threes",
+  "est_hit": 0.4384,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.04
  }
 ]
