@@ -52,7 +52,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910171",
-  "athlete_id": "5175737"
+  "athlete_id": "5175737",
+  "actual": 13.0,
+  "landed": false,
+  "minutes_played": 33,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 7.1 rebounds tonight, needs 6+. This season 6.8 a game over 26 games; last season 6.7 over 70. GS gives up more to his position than average (+2%). Bookies' line: 7.5.",
@@ -101,6 +106,11 @@
   "step_up": false,
   "note": "",
   "event_id": "401910171",
-  "athlete_id": "5041939"
+  "athlete_id": "5041939",
+  "actual": 8.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 35,
+  "minutes_flag": null
  }
 ]

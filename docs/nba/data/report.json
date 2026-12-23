@@ -47,5 +47,10 @@
   "SAME_GAME_OTHER": 0.038,
   "WIN_VS_OPPONENT": -0.2
  },
- "rechecked_at": "2026-12-23T13:51:03.313108+11:00"
+ "rechecked_at": "2026-12-23T13:51:03.313108+11:00",
+ "final_games": [
+  "DAL @ GS",
+  "DET @ OKC",
+  "TOR @ WSH"
+ ]
 }
