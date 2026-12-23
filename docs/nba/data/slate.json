@@ -13,11 +13,11 @@
   "game": "DET @ OKC",
   "tip": "12:00pm",
   "start": "2026-12-23T12:00:00+11:00",
-  "favourite": "OKC",
-  "spread": -1.5,
-  "total": 217.5,
-  "fav_win_prob": 0.55,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "DAL @ GS",

@@ -1,31 +1,27 @@
 {
  "slate_date": "2026-12-23",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on TAB $2.50 (needs $2.54). Note: no 4-leg combo reaches $3.00, so 4-leg $3+ shows the longest-priced one; 3-leg $2+ shares 2 players with 4-leg $3+: the slate is thin; only 1 legs are 80%+ likely at $1.15+, not enough for a long multi.",
- "injuries": "Tarik Biberovic (Out), Jett Howard (Out), Sergio De Larrea (Out), Kyrie Irving (Out), Dereck Lively Ii (Out), P.J. Washington (Out), Jalen Duren (Out), Cade Cunningham (Out), Taurean Prince (Out), Al Horford (Out), Draymond Green (Out), Stephen Curry (Out) and others",
- "graded": "Yesterday: 13 of 19 legs landed; 4-leg $3+ missed, 3-leg $2+ missed, Second pick missed.",
- "next_run": "Built 11:47am; re-checked before the first tip",
+ "headline": " Note: no 3-leg combo pays $2, so it's left out; only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "injuries": "Tarik Biberovic (Out), Jett Howard (Out), Kyrie Irving (Out), Dereck Lively Ii (Out), P.J. Washington (Out), Jalen Duren (Out), Cade Cunningham (Out), Taurean Prince (Out), Al Horford (Out), Draymond Green (Out), Stephen Curry (Out), De'Anthony Melton (Out) and others",
+ "graded": "",
+ "next_run": "Re-checked 1:51pm: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (2 games, 192 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-23T11:47:20.792900+11:00",
+ "updated_at": "2026-12-23T13:51:03.313108+11:00",
  "inj_snapshot": {
   "tarik biberovic": "Out",
-  "naji marshall": "Day-To-Day",
   "jett howard": "Out",
-  "sergio de larrea": "Out",
   "kyrie irving": "Out",
   "dereck lively ii": "Out",
   "p.j. washington": "Out",
   "jalen duren": "Out",
   "cade cunningham": "Out",
   "taurean prince": "Out",
-  "charles bassey": "Day-To-Day",
   "al horford": "Out",
   "draymond green": "Out",
   "stephen curry": "Out",
-  "gary payton ii": "Day-To-Day",
   "de'anthony melton": "Out",
   "moses moody": "Out",
   "jimmy butler iii": "Out",
@@ -51,5 +47,5 @@
   "SAME_GAME_OTHER": 0.038,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-24T09:38:00+11:00"
+ "rechecked_at": "2026-12-23T13:51:03.313108+11:00"
 }
