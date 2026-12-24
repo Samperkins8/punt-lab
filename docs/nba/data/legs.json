@@ -46,7 +46,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910186",
-  "athlete_id": "5175737"
+  "athlete_id": "5175737",
+  "actual": 8.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 7.1 rebounds tonight, needs 4+. This season 6.7 a game over 24 games; last season 7.6 over 65. Doncic averaged 7.2 in the 18 games with Reaves (6.7 across all 24), so he's predicted 0.4 rebounds more tonight. DEN gives up more to his position than average (+11%). Bookies' line: 6.5.",
@@ -95,7 +100,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910184",
-  "athlete_id": "3945274"
+  "athlete_id": "3945274",
+  "actual": 2.0,
+  "landed": false,
+  "minutes_played": 24,
+  "expected_minutes": 36,
+  "minutes_flag": "blowout"
  },
  {
   "why": "Predicted 4.0 assists tonight, needs 2+. This season 4.0 a game over 12 games; last season 3.6 over 79. Ingram averaged 4.8 in the 9 games with Jones (4.0 across all 12), so he's predicted 0.5 assists more tonight. GS gives up more to his position than average (+12%). Bookies' line: 3.5.",
@@ -144,7 +154,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910186",
-  "athlete_id": "3913176"
+  "athlete_id": "3913176",
+  "actual": 6.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 29,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.4 threes tonight, needs 1+. This season 2.8 a game over 21 games; last season 2.5 over 39. Bookies' line: 2.5.",
@@ -193,7 +208,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910185",
-  "athlete_id": "3064440"
+  "athlete_id": "3064440",
+  "actual": 3.0,
+  "landed": true,
+  "minutes_played": 33,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.3 threes tonight, needs 1+. This season 2.9 a game over 27 games; last season 1.9 over 84. Plays a bit worse on the road: 0.5 threes fewer predicted. Tonight's line is 7 points easier than his team's usual (favourites by 4.5), so they're expected to score more (+5%). Expected minutes 31.5 vs his usual 33.1. Bookies' line: 2.5.",
@@ -242,7 +262,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910186",
-  "athlete_id": "4709138"
+  "athlete_id": "4709138",
+  "actual": 5.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 11.6 rebounds tonight, needs 8+. This season 11.4 a game over 28 games; last season 10.8 over 5. Bookies' line: 11.5.",
@@ -291,7 +316,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910184",
-  "athlete_id": "4433136"
+  "athlete_id": "4433136",
+  "actual": 4.0,
+  "landed": false,
+  "minutes_played": 25,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 15.5 points tonight, needs 10+. This season 17.0 a game over 27 games; last season 14.0 over 84. Podziemski averaged 19.6 in the 7 games without Green (17.0 across all 27), so he's predicted 1.5 points more tonight. Plays a bit worse on the road: 1.4 points fewer predicted. Tonight's line is 7 points easier than his team's usual (favourites by 4.5), so they're expected to score more (+2%). Expected minutes 31.5 vs his usual 33.1. Bookies' line: 14.5.",
@@ -340,7 +370,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910186",
-  "athlete_id": "4709138"
+  "athlete_id": "4709138",
+  "actual": 24.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.1 threes tonight, needs 1+. This season 2.3 a game over 22 games; last season 1.7 over 68. GS gives up more to his position than average (+17%). Bookies' line: 1.5.",
@@ -389,7 +424,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910186",
-  "athlete_id": "4066648"
+  "athlete_id": "4066648",
+  "actual": null,
+  "landed": null
  },
  {
   "why": "Predicted 1.7 threes tonight, needs 1+. This season 1.6 a game over 27 games; last season 1.0 over 70. Flagg averaged 2.2 in the 6 games without Washington (1.6 across all 27), so he's predicted 0.3 threes more tonight. Tonight's line is 8 points easier than his team's usual (favourites by 7.5), so they're expected to score more (+5%). SAC gives up more to his position than average (+15%). Expected minutes 33.2 vs his usual 35. Bookies' line: 1.5.",
@@ -438,7 +475,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910185",
-  "athlete_id": "5041939"
+  "athlete_id": "5041939",
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 38,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 11.6 rebounds tonight, needs 8+. This season 12.9 a game over 27 games; last season 11.4 over 19. DAL gives up less to his position than average (-3%). Bookies' line: 11.5.",
@@ -487,7 +529,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910185",
-  "athlete_id": "3155942"
+  "athlete_id": "3155942",
+  "actual": 7.0,
+  "landed": false,
+  "minutes_played": 36,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.2 threes tonight, needs 1+. This season 2.0 a game over 22 games; last season 2.8 over 12. GS gives up more to his position than average (+10%). Bookies' line: 1.5.",
@@ -536,7 +583,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910186",
-  "athlete_id": "4065778"
+  "athlete_id": "4065778",
+  "actual": 4.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 25,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 4.2 threes tonight, needs 2+. This season 4.8 a game over 24 games; last season 3.9 over 65. Doncic averaged 5.3 in the 18 games with Reaves (4.8 across all 24), so he's predicted 0.4 threes more tonight. Faster game expected (+1% for pace). Tonight's line is 4 points tougher than his team's usual (favourites by 3.5), so they're expected to score less (-3%). DEN gives up less to his position than average (-5%). Bookies' line: 4.5.",
@@ -585,7 +637,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910184",
-  "athlete_id": "3945274"
+  "athlete_id": "3945274",
+  "actual": 4.0,
+  "landed": true,
+  "minutes_played": 24,
+  "expected_minutes": 36,
+  "minutes_flag": "blowout"
  },
  {
   "why": "Predicted 1.9 threes tonight, needs 1+. This season 2.0 a game over 24 games; last season 2.0 over 54. Faster game expected (+1% for pace). LAL gives up more to his position than average (+2%). Bookies' line: 1.5.",
@@ -634,7 +691,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910184",
-  "athlete_id": "3138196"
+  "athlete_id": "3138196",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 20,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.7 threes tonight, needs 1+. This season 3.0 a game over 26 games; last season 3.2 over 77. Faster game expected (+1% for pace). Bookies' line: 2.5.",
@@ -683,7 +745,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910184",
-  "athlete_id": "3936299"
+  "athlete_id": "3936299",
+  "actual": 8.0,
+  "landed": true,
+  "minutes_played": 30,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.7 threes tonight, needs 1+. This season 2.2 a game over 26 games; last season 1.7 over 45. Plays a bit worse at home: 0.4 threes fewer predicted. Bookies' line: 1.5.",
@@ -732,7 +799,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910185",
-  "athlete_id": "4065732"
+  "athlete_id": "4065732",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 25,
+  "expected_minutes": 34,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 26.9 points tonight, needs 20+. This season 24.5 a game over 28 games. Acuff averaged 25.5 in the 11 games without Murray (24.5 across all 28), so he's predicted 0.7 points more tonight. Plays better at home: 1.4 points more predicted.",
@@ -781,7 +853,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910185",
-  "athlete_id": "5142620"
+  "athlete_id": "5142620",
+  "actual": 28.0,
+  "landed": true,
+  "minutes_played": 42,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 13.7 points tonight, needs 10+. This season 15.0 a game over 26 games; last season 13.7 over 45. Hunter averaged 15.6 in the 10 games without Murray (15.0 across all 26), so he's predicted 0.4 points more tonight. Plays a bit worse at home: 1.2 points fewer predicted. DAL gives up less to his position than average (-2%). Bookies' line: 13.5.",
@@ -830,7 +907,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910185",
-  "athlete_id": "4065732"
+  "athlete_id": "4065732",
+  "actual": 5.0,
+  "landed": false,
+  "minutes_played": 25,
+  "expected_minutes": 34,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 13.2 points tonight, needs 10+. This season 14.1 a game over 27 games; last season 15.8 over 19. Plays a bit worse at home: 0.8 points fewer predicted. DAL gives up less to his position than average (-2%). Bookies' line: 13.5.",
@@ -879,7 +961,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910185",
-  "athlete_id": "3155942"
+  "athlete_id": "3155942",
+  "actual": 14.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 19.4 points tonight, needs 15+. This season 16.2 a game over 12 games; last season 20.9 over 79. Ingram averaged 18.0 in the 9 games with Jones (16.2 across all 12), so he's predicted 1.1 points more tonight. Plays a bit worse at home: 0.3 points fewer predicted. GS gives up more to his position than average (+4%). Bookies' line: 19.5.",
@@ -928,7 +1015,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910186",
-  "athlete_id": "3913176"
+  "athlete_id": "3913176",
+  "actual": 11.0,
+  "landed": false,
+  "minutes_played": 36,
+  "expected_minutes": 29,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 18.9 points tonight, needs 15+. This season 19.5 a game over 27 games; last season 18.8 over 46. Garland averaged 20.7 in the 22 games with Hachimura (19.5 across all 27), so he's predicted 0.9 points more tonight. Plays better at home: 0.7 points more predicted. GS gives up less to his position than average (-5%). Bookies' line: 18.5.",
@@ -977,7 +1069,16 @@
   "step_up": false,
   "note": "",
   "event_id": "401910186",
-  "athlete_id": "4396907"
+  "athlete_id": "4396907",
+  "actual": 2.0,
+  "landed": false,
+  "minutes_played": 8,
+  "expected_minutes": 32,
+  "minutes_flag": "injured",
+  "left_early": {
+   "minutes": 8,
+   "expected": 32
+  }
  },
  {
   "why": "Predicted 4.2 threes tonight, needs 2+. This season 4.8 a game over 16 games; last season 4.4 over 45. Tonight's line is 7 points easier than his team's usual (favourites by 4.5), so they're expected to score more (+5%). Expected minutes 27.3 vs his usual 28.2. Bookies' line: 4.5.",
@@ -1026,7 +1127,12 @@
   "step_up": false,
   "note": "Day-To-Day: Curry (right elbow injury management) is questionable for Wednesday's game again; second night of a back-to-back",
   "event_id": "401910186",
-  "athlete_id": "3975"
+  "athlete_id": "3975",
+  "actual": 5.0,
+  "landed": true,
+  "minutes_played": 31,
+  "expected_minutes": 27,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 25.5 points tonight, needs 20+. This season 28.9 a game over 16 games; last season 26.5 over 45. Curry averaged 24.2 in the 4 games without Green (28.9 across all 16), so he's predicted 2.1 points fewer tonight. Tonight's line is 7 points easier than his team's usual (favourites by 4.5), so they're expected to score more (+2%). Expected minutes 27.3 vs his usual 28.2. Bookies' line: 25.5.",
@@ -1075,7 +1181,12 @@
   "step_up": false,
   "note": "Day-To-Day: Curry (right elbow injury management) is questionable for Wednesday's game again; second night of a back-to-back",
   "event_id": "401910186",
-  "athlete_id": "3975"
+  "athlete_id": "3975",
+  "actual": 32.0,
+  "landed": true,
+  "minutes_played": 31,
+  "expected_minutes": 27,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 3.3 threes tonight, needs 2+. This season 2.8 a game over 28 games. Acuff averaged 3.4 in the 11 games without Murray (2.8 across all 28), so he's predicted 0.4 threes more tonight. DAL gives up more to his position than average (+2%).",
@@ -1124,7 +1235,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910185",
-  "athlete_id": "5142620"
+  "athlete_id": "5142620",
+  "actual": 6.0,
+  "landed": true,
+  "minutes_played": 42,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.5 threes tonight, needs 1+. This season 1.3 a game over 12 games; last season 1.7 over 79. GS gives up more to his position than average (+5%). Bookies' line: 1.5.",
@@ -1173,7 +1289,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910186",
-  "athlete_id": "3913176"
+  "athlete_id": "3913176",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 29,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.6 assists tonight, needs 4+. This season 5.2 a game over 23 games; last season 5.5 over 51. Plays better at home: 0.5 assists more predicted. Faster game expected (+1% for pace). DEN gives up more to his position than average (+2%). Bookies' line: 5.5.",
@@ -1228,7 +1349,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910184",
-  "athlete_id": "4066457"
+  "athlete_id": "4066457",
+  "actual": 4.0,
+  "landed": true,
+  "minutes_played": 27,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 7.1 rebounds tonight, needs 6+. This season 6.7 a game over 24 games; last season 7.6 over 65. Doncic averaged 7.2 in the 18 games with Reaves (6.7 across all 24), so he's predicted 0.4 rebounds more tonight. DEN gives up more to his position than average (+11%). Bookies' line: 6.5.",
@@ -1277,7 +1403,12 @@
   "step_up": true,
   "note": "",
   "event_id": "401910184",
-  "athlete_id": "3945274"
+  "athlete_id": "3945274",
+  "actual": 2.0,
+  "landed": false,
+  "minutes_played": 24,
+  "expected_minutes": 36,
+  "minutes_flag": "blowout"
  },
  {
   "why": "Predicted 11.6 rebounds tonight, needs 10+. This season 12.9 a game over 27 games; last season 11.4 over 19. DAL gives up less to his position than average (-3%). Bookies' line: 11.5.",
@@ -1326,7 +1457,12 @@
   "step_up": true,
   "note": "",
   "event_id": "401910185",
-  "athlete_id": "3155942"
+  "athlete_id": "3155942",
+  "actual": 7.0,
+  "landed": false,
+  "minutes_played": 36,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 26.9 points tonight, needs 25+. This season 24.5 a game over 28 games. Acuff averaged 25.5 in the 11 games without Murray (24.5 across all 28), so he's predicted 0.7 points more tonight. Plays better at home: 1.4 points more predicted.",
@@ -1375,7 +1511,12 @@
   "step_up": true,
   "note": "",
   "event_id": "401910185",
-  "athlete_id": "5142620"
+  "athlete_id": "5142620",
+  "actual": 28.0,
+  "landed": true,
+  "minutes_played": 42,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Dallas Mavericks are 7.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 71% chance to win, fair price $1.41. Pays $1.38 at Neds.",
@@ -1430,7 +1571,9 @@
   "step_up": false,
   "note": "7.5-point favourite",
   "event_id": "401910185",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 1,
+  "landed": true
  },
  {
   "why": "Golden State Warriors are 4.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 62% chance to win, fair price $1.60. Pays $1.56 at TAB.",
@@ -1485,6 +1628,8 @@
   "step_up": false,
   "note": "4.5-point favourite",
   "event_id": "401910186",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 0,
+  "landed": false
  }
 ]

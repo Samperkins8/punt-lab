@@ -135,5 +135,22 @@
  "late_refreshes": 1,
  "late_log": [
   "12:20pm IND @ PHX: no new outs; prices refreshed"
+ ],
+ "final_games": [
+  "CHA @ ORL",
+  "CHI @ MIA",
+  "CLE @ WSH",
+  "DAL @ SAC",
+  "DEN @ LAL",
+  "DET @ ATL",
+  "GS @ LAC",
+  "HOU @ PHI",
+  "IND @ PHX",
+  "MIN @ MIL",
+  "OKC @ NO",
+  "POR @ BOS",
+  "SA @ BKN",
+  "TOR @ MEM",
+  "UTAH @ NY"
  ]
 }
