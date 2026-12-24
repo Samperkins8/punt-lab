@@ -83,41 +83,41 @@
   "game": "TOR @ MEM",
   "tip": "12:00pm",
   "start": "2026-12-24T12:00:00+11:00",
-  "favourite": "MEM",
-  "spread": -6.5,
-  "total": 218.5,
-  "fav_win_prob": 0.706,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "MIN @ MIL",
   "tip": "12:00pm",
   "start": "2026-12-24T12:00:00+11:00",
-  "favourite": "MIN",
-  "spread": -11.5,
-  "total": 227.5,
-  "fav_win_prob": 0.831,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "OKC @ NO",
   "tip": "12:00pm",
   "start": "2026-12-24T12:00:00+11:00",
-  "favourite": "OKC",
-  "spread": -2.5,
-  "total": 226.5,
-  "fav_win_prob": 0.583,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "IND @ PHX",
   "tip": "1:00pm",
   "start": "2026-12-24T13:00:00+11:00",
-  "favourite": "PHX",
-  "spread": -1.5,
-  "total": 224.5,
-  "fav_win_prob": 0.55,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "DEN @ LAL",
@@ -125,7 +125,7 @@
   "start": "2026-12-24T14:00:00+11:00",
   "favourite": "LAL",
   "spread": -3.5,
-  "total": 233.5,
+  "total": 232.5,
   "fav_win_prob": 0.615,
   "status": "Analysed"
  },
@@ -135,7 +135,7 @@
   "start": "2026-12-24T14:00:00+11:00",
   "favourite": "DAL",
   "spread": -7.5,
-  "total": 226.5,
+  "total": 227.5,
   "fav_win_prob": 0.734,
   "status": "Analysed"
  },
