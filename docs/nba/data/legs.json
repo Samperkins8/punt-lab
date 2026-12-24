@@ -1178,7 +1178,7 @@
  {
   "why": "Predicted 1.6 threes tonight, needs 1+. This season 1.2 a game over 20 games; last season 2.4 over 34. IND gives up more to his position than average (+4%). Bookies' line: 1.5.",
   "venue_shift": -0.22,
-  "pace_factor": 0.996,
+  "pace_factor": 0.992,
   "side_factor": 0.997,
   "underdog": false,
   "roster_overlap": 0.74,
@@ -1205,8 +1205,8 @@
   "avg_minutes": 27.4,
   "proj_minutes": 27.4,
   "proj_mean": 1.6,
-  "model_prob": 0.7957,
-  "raw_prob": 0.8258,
+  "model_prob": 0.7959,
+  "raw_prob": 0.8259,
   "fair_price": 1.22,
   "implied": null,
   "edge": null,
@@ -1222,7 +1222,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910183",
-  "athlete_id": "4437244"
+  "athlete_id": "4437244",
+  "late_checked": "12:20pm",
+  "late_was": null
  },
  {
   "why": "Predicted 6.6 rebounds tonight, needs 6+. This season 9.0 a game over 17 games. Boozer averaged 7.3 in the 6 games without Jerome (9.0 across all 17), so he's predicted 0.9 rebounds fewer tonight. Slower game expected (-1% for pace). TOR gives up less to his position than average (-3%). Bookies' line: 6.5.",

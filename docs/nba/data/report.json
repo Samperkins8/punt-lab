@@ -3,7 +3,7 @@
  "headline": "3-leg $2+: Yaxel Lendeborg 2+ assists; Cam Spencer 4+ assists; Cameron Boozer 6+ rebounds — about 55% to land, est. price $2.05. No app prices every leg yet: worth it at $1.83+.",
  "injuries": "Aaron Wiggins (Out), Mouhamed Gueye (Out), Cj Mccollum (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out), Amari Williams (Out), Nolan Traore (Out), Moussa Diabate (Out), Kon Knueppel (Out), Patrick Williams (Out), Noa Essengue (Out) and others",
  "graded": "Yesterday: 1 of 2 legs landed; .",
- "next_run": "Built 11:52am; re-checked before the first tip",
+ "next_run": "Late check 12:20pm — IND @ PHX: no new outs; prices refreshed",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (4 games, 176 credits left)",
@@ -133,5 +133,12 @@
   "SAME_GAME_OTHER": 0.038,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-25T09:38:00+11:00"
+ "recheck_at": "2026-12-25T09:38:00+11:00",
+ "late_refreshes": 1,
+ "late_checked": [
+  "IND @ PHX"
+ ],
+ "late_log": [
+  "12:20pm IND @ PHX: no new outs; prices refreshed"
+ ]
 }
