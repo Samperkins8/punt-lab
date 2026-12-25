@@ -3120,5 +3120,32 @@
   "landed": false,
   "verdict": "check",
   "price": 2.04
+ },
+ {
+  "slate_date": "2026-12-24",
+  "multi": "4-leg $3+",
+  "legs": "Zach LaVine 1+ threes; Darius Garland 15+ points; Luka Doncic 6+ rebounds; Domantas Sabonis 10+ rebounds",
+  "est_hit": 0.2951,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.03
+ },
+ {
+  "slate_date": "2026-12-24",
+  "multi": "3-leg $2+",
+  "legs": "Yaxel Lendeborg 2+ assists; Brandon Ingram 15+ points; Luka Doncic 6+ rebounds",
+  "est_hit": 0.4841,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.06
+ },
+ {
+  "slate_date": "2026-12-24",
+  "multi": "Second pick",
+  "legs": "Yaxel Lendeborg 2+ assists; Brandon Ingram 2+ assists; Walker Kessler 8+ rebounds; Darius Acuff Jr. 25+ points",
+  "est_hit": 0.4438,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.2
  }
 ]
