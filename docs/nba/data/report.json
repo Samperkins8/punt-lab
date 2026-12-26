@@ -1,15 +1,15 @@
 {
  "slate_date": "2026-12-26",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on TAB $2.12 (needs $2.19). Note: only 3 legs are 80%+ likely at $1.15+, not enough for a long multi.",
- "injuries": "Amari Williams (Out), Rui Hachimura (Out), Spencer Jones (Out), Trevon Brazile (Out), Demar Derozan (Out), De'Anthony Melton (Out), Draymond Green (Out), Moses Moody (Out), Jimmy Butler Iii (Out), Kristaps Porzingis (Out), Luka Doncic (Out), Jonathan Kuminga (Out) and others",
+ "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 4-leg $3+ on TAB $3.03 (needs $3.11). Note: only 2 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "injuries": "Amari Williams (Out), Rui Hachimura (Out), Spencer Jones (Out), Trevon Brazile (Out), Demar Derozan (Out), De'Anthony Melton (Out), Moses Moody (Out), Jimmy Butler Iii (Out), Kristaps Porzingis (Out), Luka Doncic (Out), Jonathan Kuminga (Out), Terrence Shannon Jr. (Out) and others",
  "graded": "",
- "next_run": "Built 11:36am; re-checked before the first tip",
+ "next_run": "Re-checked 1:35pm: 3 multi(s) changed: 4-leg $3+, 3-leg $2+, Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (2 games, 162 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-26T11:36:55.128908+11:00",
+ "updated_at": "2026-12-26T13:35:41.873048+11:00",
  "inj_snapshot": {
   "amari williams": "Out",
   "rui hachimura": "Out",
@@ -17,8 +17,6 @@
   "trevon brazile": "Out",
   "demar derozan": "Out",
   "de'anthony melton": "Out",
-  "draymond green": "Out",
-  "stephen curry": "Day-To-Day",
   "moses moody": "Out",
   "jimmy butler iii": "Out",
   "kristaps porzingis": "Out",
@@ -50,10 +48,5 @@
   "SAME_GAME_OTHER": 0.038,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-27T09:38:00+11:00",
- "final_games": [
-  "MIA @ BOS",
-  "PHI @ LAL",
-  "SA @ NY"
- ]
+ "rechecked_at": "2026-12-26T13:35:41.873048+11:00"
 }

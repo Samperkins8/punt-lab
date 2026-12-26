@@ -7,29 +7,13 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.9257,
+  "model_prob": 0.9233,
   "books": null,
   "best_price": null,
-  "fair_price": 1.21,
-  "questionable": true,
+  "fair_price": 1.22,
+  "questionable": false,
   "hits": 17,
   "games": 17
- },
- {
-  "leg_id": "jaden_mcdaniels_rebounds4",
-  "player": "Jaden McDaniels",
-  "team": "MIN",
-  "game": "OKC @ MIN",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.8627,
-  "books": null,
-  "best_price": null,
-  "fair_price": 1.23,
-  "questionable": false,
-  "hits": 28,
-  "games": 30
  },
  {
   "leg_id": "jamal_murray_threes1",
@@ -39,48 +23,13 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.8428,
+  "model_prob": 0.8423,
   "books": null,
   "best_price": null,
-  "fair_price": 1.26,
+  "fair_price": 1.27,
   "questionable": false,
   "hits": 24,
   "games": 27
- },
- {
-  "leg_id": "isaiah_hartenstein_rebounds8",
-  "player": "Isaiah Hartenstein",
-  "team": "OKC",
-  "game": "OKC @ MIN",
-  "stat": "rebounds",
-  "line": 8,
-  "market": "8+ rebounds",
-  "model_prob": 0.8374,
-  "books": null,
-  "best_price": null,
-  "fair_price": 1.23,
-  "questionable": false,
-  "hits": 23,
-  "games": 28
- },
- {
-  "leg_id": "jared_mccain_points10",
-  "player": "Jared McCain",
-  "team": "OKC",
-  "game": "OKC @ MIN",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.834,
-  "books": {
-   "tab": 1.16,
-   "neds": 1.15
-  },
-  "best_price": 1.16,
-  "fair_price": 1.23,
-  "questionable": false,
-  "hits": 24,
-  "games": 30
  },
  {
   "leg_id": "brandin_podziemski_points10",
@@ -90,13 +39,13 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.8285,
+  "model_prob": 0.8268,
   "books": {
    "tab": 1.16,
    "neds": 1.16
   },
   "best_price": 1.16,
-  "fair_price": 1.26,
+  "fair_price": 1.24,
   "questionable": false,
   "hits": 24,
   "games": 28
@@ -109,53 +58,16 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.7742,
+  "model_prob": 0.7812,
   "books": {
    "tab": 1.23,
    "neds": 1.17
   },
   "best_price": 1.23,
-  "fair_price": 1.34,
-  "questionable": true,
+  "fair_price": 1.37,
+  "questionable": false,
   "hits": 15,
   "games": 17
- },
- {
-  "leg_id": "shai_gilgeous-alexander_points25",
-  "player": "Shai Gilgeous-Alexander",
-  "team": "OKC",
-  "game": "OKC @ MIN",
-  "stat": "points",
-  "line": 25,
-  "market": "25+ points",
-  "model_prob": 0.7699,
-  "books": {
-   "neds": 1.2
-  },
-  "best_price": 1.2,
-  "fair_price": 1.3,
-  "questionable": false,
-  "hits": 24,
-  "games": 29
- },
- {
-  "leg_id": "jaden_mcdaniels_threes1",
-  "player": "Jaden McDaniels",
-  "team": "MIN",
-  "game": "OKC @ MIN",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7653,
-  "books": {
-   "tab": 1.21,
-   "neds": 1.19
-  },
-  "best_price": 1.21,
-  "fair_price": 1.29,
-  "questionable": false,
-  "hits": 24,
-  "games": 30
  },
  {
   "leg_id": "nikola_jokic_threes1",
@@ -165,50 +77,16 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.7408,
+  "model_prob": 0.7409,
   "books": {
    "tab": 1.29,
    "neds": 1.3
   },
   "best_price": 1.3,
-  "fair_price": 1.36,
+  "fair_price": 1.35,
   "questionable": false,
   "hits": 24,
   "games": 28
- },
- {
-  "leg_id": "yaxel_lendeborg_points15",
-  "player": "Yaxel Lendeborg",
-  "team": "GS",
-  "game": "DEN @ GS",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.7375,
-  "books": {
-   "neds": 1.3
-  },
-  "best_price": 1.3,
-  "fair_price": 1.43,
-  "questionable": false,
-  "hits": 19,
-  "games": 30
- },
- {
-  "leg_id": "rudy_gobert_rebounds8",
-  "player": "Rudy Gobert",
-  "team": "MIN",
-  "game": "OKC @ MIN",
-  "stat": "rebounds",
-  "line": 8,
-  "market": "8+ rebounds",
-  "model_prob": 0.734,
-  "books": null,
-  "best_price": null,
-  "fair_price": 1.2,
-  "questionable": false,
-  "hits": 20,
-  "games": 29
  },
  {
   "leg_id": "cameron_johnson_points10",
@@ -218,13 +96,13 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.7299,
+  "model_prob": 0.7296,
   "books": {
    "tab": 1.36,
    "neds": 1.28
   },
   "best_price": 1.36,
-  "fair_price": 1.25,
+  "fair_price": 1.24,
   "questionable": false,
   "hits": 17,
   "games": 25
@@ -237,7 +115,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.7296,
+  "model_prob": 0.7292,
   "books": {
    "tab": 1.33,
    "neds": 1.3
@@ -249,22 +127,6 @@
   "games": 28
  },
  {
-  "leg_id": "aday_mara_rebounds6",
-  "player": "Aday Mara",
-  "team": "OKC",
-  "game": "OKC @ MIN",
-  "stat": "rebounds",
-  "line": 6,
-  "market": "6+ rebounds",
-  "model_prob": 0.7253,
-  "books": null,
-  "best_price": null,
-  "fair_price": 1.26,
-  "questionable": false,
-  "hits": 18,
-  "games": 25
- },
- {
   "leg_id": "christian_braun_assists2",
   "player": "Christian Braun",
   "team": "DEN",
@@ -272,53 +134,33 @@
   "stat": "assists",
   "line": 2,
   "market": "2+ assists",
-  "model_prob": 0.7172,
+  "model_prob": 0.716,
   "books": {
    "tab": 1.36,
    "neds": 1.33
   },
   "best_price": 1.36,
-  "fair_price": 1.25,
+  "fair_price": 1.24,
   "questionable": false,
   "hits": 21,
   "games": 27
  },
  {
-  "leg_id": "ayo_dosunmu_points15",
-  "player": "Ayo Dosunmu",
-  "team": "MIN",
-  "game": "OKC @ MIN",
+  "leg_id": "yaxel_lendeborg_points15",
+  "player": "Yaxel Lendeborg",
+  "team": "GS",
+  "game": "DEN @ GS",
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7155,
+  "model_prob": 0.7064,
   "books": {
-   "tab": 1.3,
-   "neds": 1.32
-  },
-  "best_price": 1.32,
-  "fair_price": 1.41,
-  "questionable": false,
-  "hits": 21,
-  "games": 31
- },
- {
-  "leg_id": "jaden_mcdaniels_points15",
-  "player": "Jaden McDaniels",
-  "team": "MIN",
-  "game": "OKC @ MIN",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.7147,
-  "books": {
-   "tab": 1.3,
    "neds": 1.3
   },
   "best_price": 1.3,
-  "fair_price": 1.35,
+  "fair_price": 1.4,
   "questionable": false,
-  "hits": 18,
+  "hits": 19,
   "games": 30
  },
  {
@@ -329,7 +171,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.7014,
+  "model_prob": 0.7038,
   "books": {
    "tab": 1.34,
    "neds": 1.35
@@ -341,22 +183,6 @@
   "games": 27
  },
  {
-  "leg_id": "isaiah_hartenstein_rebounds10",
-  "player": "Isaiah Hartenstein",
-  "team": "OKC",
-  "game": "OKC @ MIN",
-  "stat": "rebounds",
-  "line": 10,
-  "market": "10+ rebounds",
-  "model_prob": 0.6428,
-  "books": null,
-  "best_price": null,
-  "fair_price": 1.5,
-  "questionable": false,
-  "hits": 19,
-  "games": 28
- },
- {
   "leg_id": "jamal_murray_threes2",
   "player": "Jamal Murray",
   "team": "DEN",
@@ -364,7 +190,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.6396,
+  "model_prob": 0.6405,
   "books": {
    "tab": 1.3,
    "neds": 1.24
@@ -376,23 +202,41 @@
   "games": 27
  },
  {
-  "leg_id": "min_win",
-  "player": "Minnesota Timberwolves",
-  "team": "MIN",
-  "game": "OKC @ MIN",
-  "stat": "win",
-  "line": 1,
-  "market": "Minnesota Timberwolves to win",
-  "model_prob": 0.6254,
+  "leg_id": "stephen_curry_points25",
+  "player": "Stephen Curry",
+  "team": "GS",
+  "game": "DEN @ GS",
+  "stat": "points",
+  "line": 25,
+  "market": "25+ points",
+  "model_prob": 0.6249,
   "books": {
-   "tab": 1.58,
-   "neds": 1.55
+   "neds": 1.53
   },
-  "best_price": 1.58,
-  "fair_price": 1.6,
+  "best_price": 1.53,
+  "fair_price": 1.73,
   "questionable": false,
-  "hits": 0,
-  "games": 0
+  "hits": 10,
+  "games": 17
+ },
+ {
+  "leg_id": "stephen_curry_threes3",
+  "player": "Stephen Curry",
+  "team": "GS",
+  "game": "DEN @ GS",
+  "stat": "threes",
+  "line": 3,
+  "market": "3+ threes",
+  "model_prob": 0.6159,
+  "books": {
+   "tab": 1.22,
+   "neds": 1.19
+  },
+  "best_price": 1.22,
+  "fair_price": 1.53,
+  "questionable": false,
+  "hits": 14,
+  "games": 17
  },
  {
   "leg_id": "den_win",
@@ -402,51 +246,16 @@
   "stat": "win",
   "line": 1,
   "market": "Denver Nuggets to win",
-  "model_prob": 0.6253,
+  "model_prob": 0.6159,
   "books": {
    "tab": 1.56,
    "neds": 1.55
   },
   "best_price": 1.56,
-  "fair_price": 1.6,
+  "fair_price": 1.62,
   "questionable": false,
   "hits": 0,
   "games": 0
- },
- {
-  "leg_id": "rudy_gobert_rebounds10",
-  "player": "Rudy Gobert",
-  "team": "MIN",
-  "game": "OKC @ MIN",
-  "stat": "rebounds",
-  "line": 10,
-  "market": "10+ rebounds",
-  "model_prob": 0.5689,
-  "books": null,
-  "best_price": null,
-  "fair_price": 1.47,
-  "questionable": false,
-  "hits": 18,
-  "games": 29
- },
- {
-  "leg_id": "shai_gilgeous-alexander_points30",
-  "player": "Shai Gilgeous-Alexander",
-  "team": "OKC",
-  "game": "OKC @ MIN",
-  "stat": "points",
-  "line": 30,
-  "market": "30+ points",
-  "model_prob": 0.5522,
-  "books": {
-   "tab": 1.5,
-   "neds": 1.55
-  },
-  "best_price": 1.55,
-  "fair_price": 1.69,
-  "questionable": false,
-  "hits": 18,
-  "games": 29
  },
  {
   "leg_id": "jamal_murray_points25",
@@ -456,7 +265,7 @@
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.4958,
+  "model_prob": 0.4993,
   "books": {
    "tab": 1.75,
    "neds": 1.98
@@ -468,40 +277,6 @@
   "games": 27
  },
  {
-  "leg_id": "jaden_mcdaniels_rebounds6",
-  "player": "Jaden McDaniels",
-  "team": "MIN",
-  "game": "OKC @ MIN",
-  "stat": "rebounds",
-  "line": 6,
-  "market": "6+ rebounds",
-  "model_prob": 0.4944,
-  "books": {
-   "neds": 1.75
-  },
-  "best_price": 1.75,
-  "fair_price": 1.87,
-  "questionable": false,
-  "hits": 20,
-  "games": 30
- },
- {
-  "leg_id": "aday_mara_rebounds8",
-  "player": "Aday Mara",
-  "team": "OKC",
-  "game": "OKC @ MIN",
-  "stat": "rebounds",
-  "line": 8,
-  "market": "8+ rebounds",
-  "model_prob": 0.4927,
-  "books": null,
-  "best_price": null,
-  "fair_price": 1.7,
-  "questionable": false,
-  "hits": 12,
-  "games": 25
- },
- {
   "leg_id": "nikola_jokic_points25",
   "player": "Nikola Jokic",
   "team": "DEN",
@@ -509,7 +284,7 @@
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.4855,
+  "model_prob": 0.4828,
   "books": {
    "neds": 1.9,
    "tab": 1.65
@@ -528,34 +303,15 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.4847,
+  "model_prob": 0.4321,
   "books": {
    "tab": 2.0,
    "neds": 1.94
   },
   "best_price": 2.0,
-  "fair_price": 2.12,
+  "fair_price": 2.14,
   "questionable": false,
   "hits": 13,
   "games": 30
- },
- {
-  "leg_id": "ayo_dosunmu_points20",
-  "player": "Ayo Dosunmu",
-  "team": "MIN",
-  "game": "OKC @ MIN",
-  "stat": "points",
-  "line": 20,
-  "market": "20+ points",
-  "model_prob": 0.4291,
-  "books": {
-   "tab": 2.1,
-   "neds": 2.0
-  },
-  "best_price": 2.1,
-  "fair_price": 2.22,
-  "questionable": false,
-  "hits": 12,
-  "games": 31
  }
 ]

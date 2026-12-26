@@ -3,69 +3,69 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "jaden_mcdaniels_rebounds4",
-   "yaxel_lendeborg_points15",
+   "stephen_curry_points20",
    "cameron_johnson_points10",
-   "min_win"
+   "nikola_jokic_points20",
+   "christian_braun_assists2"
   ],
-  "legs_text": "Jaden McDaniels 4+ rebounds; Yaxel Lendeborg 15+ points; Cameron Johnson 10+ points; Minnesota Timberwolves Minnesota Timberwolves to win",
-  "est_hit": 0.2979,
-  "break_even": 3.36,
-  "priced_legs": "3 of 4",
-  "known_price": 2.68,
-  "fair_multi": 3.5,
-  "est_price": 3.02,
-  "book_prices": null,
-  "best_book": null,
-  "best_book_price": null,
-  "verdict": "check",
-  "value": null,
-  "landed": null
+  "legs_text": "Stephen Curry 20+ points; Cameron Johnson 10+ points; Nikola Jokic 20+ points; Christian Braun 2+ assists",
+  "est_hit": 0.3213,
+  "break_even": 3.11,
+  "priced_legs": "4 of 4",
+  "known_price": 2.8,
+  "fair_multi": 2.98,
+  "est_price": 3.03,
+  "book_prices": {
+   "tab": 3.03,
+   "neds": 2.59
+  },
+  "best_book": "tab",
+  "best_book_price": 3.03,
+  "verdict": "marginal",
+  "value": -0.0265
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "jaden_mcdaniels_rebounds4",
    "jamal_murray_threes1",
-   "den_win"
+   "christian_braun_assists2",
+   "yaxel_lendeborg_points15"
   ],
-  "legs_text": "Jaden McDaniels 4+ rebounds; Jamal Murray 1+ threes; Denver Nuggets Denver Nuggets to win",
-  "est_hit": 0.4604,
-  "break_even": 2.17,
-  "priced_legs": "1 of 3",
-  "known_price": 1.56,
-  "fair_multi": 2.48,
-  "est_price": 2.05,
+  "legs_text": "Jamal Murray 1+ threes; Christian Braun 2+ assists; Yaxel Lendeborg 15+ points",
+  "est_hit": 0.4417,
+  "break_even": 2.26,
+  "priced_legs": "2 of 3",
+  "known_price": 1.76,
+  "fair_multi": 2.21,
+  "est_price": 2.04,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": null
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "christian_braun_assists2",
+   "jamal_murray_points20",
    "den_win"
   ],
-  "legs_text": "Christian Braun 2+ assists; Denver Nuggets Denver Nuggets to win",
-  "est_hit": 0.4567,
-  "break_even": 2.19,
+  "legs_text": "Jamal Murray 20+ points; Denver Nuggets Denver Nuggets to win",
+  "est_hit": 0.4419,
+  "break_even": 2.26,
   "priced_legs": "2 of 2",
   "known_price": 2.11,
-  "fair_multi": 1.99,
-  "est_price": 2.12,
+  "fair_multi": 2.5,
+  "est_price": 2.09,
   "book_prices": {
-   "tab": 2.12,
-   "neds": 2.06
+   "neds": 2.09,
+   "tab": 2.09
   },
-  "best_book": "tab",
-  "best_book_price": 2.12,
+  "best_book": "neds",
+  "best_book_price": 2.09,
   "verdict": "skip",
-  "value": -0.0318,
-  "landed": null
+  "value": -0.0764
  }
 ]
