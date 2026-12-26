@@ -48,5 +48,12 @@
   "SAME_GAME_OTHER": 0.038,
   "WIN_VS_OPPONENT": -0.2
  },
- "rechecked_at": "2026-12-26T13:35:41.873048+11:00"
+ "rechecked_at": "2026-12-26T13:35:41.873048+11:00",
+ "final_games": [
+  "DEN @ GS",
+  "MIA @ BOS",
+  "OKC @ MIN",
+  "PHI @ LAL",
+  "SA @ NY"
+ ]
 }

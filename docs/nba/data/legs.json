@@ -46,7 +46,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401909101",
-  "athlete_id": "3975"
+  "athlete_id": "3975",
+  "actual": 4.0,
+  "landed": true,
+  "minutes_played": 30,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 3.0 threes tonight, needs 1+. This season 3.2 a game over 27 games; last season 3.2 over 77. Faster game expected (+2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 3.5), so they're expected to score more (+3%). GS gives up less to his position than average (-7%). Bookies' line: 2.5.",
@@ -95,7 +100,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401909101",
-  "athlete_id": "3936299"
+  "athlete_id": "3936299",
+  "actual": 5.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 28.4 points tonight, needs 20+. This season 29.1 a game over 17 games; last season 26.5 over 45. Curry averaged 30.5 in the 13 games with Green (29.1 across all 17), so he's predicted 1.1 points more tonight. Faster game expected (+2% for pace). Tonight's line is 6 points tougher than his team's usual (underdogs by 3.5), so they're expected to score less (-2%). DEN gives up more to his position than average (+5%). Bookies' line: 26.5.",
@@ -150,7 +160,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401909101",
-  "athlete_id": "3975"
+  "athlete_id": "3975",
+  "actual": 23.0,
+  "landed": true,
+  "minutes_played": 30,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.4 threes tonight, needs 1+. This season 1.3 a game over 28 games; last season 1.7 over 66. Faster game expected (+2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 3.5), so they're expected to score more (+3%). GS gives up more to his position than average (+17%). Bookies' line: 1.5.",
@@ -205,7 +220,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401909101",
-  "athlete_id": "3112335"
+  "athlete_id": "3112335",
+  "actual": 0.0,
+  "landed": false,
+  "minutes_played": 36,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 12.4 points tonight, needs 10+. This season 12.1 a game over 25 games; last season 12.2 over 54. Plays better on the road: 0.5 points more predicted. Faster game expected (+2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 3.5), so they're expected to score more (+2%). GS gives up less to his position than average (-14%). Bookies' line: 13.5.",
@@ -260,7 +280,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401909101",
-  "athlete_id": "3138196"
+  "athlete_id": "3138196",
+  "actual": 15.0,
+  "landed": true,
+  "minutes_played": 32,
+  "expected_minutes": 28,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 24.3 points tonight, needs 20+. This season 23.3 a game over 28 games; last season 27.3 over 66. Jokic averaged 24.3 in the 25 games without Hachimura (23.3 across all 28), so he's predicted 0.8 points more tonight. Plays a bit worse on the road: 1.1 points fewer predicted. Faster game expected (+2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 3.5), so they're expected to score more (+2%). Bookies' line: 24.5.",
@@ -315,7 +340,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401909101",
-  "athlete_id": "3112335"
+  "athlete_id": "3112335",
+  "actual": 22.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.4 assists tonight, needs 2+. This season 2.6 a game over 27 games; last season 2.7 over 44. Faster game expected (+2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 3.5), so they're expected to score more (+1%). GS gives up less to his position than average (-6%). Bookies' line: 2.5.",
@@ -370,7 +400,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401909101",
-  "athlete_id": "4431767"
+  "athlete_id": "4431767",
+  "actual": 0.0,
+  "landed": false,
+  "minutes_played": 30,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 18.3 points tonight, needs 15+. This season 18.3 a game over 30 games. Lendeborg averaged 17.2 in the 22 games with Green (18.3 across all 30), so he's predicted 0.9 points fewer tonight. Plays better at home: 0.7 points more predicted. Faster game expected (+2% for pace). Tonight's line is 6 points tougher than his team's usual (underdogs by 3.5), so they're expected to score less (-2%). Bookies' line: 18.5.",
@@ -423,7 +458,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401909101",
-  "athlete_id": "5175737"
+  "athlete_id": "5175737",
+  "actual": 15.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 24.7 points tonight, needs 20+. This season 26.1 a game over 27 games; last season 24.8 over 77. Murray averaged 25.6 in the 23 games with Gordon (26.1 across all 27), so he's predicted 0.4 points fewer tonight. Plays better on the road: 0.7 points more predicted. Faster game expected (+2% for pace). Tonight's line is 5 points easier than his team's usual (favourites by 3.5), so they're expected to score more (+2%). GS gives up less to his position than average (-2%). Bookies' line: 23.5.",
@@ -478,7 +518,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401909101",
-  "athlete_id": "3936299"
+  "athlete_id": "3936299",
+  "actual": 27.0,
+  "landed": true,
+  "minutes_played": 37,
+  "expected_minutes": 36,
+  "minutes_flag": null
  },
  {
   "why": "Denver Nuggets are 3.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 62% chance to win, fair price $1.62. Pays $1.56 at TAB.",
@@ -533,6 +578,8 @@
   "step_up": false,
   "note": "3.5-point favourite",
   "event_id": "401909101",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 1,
+  "landed": true
  }
 ]
