@@ -50,5 +50,10 @@
   "SAME_GAME_OTHER": 0.038,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-27T09:38:00+11:00"
+ "recheck_at": "2026-12-27T09:38:00+11:00",
+ "final_games": [
+  "MIA @ BOS",
+  "PHI @ LAL",
+  "SA @ NY"
+ ]
 }
