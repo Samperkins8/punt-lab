@@ -43,31 +43,31 @@
   "game": "TOR @ ORL",
   "tip": "11:00am",
   "start": "2026-12-27T11:00:00+11:00",
-  "favourite": "ORL",
-  "spread": -4.5,
-  "total": 215.5,
-  "fav_win_prob": 0.646,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "DET @ CHI",
   "tip": "12:00pm",
   "start": "2026-12-27T12:00:00+11:00",
-  "favourite": "DET",
-  "spread": -4.5,
-  "total": 225.5,
-  "fav_win_prob": 0.646,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "PHX @ DAL",
   "tip": "12:00pm",
   "start": "2026-12-27T12:00:00+11:00",
-  "favourite": "DAL",
-  "spread": -2.5,
-  "total": 220.5,
-  "fav_win_prob": 0.583,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  },
  {
   "game": "MEM @ LAC",

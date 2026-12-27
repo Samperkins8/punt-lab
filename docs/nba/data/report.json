@@ -1,15 +1,15 @@
 {
  "slate_date": "2026-12-27",
- "headline": "3-leg $2+: Duncan Robinson 1+ threes; Cameron Boozer 2+ assists; Norman Powell 20+ points — about 45% to land, est. price $2.10. No app prices every leg yet: worth it at $2.24+. Note: only 6 legs are 80%+ likely at $1.15+, so the long multi is short.",
- "injuries": "Aaron Wiggins (Out), Mouhamed Gueye (Out), Cj Mccollum (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out), Nolan Traore (Out), Kon Knueppel (Out), Patrick Williams (Out), Jalen Smith (Out), Kyrie Irving (Out), Jett Howard (Out) and others",
- "graded": "Yesterday: 8 of 10 legs landed; 4-leg $3+ missed, 3-leg $2+ missed, Second pick landed.",
- "next_run": "Late check 11:34am — DET @ CHI, PHX @ DAL: no new outs; 2 new legs worth a look; prices refreshed",
+ "headline": "3-leg $2+: Cameron Boozer 2+ assists; Derrick Jones Jr. 1+ threes; Cam Spencer 15+ points — about 48% to land, est. price $2.19. No app prices every leg yet: worth it at $2.07+. Note: 3-leg $2+ shares 2 players with 4-leg $3+: the slate is thin; only 2 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "injuries": "Aaron Wiggins (Out), Mouhamed Gueye (Out), Cj Mccollum (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out), Nolan Traore (Out), Kon Knueppel (Out), Jalen Smith (Out), Patrick Williams (Out), Tobi Lawal (Out), Kyrie Irving (Out) and others",
+ "graded": "",
+ "next_run": "Re-checked 12:51pm: 3 multi(s) changed: 4-leg $3+, 3-leg $2+, Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (3 games, 150 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-27T11:06:55.300960+11:00",
+ "updated_at": "2026-12-27T12:51:23.103513+11:00",
  "inj_snapshot": {
   "aaron wiggins": "Out",
   "mouhamed gueye": "Out",
@@ -22,14 +22,14 @@
   "grayson allen": "Day-To-Day",
   "coby white": "Day-To-Day",
   "kon knueppel": "Out",
-  "noa essengue": "Day-To-Day",
-  "patrick williams": "Out",
   "jalen smith": "Out",
-  "tobi lawal": "Day-To-Day",
+  "patrick williams": "Out",
+  "tobi lawal": "Out",
   "kyrie irving": "Out",
   "jett howard": "Out",
   "dereck lively ii": "Out",
   "p.j. washington": "Out",
+  "john collins": "Out",
   "cade cunningham": "Out",
   "jalen duren": "Out",
   "taurean prince": "Out",
@@ -46,6 +46,7 @@
   "ty jerome": "Out",
   "gg jackson": "Out",
   "richie saunders": "Out",
+  "kevin porter jr.": "Out",
   "jase richardson": "Out",
   "franz wagner": "Out",
   "paolo banchero": "Out",
@@ -53,7 +54,7 @@
   "noah penda": "Out",
   "jonathan isaac": "Out",
   "izaiyah nelson": "Out",
-  "collin gillespie": "Out",
+  "ryan dunn": "Day-To-Day",
   "dillon brooks": "Out",
   "koa peat": "Out",
   "mark williams": "Out",
@@ -79,16 +80,12 @@
   "SAME_GAME_OTHER": 0.038,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-28T09:38:00+11:00",
- "final_games": [
-  "CHA @ ATL",
-  "POR @ WSH"
- ],
- "late_refreshes": 1,
+ "rechecked_at": "2026-12-27T12:51:23.103513+11:00",
  "late_checked": [
   "DET @ CHI",
   "PHX @ DAL"
  ],
+ "late_refreshes": 1,
  "late_log": [
   "11:34am DET @ CHI, PHX @ DAL: no new outs; 2 new legs worth a look; prices refreshed"
  ]
