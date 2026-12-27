@@ -46,7 +46,12 @@
   "step_up": false,
   "note": "started his last 2 games",
   "event_id": "401910194",
-  "athlete_id": "4433083"
+  "athlete_id": "4433083",
+  "actual": 11.0,
+  "landed": true,
+  "minutes_played": 31,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 18.3 points tonight, needs 10+. This season 14.0 a game over 32 games; last season 11.1 over 72. Spencer averaged 16.7 in the 13 games without Jerome (14.0 across all 32), so he's predicted 1.9 points more tonight. Slower game expected (-1% for pace). Tonight's line is 6 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+2%). LAC gives up more to his position than average (+6%). Expected minutes 33 vs his usual 26.2. Bookies' line: 15.5.",
@@ -95,7 +100,12 @@
   "step_up": false,
   "note": "started his last 2 games",
   "event_id": "401910194",
-  "athlete_id": "4433083"
+  "athlete_id": "4433083",
+  "actual": 20.0,
+  "landed": true,
+  "minutes_played": 31,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 3.5 assists tonight, needs 2+. This season 5.2 a game over 18 games. Slower game expected (-1% for pace). Tonight's line is 6 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+1%). LAC gives up more to his position than average (+2%). Expected minutes 20.5 vs his usual 29.6. Bookies' line: 3.5.",
@@ -144,7 +154,12 @@
   "step_up": false,
   "note": "came off the bench in his last 2 games",
   "event_id": "401910194",
-  "athlete_id": "5041935"
+  "athlete_id": "5041935",
+  "actual": 1.0,
+  "landed": false,
+  "minutes_played": 20,
+  "expected_minutes": 20,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.7 threes tonight, needs 1+. This season 2.2 a game over 32 games; last season 2.0 over 72. Slower game expected (-1% for pace). Tonight's line is 6 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+4%). LAC gives up more to his position than average (+9%). Expected minutes 33 vs his usual 26.2. Bookies' line: 2.5.",
@@ -193,7 +208,12 @@
   "step_up": false,
   "note": "started his last 2 games",
   "event_id": "401910194",
-  "athlete_id": "4433083"
+  "athlete_id": "4433083",
+  "actual": 3.0,
+  "landed": true,
+  "minutes_played": 31,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.7 threes tonight, needs 1+. This season 2.7 a game over 31 games; last season 1.5 over 62. Coward averaged 3.8 in the 13 games without Jerome (2.7 across all 31), so he's predicted 0.8 threes more tonight. Slower game expected (-1% for pace). Tonight's line is 6 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+4%). Bookies' line: 2.5.",
@@ -242,7 +262,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910194",
-  "athlete_id": "4903027"
+  "athlete_id": "4903027",
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 28,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.7 threes tonight, needs 1+. This season 1.5 a game over 24 games; last season 1.1 over 51. Jones averaged 3.5 in the 2 games without Hachimura (1.5 across all 24), so he's predicted 0.6 threes more tonight. Slower game expected (-1% for pace). Tonight's line is 6 points tougher than his team's usual (underdogs by 9.5), so they're expected to score less (-4%). MEM gives up less to his position than average (-8%).",
@@ -291,7 +316,9 @@
   "step_up": false,
   "note": "",
   "event_id": "401910194",
-  "athlete_id": "3936099"
+  "athlete_id": "3936099",
+  "actual": null,
+  "landed": null
  },
  {
   "why": "Predicted 20.1 points tonight, needs 15+. This season 17.9 a game over 31 games; last season 13.6 over 62. Coward averaged 22.1 in the 13 games without Jerome (17.9 across all 31), so he's predicted 3.0 points more tonight. Plays a bit worse on the road: 1.0 points fewer predicted. Slower game expected (-1% for pace). Tonight's line is 6 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+2%). LAC gives up more to his position than average (+2%). Bookies' line: 19.5.",
@@ -340,7 +367,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910194",
-  "athlete_id": "4903027"
+  "athlete_id": "4903027",
+  "actual": 15.0,
+  "landed": true,
+  "minutes_played": 28,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.4 threes tonight, needs 1+. This season 1.8 a game over 32 games; last season 1.9 over 69. Wells averaged 1.3 in the 13 games without Jerome (1.8 across all 32), so he's predicted 0.3 threes fewer tonight. Slower game expected (-1% for pace). Tonight's line is 6 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+4%).",
@@ -389,7 +421,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910194",
-  "athlete_id": "5112087"
+  "athlete_id": "5112087",
+  "actual": 0.0,
+  "landed": false,
+  "minutes_played": 25,
+  "expected_minutes": 25,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 12.6 points tonight, needs 10+. This season 15.8 a game over 18 games. Boozer averaged 17.9 in the 7 games without Jerome (15.8 across all 18), so he's predicted 1.2 points more tonight. Plays better on the road: 1.1 points more predicted. Slower game expected (-1% for pace). Tonight's line is 6 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+2%). Expected minutes 20.5 vs his usual 29.6. Bookies' line: 12.5.",
@@ -438,7 +475,12 @@
   "step_up": false,
   "note": "came off the bench in his last 2 games",
   "event_id": "401910194",
-  "athlete_id": "5041935"
+  "athlete_id": "5041935",
+  "actual": 11.0,
+  "landed": true,
+  "minutes_played": 20,
+  "expected_minutes": 20,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.4 threes tonight, needs 1+. This season 1.3 a game over 13 games; last season 1.7 over 79. Slower game expected (-1% for pace). Tonight's line is 6 points tougher than his team's usual (underdogs by 9.5), so they're expected to score less (-4%). MEM gives up less to his position than average (-3%). Bookies' line: 1.5.",
@@ -487,7 +529,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910194",
-  "athlete_id": "3913176"
+  "athlete_id": "3913176",
+  "actual": 2.0,
+  "landed": true,
+  "minutes_played": 29,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 18.3 points tonight, needs 15+. This season 14.0 a game over 32 games; last season 11.1 over 72. Spencer averaged 16.7 in the 13 games without Jerome (14.0 across all 32), so he's predicted 1.9 points more tonight. Slower game expected (-1% for pace). Tonight's line is 6 points easier than his team's usual (favourites by 9.5), so they're expected to score more (+2%). LAC gives up more to his position than average (+6%). Expected minutes 33 vs his usual 26.2. Bookies' line: 15.5.",
@@ -536,7 +583,12 @@
   "step_up": true,
   "note": "started his last 2 games",
   "event_id": "401910194",
-  "athlete_id": "4433083"
+  "athlete_id": "4433083",
+  "actual": 20.0,
+  "landed": true,
+  "minutes_played": 31,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Memphis Grizzlies are 9.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 77% chance to win, fair price $1.31. Pays $1.26 at Neds.",
@@ -591,6 +643,8 @@
   "step_up": false,
   "note": "9.5-point favourite",
   "event_id": "401910194",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 1,
+  "landed": true
  }
 ]

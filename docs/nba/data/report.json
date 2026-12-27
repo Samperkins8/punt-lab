@@ -88,5 +88,15 @@
  "late_refreshes": 1,
  "late_log": [
   "11:34am DET @ CHI, PHX @ DAL: no new outs; 2 new legs worth a look; prices refreshed"
+ ],
+ "final_games": [
+  "CHA @ ATL",
+  "DET @ CHI",
+  "IND @ UTAH",
+  "MEM @ LAC",
+  "NO @ BKN",
+  "PHX @ DAL",
+  "POR @ WSH",
+  "TOR @ ORL"
  ]
 }
