@@ -3147,5 +3147,32 @@
   "landed": false,
   "verdict": "check",
   "price": 2.2
+ },
+ {
+  "slate_date": "2026-12-26",
+  "multi": "4-leg $3+",
+  "legs": "Stephen Curry 20+ points; Cameron Johnson 10+ points; Nikola Jokic 20+ points; Christian Braun 2+ assists",
+  "est_hit": 0.3213,
+  "landed": false,
+  "verdict": "marginal",
+  "price": 3.03
+ },
+ {
+  "slate_date": "2026-12-26",
+  "multi": "3-leg $2+",
+  "legs": "Jamal Murray 1+ threes; Christian Braun 2+ assists; Yaxel Lendeborg 15+ points",
+  "est_hit": 0.4417,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.04
+ },
+ {
+  "slate_date": "2026-12-26",
+  "multi": "Second pick",
+  "legs": "Jamal Murray 20+ points; Denver Nuggets Denver Nuggets to win",
+  "est_hit": 0.4419,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.09
  }
 ]

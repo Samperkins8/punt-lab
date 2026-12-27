@@ -1,8 +1,8 @@
 [
  {
-  "game": "SA @ NY",
-  "tip": "4:00am",
-  "start": "2026-12-26T04:00:00+11:00",
+  "game": "POR @ WSH",
+  "tip": "5:00am",
+  "start": "2026-12-27T05:00:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -10,9 +10,9 @@
   "status": "Started"
  },
  {
-  "game": "MIA @ BOS",
-  "tip": "6:30am",
-  "start": "2026-12-26T06:30:00+11:00",
+  "game": "CHA @ ATL",
+  "tip": "7:30am",
+  "start": "2026-12-27T07:30:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -20,9 +20,9 @@
   "status": "Started"
  },
  {
-  "game": "PHI @ LAL",
+  "game": "IND @ UTAH",
   "tip": "9:00am",
-  "start": "2026-12-26T09:00:00+11:00",
+  "start": "2026-12-27T09:00:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -30,23 +30,53 @@
   "status": "Started"
  },
  {
-  "game": "OKC @ MIN",
+  "game": "NO @ BKN",
+  "tip": "10:00am",
+  "start": "2026-12-27T10:00:00+11:00",
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
+ },
+ {
+  "game": "TOR @ ORL",
+  "tip": "11:00am",
+  "start": "2026-12-27T11:00:00+11:00",
+  "favourite": "ORL",
+  "spread": -4.5,
+  "total": 215.5,
+  "fav_win_prob": 0.646,
+  "status": "Analysed"
+ },
+ {
+  "game": "DET @ CHI",
   "tip": "12:00pm",
-  "start": "2026-12-26T12:00:00+11:00",
-  "favourite": null,
-  "spread": null,
-  "total": null,
-  "fav_win_prob": null,
-  "status": "Started"
+  "start": "2026-12-27T12:00:00+11:00",
+  "favourite": "DET",
+  "spread": -4.5,
+  "total": 225.5,
+  "fav_win_prob": 0.646,
+  "status": "Analysed"
  },
  {
-  "game": "DEN @ GS",
+  "game": "PHX @ DAL",
+  "tip": "12:00pm",
+  "start": "2026-12-27T12:00:00+11:00",
+  "favourite": "DAL",
+  "spread": -2.5,
+  "total": 220.5,
+  "fav_win_prob": 0.583,
+  "status": "Analysed"
+ },
+ {
+  "game": "MEM @ LAC",
   "tip": "2:30pm",
-  "start": "2026-12-26T14:30:00+11:00",
-  "favourite": "DEN",
-  "spread": -3.5,
-  "total": 236.5,
-  "fav_win_prob": 0.615,
+  "start": "2026-12-27T14:30:00+11:00",
+  "favourite": "MEM",
+  "spread": -9.5,
+  "total": 222.5,
+  "fav_win_prob": 0.786,
   "status": "Analysed"
  }
 ]

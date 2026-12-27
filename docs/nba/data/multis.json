@@ -3,72 +3,88 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "stephen_curry_points20",
-   "cameron_johnson_points10",
-   "nikola_jokic_points20",
-   "christian_braun_assists2"
+   "cam_spencer_threes1",
+   "matas_buzelis_points10",
+   "rj_barrett_points15",
+   "norman_powell_points20"
   ],
-  "legs_text": "Stephen Curry 20+ points; Cameron Johnson 10+ points; Nikola Jokic 20+ points; Christian Braun 2+ assists",
-  "est_hit": 0.3213,
-  "break_even": 3.11,
-  "priced_legs": "4 of 4",
-  "known_price": 2.8,
-  "fair_multi": 2.98,
-  "est_price": 3.03,
-  "book_prices": {
-   "tab": 3.03,
-   "neds": 2.59
-  },
-  "best_book": "tab",
-  "best_book_price": 3.03,
-  "verdict": "marginal",
-  "value": -0.0265,
-  "landed": false
+  "legs_text": "Cam Spencer 1+ threes; Matas Buzelis 10+ points; RJ Barrett 15+ points; Norman Powell 20+ points",
+  "est_hit": 0.2952,
+  "break_even": 3.39,
+  "priced_legs": "2 of 4",
+  "known_price": 2.06,
+  "fair_multi": null,
+  "est_price": 3.0,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "jamal_murray_threes1",
-   "christian_braun_assists2",
-   "yaxel_lendeborg_points15"
+   "duncan_robinson_threes1",
+   "cameron_boozer_assists2",
+   "norman_powell_points20"
   ],
-  "legs_text": "Jamal Murray 1+ threes; Christian Braun 2+ assists; Yaxel Lendeborg 15+ points",
-  "est_hit": 0.4417,
-  "break_even": 2.26,
-  "priced_legs": "2 of 3",
-  "known_price": 1.76,
-  "fair_multi": 2.21,
-  "est_price": 2.04,
+  "legs_text": "Duncan Robinson 1+ threes; Cameron Boozer 2+ assists; Norman Powell 20+ points",
+  "est_hit": 0.4469,
+  "break_even": 2.24,
+  "priced_legs": "1 of 3",
+  "known_price": 1.69,
+  "fair_multi": 2.67,
+  "est_price": 2.1,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": false
+  "value": null
+ },
+ {
+  "multi": "Long multi 8+",
+  "rank": 3,
+  "leg_ids": [
+   "cam_spencer_points10",
+   "cedric_coward_threes1",
+   "norman_powell_threes1",
+   "cooper_flagg_threes1",
+   "daniss_jenkins_threes1",
+   "isaiah_joe_points10"
+  ],
+  "legs_text": "Cam Spencer 10+ points; Cedric Coward 1+ threes; Norman Powell 1+ threes; Cooper Flagg 1+ threes; Daniss Jenkins 1+ threes; Isaiah Joe 10+ points",
+  "est_hit": 0.3307,
+  "break_even": 3.02,
+  "priced_legs": "1 of 6",
+  "known_price": 1.19,
+  "fair_multi": 4.12,
+  "est_price": 2.81,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "jamal_murray_points20",
-   "den_win"
+   "kevin_huerter_assists2",
+   "john_collins_points10",
+   "cedric_coward_threes2"
   ],
-  "legs_text": "Jamal Murray 20+ points; Denver Nuggets Denver Nuggets to win",
-  "est_hit": 0.4419,
-  "break_even": 2.26,
-  "priced_legs": "2 of 2",
-  "known_price": 2.11,
-  "fair_multi": 2.5,
+  "legs_text": "Kevin Huerter 2+ assists; John Collins 10+ points; Cedric Coward 2+ threes",
+  "est_hit": 0.4147,
+  "break_even": 2.41,
+  "priced_legs": "1 of 3",
+  "known_price": 1.23,
+  "fair_multi": 2.67,
   "est_price": 2.09,
-  "book_prices": {
-   "neds": 2.09,
-   "tab": 2.09
-  },
-  "best_book": "neds",
-  "best_book_price": 2.09,
-  "verdict": "skip",
-  "value": -0.0764,
-  "landed": true
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  }
 ]
