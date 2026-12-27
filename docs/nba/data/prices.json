@@ -62,7 +62,7 @@
    "points",
    11,
    {
-    "neds": 1.92,
+    "neds": 1.94,
     "tab": 1.85
    }
   ],
@@ -87,7 +87,7 @@
    "rebounds",
    7,
    {
-    "neds": 2.05
+    "neds": 2.1
    }
   ],
   [
@@ -210,7 +210,7 @@
    "points",
    13,
    {
-    "neds": 1.87
+    "neds": 1.88
    }
   ],
   [
@@ -355,7 +355,7 @@
    "points",
    9,
    {
-    "neds": 1.9,
+    "neds": 2.0,
     "tab": 1.9
    }
   ],
@@ -381,7 +381,7 @@
    "rebounds",
    7,
    {
-    "neds": 1.75
+    "neds": 1.77
    }
   ],
   [
@@ -389,7 +389,7 @@
    "rebounds",
    7,
    {
-    "neds": 1.8
+    "neds": 1.82
    }
   ],
   [
@@ -446,7 +446,7 @@
    "rebounds",
    5,
    {
-    "neds": 1.98
+    "neds": 2.02
    }
   ],
   [
@@ -486,7 +486,7 @@
    "points",
    15,
    {
-    "neds": 1.87,
+    "neds": 1.92,
     "tab": 1.95
    }
   ],
@@ -495,7 +495,7 @@
    "points",
    12,
    {
-    "neds": 1.83
+    "neds": 1.85
    }
   ],
   [
@@ -512,7 +512,7 @@
    "assists",
    5,
    {
-    "neds": 1.7,
+    "neds": 1.78,
     "tab": 1.74
    }
   ],
@@ -521,7 +521,7 @@
    "threes",
    3,
    {
-    "neds": 2.1
+    "neds": 2.15
    }
   ],
   [
@@ -538,7 +538,7 @@
    "points",
    7,
    {
-    "neds": 1.78,
+    "neds": 1.87,
     "tab": 1.85
    }
   ],
@@ -572,7 +572,7 @@
    "threes",
    2,
    {
-    "neds": 1.95
+    "neds": 2.05
    }
   ],
   [
@@ -580,7 +580,7 @@
    "threes",
    2,
    {
-    "neds": 1.72
+    "neds": 1.73
    }
   ],
   [
@@ -588,7 +588,7 @@
    "threes",
    2,
    {
-    "neds": 1.64
+    "neds": 1.68
    }
   ],
   [
@@ -596,7 +596,7 @@
    "points",
    8,
    {
-    "neds": 1.9,
+    "neds": 1.96,
     "tab": 1.95
    }
   ],
@@ -5244,7 +5244,7 @@
    "assists",
    4,
    {
-    "neds": 1.52,
+    "neds": 1.72,
     "tab": 1.6
    }
   ],
@@ -5324,7 +5324,7 @@
    "assists",
    3,
    {
-    "neds": 1.45,
+    "neds": 1.55,
     "tab": 1.5
    }
   ],
@@ -5575,7 +5575,7 @@
    "points",
    12,
    {
-    "neds": 1.67,
+    "neds": 1.8,
     "tab": 1.85
    }
   ],
@@ -5868,7 +5868,7 @@
    "points",
    16,
    {
-    "neds": 1.68,
+    "neds": 1.83,
     "tab": 1.79
    }
   ],
@@ -7246,6 +7246,86 @@
    {
     "tab": 1.29
    }
+  ],
+  [
+   "duncan robinson",
+   "points",
+   13,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "tre jones",
+   "assists",
+   4,
+   {
+    "neds": 1.73
+   }
+  ],
+  [
+   "josh giddey",
+   "rebounds",
+   7,
+   {
+    "neds": 1.68
+   }
+  ],
+  [
+   "collin gillespie",
+   "threes",
+   2,
+   {
+    "neds": 1.64
+   }
+  ],
+  [
+   "devin booker",
+   "points",
+   29,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "collin gillespie",
+   "assists",
+   3,
+   {
+    "neds": 1.72
+   }
+  ],
+  [
+   "collin gillespie",
+   "points",
+   9,
+   {
+    "neds": 1.85
+   }
+  ],
+  [
+   "ryan dunn",
+   "rebounds",
+   4,
+   {
+    "neds": 1.75
+   }
+  ],
+  [
+   "dejounte murray",
+   "rebounds",
+   4,
+   {
+    "neds": 1.68
+   }
+  ],
+  [
+   "collin gillespie",
+   "rebounds",
+   3,
+   {
+    "neds": 1.96
+   }
   ]
  ],
  "market": [
@@ -7253,21 +7333,21 @@
    "josh giddey",
    "assists",
    7.5,
-   0.5187165775401069,
+   0.5193582887700534,
    "AU bookies"
   ],
   [
    "norman powell",
    "threes",
    2.5,
-   0.44892473118279574,
+   0.44743533856437084,
    "AU bookies"
   ],
   [
    "duncan robinson",
    "threes",
    2.5,
-   0.5286103542234333,
+   0.5292508292856297,
    "AU bookies"
   ],
   [
@@ -7288,7 +7368,7 @@
    "tre jones",
    "points",
    10.5,
-   0.4866310160427808,
+   0.48395721925133695,
    "AU bookies"
   ],
   [
@@ -7323,7 +7403,7 @@
    "john collins",
    "rebounds",
    6.5,
-   0.4533333333333333,
+   0.45035087719298245,
    "AU bookies"
   ],
   [
@@ -7365,14 +7445,14 @@
    "caleb wilson",
    "rebounds",
    4.5,
-   0.4473684210526316,
+   0.44590643274853803,
    "AU bookies"
   ],
   [
    "john collins",
    "threes",
    1.5,
-   0.4385026737967914,
+   0.4422243098713687,
    "AU bookies"
   ],
   [
@@ -7428,21 +7508,21 @@
    "caleb wilson",
    "points",
    12.5,
-   0.5006666666666666,
+   0.49832260947274354,
    "AU bookies"
   ],
   [
    "josh giddey",
    "rebounds",
-   7.5,
-   0.4533333333333333,
+   6.5,
+   0.5555555555555556,
    "AU bookies"
   ],
   [
    "john collins",
    "points",
    14.5,
-   0.48467001311961666,
+   0.4876433175517654,
    "AU bookies"
   ],
   [
@@ -7463,56 +7543,56 @@
    "kevin huerter",
    "points",
    9.5,
-   0.48930481283422456,
+   0.4899607174090693,
    "AU bookies"
   ],
   [
    "daniss jenkins",
    "assists",
    4.5,
-   0.5333333333333333,
+   0.536,
    "AU bookies"
   ],
   [
    "tre jones",
    "assists",
-   4.5,
-   0.4562334217506631,
+   3.5,
+   0.5386666666666667,
    "AU bookies"
   ],
   [
    "norman powell",
    "points",
    20.5,
-   0.5040214477211796,
+   0.5067024128686326,
    "AU bookies"
   ],
   [
    "kevin huerter",
    "assists",
    3.5,
-   0.43717277486910994,
+   0.44007179857513856,
    "AU bookies"
   ],
   [
    "isaiah joe",
    "assists",
    3.5,
-   0.4444444444444444,
+   0.4437076333628058,
    "AU bookies"
   ],
   [
    "isaac okoro",
    "points",
    6.5,
-   0.5066666666666666,
+   0.5053440571939232,
    "AU bookies"
   ],
   [
    "duncan robinson",
    "points",
-   13.5,
-   0.4866310160427808,
+   12.5,
+   0.5106951871657753,
    "AU bookies"
   ],
   [
@@ -7532,15 +7612,15 @@
   [
    "devin booker",
    "points",
-   29.5,
-   0.5,
+   28.5,
+   0.5106951871657753,
    "AU bookies"
   ],
   [
    "khaman maluach",
    "points",
    8.5,
-   0.49061662198391415,
+   0.47864164432529044,
    "AU bookies"
   ],
   [
@@ -7568,14 +7648,14 @@
    "cooper flagg",
    "rebounds",
    6.5,
-   0.5333333333333333,
+   0.5306666666666666,
    "AU bookies"
   ],
   [
    "khaman maluach",
    "rebounds",
    6.5,
-   0.5187165775401069,
+   0.516042780748663,
    "AU bookies"
   ],
   [
@@ -7596,35 +7676,35 @@
    "devin booker",
    "rebounds",
    3.5,
-   0.4613333333333334,
+   0.464,
    "AU bookies"
   ],
   [
    "caleb martin",
    "rebounds",
    3.5,
-   0.526595744680851,
+   0.5253299579019228,
    "AU bookies"
   ],
   [
    "cooper flagg",
    "assists",
    8.5,
-   0.48128342245989303,
+   0.48395721925133695,
    "AU bookies"
   ],
   [
    "zaccharie risacher",
    "rebounds",
    4.5,
-   0.47200000000000003,
+   0.4666666666666667,
    "AU bookies"
   ],
   [
    "ryan dunn",
    "rebounds",
-   4.5,
-   0.4444444444444444,
+   3.5,
+   0.5333333333333333,
    "AU bookies"
   ],
   [
@@ -7644,85 +7724,85 @@
   [
    "dejounte murray",
    "rebounds",
-   4.5,
-   0.43717277486910994,
+   3.5,
+   0.5555555555555556,
    "AU bookies"
   ],
   [
    "miles bridges",
    "rebounds",
    5.5,
-   0.5199999999999999,
+   0.5220320855614973,
    "AU bookies"
   ],
   [
    "dejounte murray",
    "points",
    14.5,
-   0.5006666666666666,
+   0.4936488413547237,
    "AU bookies"
   ],
   [
    "morez johnson",
    "points",
    11.5,
-   0.5106951871657753,
+   0.5086809269162209,
    "AU bookies"
   ],
   [
    "dejounte murray",
    "assists",
-   4.5,
-   0.4444444444444444,
+   3.5,
+   0.5437665782493368,
    "AU bookies"
   ],
   [
    "devin booker",
    "assists",
    4.5,
-   0.5466666666666666,
+   0.5353654188948307,
    "AU bookies"
   ],
   [
    "devin booker",
    "threes",
    2.5,
-   0.4385026737967914,
+   0.4325846702317291,
    "AU bookies"
   ],
   [
    "caleb martin",
    "assists",
-   3.5,
-   0.4369973190348525,
+   2.5,
+   0.6025641025641025,
    "AU bookies"
   ],
   [
    "max christie",
    "points",
    6.5,
-   0.5221932114882506,
+   0.5110966057441253,
    "AU bookies"
   ],
   [
    "zaccharie risacher",
    "points",
-   12.5,
-   0.48221890227726505,
+   11.5,
+   0.5187165775401069,
    "AU bookies"
   ],
   [
    "daniel gafford",
    "points",
    12.5,
-   0.5,
+   0.5006666666666666,
    "AU bookies"
   ],
   [
    "miles bridges",
    "threes",
    1.5,
-   0.5614973262032086,
+   0.5537216360745773,
    "AU bookies"
   ],
   [
@@ -7736,21 +7816,21 @@
    "cooper flagg",
    "threes",
    1.5,
-   0.5351351351351351,
+   0.5331502233941259,
    "AU bookies"
   ],
   [
    "jordan goodwin",
    "threes",
    1.5,
-   0.47010869565217395,
+   0.45951671341748485,
    "AU bookies"
   ],
   [
    "jordan goodwin",
    "points",
    7.5,
-   0.4919241192411924,
+   0.4839299740590989,
    "AU bookies"
   ],
   [
@@ -8288,8 +8368,8 @@
   [
    "collin gillespie",
    "assists",
-   3.5,
-   0.40644271880868976,
+   2.5,
+   0.5437665782493368,
    "AU bookies"
   ],
   [
@@ -8302,8 +8382,8 @@
   [
    "collin gillespie",
    "points",
-   9.5,
-   0.521985815602837,
+   8.5,
+   0.5066666666666666,
    "AU bookies"
   ],
   [
@@ -8374,6 +8454,20 @@
    "assists",
    2.5,
    0.38463094694250477,
+   "AU bookies"
+  ],
+  [
+   "collin gillespie",
+   "threes",
+   1.5,
+   0.5614973262032086,
+   "AU bookies"
+  ],
+  [
+   "collin gillespie",
+   "rebounds",
+   2.5,
+   0.47593582887700536,
    "AU bookies"
   ]
  ]
