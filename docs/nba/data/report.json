@@ -127,5 +127,19 @@
  "late_refreshes": 1,
  "late_log": [
   "11:54am MIN @ GS, PHI @ LAC, MEM @ LAL: no new outs; 3 new legs worth a look; prices refreshed"
+ ],
+ "final_games": [
+  "ATL @ SA",
+  "BKN @ NY",
+  "CHA @ MIA",
+  "IND @ DEN",
+  "MEM @ LAL",
+  "MIL @ ORL",
+  "MIN @ GS",
+  "OKC @ HOU",
+  "PHI @ LAC",
+  "POR @ DET",
+  "UTAH @ SAC",
+  "WSH @ CLE"
  ]
 }
