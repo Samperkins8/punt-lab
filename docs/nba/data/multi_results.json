@@ -3174,5 +3174,32 @@
   "landed": true,
   "verdict": "skip",
   "price": 2.09
+ },
+ {
+  "slate_date": "2026-12-27",
+  "multi": "4-leg $3+",
+  "legs": "Cedric Coward 1+ threes; Memphis Grizzlies Memphis Grizzlies to win; Cameron Boozer 10+ points; Cam Spencer 15+ points",
+  "est_hit": 0.3548,
+  "landed": true,
+  "verdict": "check",
+  "price": 3.32
+ },
+ {
+  "slate_date": "2026-12-27",
+  "multi": "3-leg $2+",
+  "legs": "Cameron Boozer 2+ assists; Derrick Jones Jr. 1+ threes; Cam Spencer 15+ points",
+  "est_hit": 0.484,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.19
+ },
+ {
+  "slate_date": "2026-12-27",
+  "multi": "Second pick",
+  "legs": "Jaylen Wells 1+ threes; Cam Spencer 15+ points",
+  "est_hit": 0.5343,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.05
  }
 ]

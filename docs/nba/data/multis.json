@@ -3,66 +3,88 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "cedric_coward_threes1",
-   "mem_win",
-   "cameron_boozer_points10",
-   "cam_spencer_points15"
+   "cam_spencer_threes1",
+   "nikola_jokic_points20",
+   "phi_win",
+   "stephen_curry_points25"
   ],
-  "legs_text": "Cedric Coward 1+ threes; Memphis Grizzlies Memphis Grizzlies to win; Cameron Boozer 10+ points; Cam Spencer 15+ points",
-  "est_hit": 0.3548,
-  "break_even": 2.82,
-  "priced_legs": "1 of 4",
-  "known_price": 1.26,
-  "fair_multi": 4.42,
-  "est_price": 3.32,
+  "legs_text": "Cam Spencer 1+ threes; Nikola Jokic 20+ points; Philadelphia 76ers Philadelphia 76ers to win; Stephen Curry 25+ points",
+  "est_hit": 0.3217,
+  "break_even": 3.11,
+  "priced_legs": "2 of 4",
+  "known_price": 2.01,
+  "fair_multi": 4.08,
+  "est_price": 3.02,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": true
+  "value": null
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "cameron_boozer_assists2",
-   "derrick_jones_jr_threes1",
-   "cam_spencer_points15"
+   "stephen_curry_threes1",
+   "jaden_mcdaniels_rebounds4",
+   "jamal_murray_points25"
   ],
-  "legs_text": "Cameron Boozer 2+ assists; Derrick Jones Jr. 1+ threes; Cam Spencer 15+ points",
-  "est_hit": 0.484,
-  "break_even": 2.07,
+  "legs_text": "Stephen Curry 1+ threes; Jaden McDaniels 4+ rebounds; Jamal Murray 25+ points",
+  "est_hit": 0.4811,
+  "break_even": 2.08,
   "priced_legs": "0 of 3",
   "known_price": null,
-  "fair_multi": null,
-  "est_price": 2.19,
+  "fair_multi": 2.62,
+  "est_price": 2.04,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": false
+  "value": null
+ },
+ {
+  "multi": "Long multi 8+",
+  "rank": 3,
+  "leg_ids": [
+   "cam_spencer_threes1",
+   "cedric_coward_threes1",
+   "tyrese_maxey_threes1",
+   "jamal_murray_threes1",
+   "brandin_podziemski_points10",
+   "cameron_boozer_assists2"
+  ],
+  "legs_text": "Cam Spencer 1+ threes; Cedric Coward 1+ threes; Tyrese Maxey 1+ threes; Jamal Murray 1+ threes; Brandin Podziemski 10+ points; Cameron Boozer 2+ assists",
+  "est_hit": 0.4045,
+  "break_even": 2.47,
+  "priced_legs": "2 of 6",
+  "known_price": 1.35,
+  "fair_multi": 3.69,
+  "est_price": 2.45,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "jaylen_wells_threes1",
-   "cam_spencer_points15"
+   "jaden_mcdaniels_rebounds4",
+   "tyrese_maxey_threes1",
+   "jamal_murray_points25"
   ],
-  "legs_text": "Jaylen Wells 1+ threes; Cam Spencer 15+ points",
-  "est_hit": 0.5343,
-  "break_even": 1.87,
-  "priced_legs": "0 of 2",
+  "legs_text": "Jaden McDaniels 4+ rebounds; Tyrese Maxey 1+ threes; Jamal Murray 25+ points",
+  "est_hit": 0.4508,
+  "break_even": 2.22,
+  "priced_legs": "0 of 3",
   "known_price": null,
-  "fair_multi": null,
-  "est_price": 2.05,
+  "fair_multi": 2.73,
+  "est_price": 2.12,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": false
+  "value": null
  }
 ]
