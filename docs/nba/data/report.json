@@ -3,7 +3,7 @@
  "headline": "3-leg $2+: Stephen Curry 1+ threes; Jaden McDaniels 4+ rebounds; Jamal Murray 25+ points — about 48% to land, est. price $2.04. No app prices every leg yet: worth it at $2.08+. Note: only 6 legs are 80%+ likely at $1.15+, so the long multi is short.",
  "injuries": "Corey Kispert (Out), Aaron Wiggins (Out), Mouhamed Gueye (Out), Cj Mccollum (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out), Nolan Traore (Out), Naz Reid (Out), Moussa Diabate (Out), Coby White (Out), Kon Knueppel (Out) and others",
  "graded": "Yesterday: 9 of 11 legs landed; 4-leg $3+ landed, 3-leg $2+ missed, Second pick missed.",
- "next_run": "Built 11:18am; re-checked before the first tip",
+ "next_run": "Late check 11:54am — MIN @ GS, PHI @ LAC, MEM @ LAL: no new outs; 3 new legs worth a look; prices refreshed",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (3 games, 136 credits left)",
@@ -122,5 +122,17 @@
   "SAME_GAME_OTHER": 0.038,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-29T09:38:00+11:00"
+ "recheck_at": "2026-12-29T09:38:00+11:00",
+ "final_games": [
+  "OKC @ HOU"
+ ],
+ "late_refreshes": 1,
+ "late_checked": [
+  "MEM @ LAL",
+  "MIN @ GS",
+  "PHI @ LAC"
+ ],
+ "late_log": [
+  "11:54am MIN @ GS, PHI @ LAC, MEM @ LAL: no new outs; 3 new legs worth a look; prices refreshed"
+ ]
 }

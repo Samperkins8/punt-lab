@@ -14,7 +14,7 @@
    "rebounds",
    3,
    {
-    "neds": 1.78,
+    "neds": 1.82,
     "tab": 1.73
    }
   ],
@@ -48,7 +48,7 @@
    "rebounds",
    12,
    {
-    "neds": 2.0,
+    "neds": 2.05,
     "tab": 1.95
    }
   ],
@@ -57,7 +57,7 @@
    "rebounds",
    5,
    {
-    "neds": 1.83,
+    "neds": 1.85,
     "tab": 1.85
    }
   ],
@@ -163,7 +163,7 @@
    "points",
    27,
    {
-    "neds": 1.87
+    "neds": 1.88
    }
   ],
   [
@@ -221,7 +221,7 @@
    "assists",
    4,
    {
-    "neds": 1.88
+    "neds": 1.9
    }
   ],
   [
@@ -277,7 +277,7 @@
    "points",
    18,
    {
-    "neds": 1.91,
+    "neds": 1.92,
     "tab": 1.88
    }
   ],
@@ -286,7 +286,7 @@
    "rebounds",
    5,
    {
-    "neds": 1.75
+    "neds": 1.77
    }
   ],
   [
@@ -294,7 +294,7 @@
    "rebounds",
    5,
    {
-    "neds": 1.94
+    "neds": 1.95
    }
   ],
   [
@@ -318,7 +318,7 @@
    "points",
    27,
    {
-    "neds": 1.88,
+    "neds": 1.9,
     "tab": 1.8
    }
   ],
@@ -351,7 +351,7 @@
    "threes",
    2,
    {
-    "neds": 1.92,
+    "neds": 1.98,
     "tab": 1.91
    }
   ],
@@ -369,7 +369,7 @@
    "threes",
    2,
    {
-    "neds": 1.46,
+    "neds": 1.48,
     "tab": 1.5
    }
   ],
@@ -412,7 +412,7 @@
    "assists",
    6,
    {
-    "neds": 1.77
+    "neds": 1.78
    }
   ],
   [
@@ -438,7 +438,7 @@
    "threes",
    4,
    {
-    "neds": 1.68,
+    "neds": 1.7,
     "tab": 1.72
    }
   ],
@@ -480,7 +480,7 @@
    "assists",
    4,
    {
-    "neds": 1.68
+    "neds": 1.7
    }
   ],
   [
@@ -528,7 +528,7 @@
    "rebounds",
    6,
    {
-    "neds": 1.75
+    "neds": 1.77
    }
   ],
   [
@@ -577,7 +577,7 @@
    "threes",
    3,
    {
-    "neds": 2.1
+    "neds": 2.15
    }
   ],
   [
@@ -593,7 +593,7 @@
    "assists",
    6,
    {
-    "neds": 2.02
+    "neds": 2.05
    }
   ],
   [
@@ -625,7 +625,7 @@
    "rebounds",
    4,
    {
-    "neds": 1.87
+    "neds": 1.91
    }
   ],
   [
@@ -642,7 +642,7 @@
    "rebounds",
    6,
    {
-    "neds": 1.82
+    "neds": 1.83
    }
   ],
   [
@@ -659,7 +659,7 @@
    "rebounds",
    12,
    {
-    "neds": 1.87
+    "neds": 1.94
    }
   ],
   [
@@ -2003,7 +2003,7 @@
    15,
    {
     "tab": 1.58,
-    "neds": 1.7
+    "neds": 1.82
    }
   ],
   [
@@ -2012,7 +2012,7 @@
    22,
    {
     "tab": 1.9,
-    "neds": 1.7
+    "neds": 1.83
    }
   ],
   [
@@ -3860,7 +3860,8 @@
    "points",
    17,
    {
-    "tab": 1.8
+    "tab": 1.8,
+    "neds": 1.95
    }
   ],
   [
@@ -5330,6 +5331,382 @@
    {
     "tab": 1.14
    }
+  ],
+  [
+   "jarace walker",
+   "points",
+   9,
+   {
+    "neds": 1.91
+   }
+  ],
+  [
+   "christian braun",
+   "points",
+   12,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "andrew nembhard",
+   "assists",
+   8,
+   {
+    "neds": 1.85
+   }
+  ],
+  [
+   "obi toppin",
+   "points",
+   17,
+   {
+    "neds": 1.91
+   }
+  ],
+  [
+   "jarace walker",
+   "rebounds",
+   4,
+   {
+    "neds": 1.65
+   }
+  ],
+  [
+   "max strus",
+   "points",
+   11,
+   {
+    "neds": 1.91
+   }
+  ],
+  [
+   "aaron gordon",
+   "rebounds",
+   6,
+   {
+    "neds": 1.9
+   }
+  ],
+  [
+   "vj edgecombe",
+   "rebounds",
+   6,
+   {
+    "neds": 1.82
+   }
+  ],
+  [
+   "jaylen brown",
+   "rebounds",
+   6,
+   {
+    "neds": 1.98
+   }
+  ],
+  [
+   "kobe sanders",
+   "points",
+   10,
+   {
+    "neds": 1.87
+   }
+  ],
+  [
+   "vj edgecombe",
+   "threes",
+   2,
+   {
+    "neds": 2.0
+   }
+  ],
+  [
+   "keaton wagler",
+   "threes",
+   2,
+   {
+    "neds": 1.92
+   }
+  ],
+  [
+   "brook lopez",
+   "threes",
+   2,
+   {
+    "neds": 1.82
+   }
+  ],
+  [
+   "max strus",
+   "threes",
+   2,
+   {
+    "neds": 1.58
+   }
+  ],
+  [
+   "keaton wagler",
+   "points",
+   16,
+   {
+    "neds": 1.9
+   }
+  ],
+  [
+   "brook lopez",
+   "points",
+   12,
+   {
+    "neds": 1.87
+   }
+  ],
+  [
+   "joel embiid",
+   "rebounds",
+   7,
+   {
+    "neds": 1.92
+   }
+  ],
+  [
+   "aaron gordon",
+   "points",
+   14,
+   {
+    "neds": 1.82
+   }
+  ],
+  [
+   "vj edgecombe",
+   "points",
+   14,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "jaylen brown",
+   "points",
+   23,
+   {
+    "neds": 1.92
+   }
+  ],
+  [
+   "kobe sanders",
+   "rebounds",
+   3,
+   {
+    "neds": 1.7
+   }
+  ],
+  [
+   "jaylen brown",
+   "assists",
+   4,
+   {
+    "neds": 1.7
+   }
+  ],
+  [
+   "aaron gordon",
+   "assists",
+   4,
+   {
+    "neds": 2.1
+   }
+  ],
+  [
+   "keaton wagler",
+   "assists",
+   4,
+   {
+    "neds": 1.95
+   }
+  ],
+  [
+   "joel embiid",
+   "assists",
+   4,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "joel embiid",
+   "points",
+   18,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "yanic konan niederhauser",
+   "points",
+   7,
+   {
+    "neds": 1.83
+   }
+  ],
+  [
+   "tyrese maxey",
+   "points",
+   26,
+   {
+    "neds": 1.88
+   }
+  ],
+  [
+   "max strus",
+   "rebounds",
+   5,
+   {
+    "neds": 1.78
+   }
+  ],
+  [
+   "keaton wagler",
+   "rebounds",
+   5,
+   {
+    "neds": 2.0
+   }
+  ],
+  [
+   "yanic konan niederhauser",
+   "rebounds",
+   5,
+   {
+    "neds": 1.77
+   }
+  ],
+  [
+   "dean wade",
+   "rebounds",
+   5,
+   {
+    "neds": 1.82
+   }
+  ],
+  [
+   "brook lopez",
+   "rebounds",
+   5,
+   {
+    "neds": 1.94
+   }
+  ],
+  [
+   "collin sexton",
+   "points",
+   16,
+   {
+    "neds": 1.88
+   }
+  ],
+  [
+   "quentin grimes",
+   "rebounds",
+   4,
+   {
+    "neds": 1.9
+   }
+  ],
+  [
+   "jake laravia",
+   "rebounds",
+   5,
+   {
+    "neds": 1.78
+   }
+  ],
+  [
+   "ziaire williams",
+   "rebounds",
+   3,
+   {
+    "neds": 1.87
+   }
+  ],
+  [
+   "matisse thybulle",
+   "rebounds",
+   3,
+   {
+    "neds": 1.82
+   }
+  ],
+  [
+   "quentin grimes",
+   "threes",
+   2,
+   {
+    "neds": 1.5
+   }
+  ],
+  [
+   "collin sexton",
+   "threes",
+   2,
+   {
+    "neds": 1.94
+   }
+  ],
+  [
+   "matisse thybulle",
+   "threes",
+   2,
+   {
+    "neds": 2.05
+   }
+  ],
+  [
+   "cameron boozer",
+   "points",
+   13,
+   {
+    "neds": 1.94
+   }
+  ],
+  [
+   "quentin grimes",
+   "points",
+   21,
+   {
+    "neds": 1.9
+   }
+  ],
+  [
+   "ziaire williams",
+   "points",
+   8,
+   {
+    "neds": 1.8
+   }
+  ],
+  [
+   "matisse thybulle",
+   "points",
+   8,
+   {
+    "neds": 1.92
+   }
+  ],
+  [
+   "quentin grimes",
+   "assists",
+   5,
+   {
+    "neds": 2.15
+   }
+  ],
+  [
+   "jake laravia",
+   "points",
+   9,
+   {
+    "neds": 1.85
+   }
   ]
  ],
  "market": [
@@ -5344,7 +5721,7 @@
    "andrew nembhard",
    "rebounds",
    2.5,
-   0.5240641711229947,
+   0.518716577540107,
    "AU bookies"
   ],
   [
@@ -5372,28 +5749,28 @@
    "nikola jokic",
    "rebounds",
    11.5,
-   0.4666666666666667,
+   0.4621693121693122,
    "AU bookies"
   ],
   [
    "derrick jones jr.",
    "rebounds",
    4.5,
-   0.5093833780160857,
+   0.5080250223413761,
    "AU bookies"
   ],
   [
    "kelly oubre jr.",
    "rebounds",
    4.5,
-   0.49061662198391415,
+   0.4886238190133475,
    "AU bookies"
   ],
   [
    "jamal murray",
    "rebounds",
    4.5,
-   0.4444444444444444,
+   0.44590643274853803,
    "AU bookies"
   ],
   [
@@ -5414,21 +5791,21 @@
    "obi toppin",
    "threes",
    1.5,
-   0.582010582010582,
+   0.5920524114241391,
    "AU bookies"
   ],
   [
    "kelly oubre jr.",
    "threes",
    1.5,
-   0.5675913978494624,
+   0.5660537634408602,
    "AU bookies"
   ],
   [
    "andrew nembhard",
    "threes",
    1.5,
-   0.5606681879768951,
+   0.5573611210154745,
    "AU bookies"
   ],
   [
@@ -5442,14 +5819,14 @@
    "t.j. mcconnell",
    "points",
    9.5,
-   0.5040214477211796,
+   0.5053440571939232,
    "AU bookies"
   ],
   [
    "ivica zubac",
    "rebounds",
    10.5,
-   0.5199999999999999,
+   0.5153475935828876,
    "AU bookies"
   ],
   [
@@ -5463,7 +5840,7 @@
    "jamal murray",
    "points",
    26.5,
-   0.5,
+   0.49798927613941024,
    "AU bookies"
   ],
   [
@@ -5477,21 +5854,21 @@
    "jamal murray",
    "threes",
    2.5,
-   0.5529208896396396,
+   0.5494334177927928,
    "AU bookies"
   ],
   [
    "christian braun",
    "points",
-   12.5,
-   0.47593582887700536,
+   11.5,
+   0.5106951871657753,
    "AU bookies"
   ],
   [
    "kris dunn",
    "points",
    5.5,
-   0.5106951871657753,
+   0.5100392825909306,
    "AU bookies"
   ],
   [
@@ -5512,7 +5889,7 @@
    "kris dunn",
    "assists",
    3.5,
-   0.4959785522788205,
+   0.49465594280607694,
    "AU bookies"
   ],
   [
@@ -5533,49 +5910,49 @@
    "ivica zubac",
    "points",
    15.5,
-   0.49333333333333335,
+   0.49465594280607694,
    "AU bookies"
   ],
   [
    "andrew nembhard",
    "points",
    15.5,
-   0.5013333333333333,
+   0.5006666666666666,
    "AU bookies"
   ],
   [
    "t.j. mcconnell",
    "assists",
    4.5,
-   0.5240641711229947,
+   0.5313654188948307,
    "AU bookies"
   ],
   [
    "nikola jokic",
    "points",
    24.5,
-   0.5013333333333333,
+   0.5006666666666666,
    "AU bookies"
   ],
   [
    "yaxel lendeborg",
    "points",
    17.5,
-   0.48930481283422456,
+   0.4879679144385027,
    "AU bookies"
   ],
   [
    "lamelo ball",
    "rebounds",
    4.5,
-   0.5333333333333333,
+   0.5306666666666666,
    "AU bookies"
   ],
   [
    "draymond green",
    "rebounds",
    4.5,
-   0.48128342245989303,
+   0.4806417112299465,
    "AU bookies"
   ],
   [
@@ -5596,7 +5973,7 @@
    "stephen curry",
    "points",
    26.5,
-   0.4972826086956521,
+   0.49530797101449275,
    "AU bookies"
   ],
   [
@@ -5624,21 +6001,21 @@
    "jaden mcdaniels",
    "threes",
    1.5,
-   0.47778132065627,
+   0.47132309276056744,
    "AU bookies"
   ],
   [
    "jonathan kuminga",
    "threes",
    1.5,
-   0.454013816778733,
+   0.44997988136233946,
    "AU bookies"
   ],
   [
    "ayo dosunmu",
    "threes",
    1.5,
-   0.6265984654731458,
+   0.6225775832520368,
    "AU bookies"
   ],
   [
@@ -5652,7 +6029,7 @@
    "lamelo ball",
    "points",
    21.5,
-   0.49864130434782605,
+   0.5046682457568007,
    "AU bookies"
   ],
   [
@@ -5666,21 +6043,21 @@
    "brandin podziemski",
    "threes",
    2.5,
-   0.439303420231729,
+   0.4389030470142602,
    "AU bookies"
   ],
   [
    "draymond green",
    "assists",
    5.5,
-   0.528,
+   0.5272978723404256,
    "AU bookies"
   ],
   [
    "jonathan kuminga",
    "points",
-   15.5,
-   0.48128342245989303,
+   14.5,
+   0.5133689839572192,
    "AU bookies"
   ],
   [
@@ -5694,14 +6071,14 @@
    "lamelo ball",
    "threes",
    3.5,
-   0.5459459459459459,
+   0.5432432432432432,
    "AU bookies"
   ],
   [
    "lamelo ball",
    "assists",
    7.5,
-   0.47200000000000003,
+   0.4739679144385027,
    "AU bookies"
   ],
   [
@@ -5715,21 +6092,21 @@
    "jaden mcdaniels",
    "points",
    18.5,
-   0.4854111405835544,
+   0.48801388128373424,
    "AU bookies"
   ],
   [
    "ayo dosunmu",
    "points",
    18.5,
-   0.5,
+   0.5006666666666666,
    "AU bookies"
   ],
   [
    "stephen curry",
    "assists",
    3.5,
-   0.5555555555555556,
+   0.554093567251462,
    "AU bookies"
   ],
   [
@@ -5743,7 +6120,7 @@
    "jaden mcdaniels",
    "assists",
    3.5,
-   0.5106951871657753,
+   0.5100392825909306,
    "AU bookies"
   ],
   [
@@ -5757,7 +6134,7 @@
    "jonathan kuminga",
    "rebounds",
    5.5,
-   0.4562334217506631,
+   0.4569526897113104,
    "AU bookies"
   ],
   [
@@ -5771,14 +6148,14 @@
    "jaden mcdaniels",
    "rebounds",
    5.5,
-   0.5333333333333333,
+   0.5306666666666666,
    "AU bookies"
   ],
   [
    "rudy gobert",
    "points",
    10.5,
-   0.51732278985095,
+   0.5153458869040846,
    "AU bookies"
   ],
   [
@@ -5798,43 +6175,43 @@
   [
    "jaylen brown",
    "points",
-   23.5,
-   0.49333333333333335,
+   22.5,
+   0.4866310160427808,
    "AU bookies"
   ],
   [
    "tyrese maxey",
    "points",
-   26.5,
-   0.4866310160427808,
+   25.5,
+   0.4986666666666667,
    "AU bookies"
   ],
   [
    "tyrese maxey",
    "threes",
    2.5,
-   0.43548387096774194,
+   0.4310752688172043,
    "AU bookies"
   ],
   [
    "vj edgecombe",
    "assists",
    4.5,
-   0.528,
+   0.5358832891246684,
    "AU bookies"
   ],
   [
    "tyrese maxey",
    "assists",
    5.5,
-   0.46419098143236076,
+   0.46093146955215925,
    "AU bookies"
   ],
   [
    "dean wade",
    "points",
    5.5,
-   0.49333333333333335,
+   0.49197497765862375,
    "AU bookies"
   ],
   [
@@ -5847,29 +6224,29 @@
   [
    "vj edgecombe",
    "points",
-   14.5,
-   0.5133689839572192,
+   13.5,
+   0.5106951871657753,
    "AU bookies"
   ],
   [
    "tyrese maxey",
    "rebounds",
    3.5,
-   0.5,
+   0.4946524064171123,
    "AU bookies"
   ],
   [
    "cam spencer",
    "assists",
    7.5,
-   0.46555145118733515,
+   0.4687757255936676,
    "AU bookies"
   ],
   [
    "cameron boozer",
    "rebounds",
    5.5,
-   0.5133689839572192,
+   0.5120320855614973,
    "AU bookies"
   ],
   [
@@ -5883,28 +6260,28 @@
    "walker kessler",
    "rebounds",
    11.5,
-   0.5013333333333333,
+   0.4913083778966132,
    "AU bookies"
   ],
   [
    "walker kessler",
    "points",
    12.5,
-   0.49061662198391415,
+   0.49464164432529045,
    "AU bookies"
   ],
   [
    "cam spencer",
    "points",
-   15.5,
-   0.5126490217329303,
+   16.5,
+   0.48,
    "AU bookies"
   ],
   [
    "austin reaves",
    "assists",
    6.5,
-   0.4473684210526316,
+   0.4543508771929825,
    "AU bookies"
   ],
   [
@@ -5918,28 +6295,28 @@
    "kris murray",
    "rebounds",
    3.5,
-   0.4959785522788205,
+   0.4973226094727436,
    "AU bookies"
   ],
   [
    "austin reaves",
    "points",
    27.5,
-   0.4959785522788205,
+   0.4973226094727436,
    "AU bookies"
   ],
   [
    "cedric coward",
    "rebounds",
    7.5,
-   0.4562334217506631,
+   0.45878337754199827,
    "AU bookies"
   ],
   [
    "cedric coward",
    "points",
    18.5,
-   0.4986666666666667,
+   0.49933333333333335,
    "AU bookies"
   ],
   [
@@ -5953,7 +6330,7 @@
    "zach edey",
    "points",
    8.5,
-   0.5,
+   0.49933333333333335,
    "AU bookies"
   ],
   [
@@ -5981,7 +6358,7 @@
    "cameron boozer",
    "assists",
    3.5,
-   0.47593582887700536,
+   0.4779679144385027,
    "AU bookies"
   ],
   [
@@ -6002,7 +6379,7 @@
    "austin reaves",
    "threes",
    2.5,
-   0.4385026737967914,
+   0.4422243098713687,
    "AU bookies"
   ],
   [
@@ -6016,7 +6393,7 @@
    "zach edey",
    "rebounds",
    6.5,
-   0.4866310160427808,
+   0.48998217468805705,
    "AU bookies"
   ],
   [
@@ -6030,7 +6407,7 @@
    "isaiah stewart",
    "rebounds",
    4.5,
-   0.4666666666666667,
+   0.4693333333333334,
    "AU bookies"
   ],
   [
@@ -6044,7 +6421,7 @@
    "obi toppin",
    "rebounds",
    5.5,
-   0.4444444444444444,
+   0.4488888888888889,
    "AU bookies"
   ],
   [
@@ -6149,21 +6526,21 @@
    "quentin grimes",
    "assists",
    4.5,
-   0.4787234042553191,
+   0.4564669652855543,
    "AU bookies"
   ],
   [
    "quentin grimes",
    "points",
-   21.5,
-   0.4656084656084655,
+   20.5,
+   0.49333333333333335,
    "AU bookies"
   ],
   [
    "jake laravia",
    "points",
-   9.5,
-   0.47801418439716314,
+   8.5,
+   0.5066666666666666,
    "AU bookies"
   ],
   [
@@ -6234,6 +6611,258 @@
    "points",
    9.5,
    0.48,
+   "AU bookies"
+  ],
+  [
+   "jarace walker",
+   "points",
+   8.5,
+   0.48930481283422456,
+   "AU bookies"
+  ],
+  [
+   "obi toppin",
+   "points",
+   16.5,
+   0.48930481283422456,
+   "AU bookies"
+  ],
+  [
+   "jarace walker",
+   "rebounds",
+   3.5,
+   0.5657894736842105,
+   "AU bookies"
+  ],
+  [
+   "max strus",
+   "points",
+   10.5,
+   0.48930481283422456,
+   "AU bookies"
+  ],
+  [
+   "aaron gordon",
+   "rebounds",
+   5.5,
+   0.49333333333333335,
+   "AU bookies"
+  ],
+  [
+   "vj edgecombe",
+   "rebounds",
+   5.5,
+   0.5133689839572192,
+   "AU bookies"
+  ],
+  [
+   "jaylen brown",
+   "rebounds",
+   5.5,
+   0.47200000000000003,
+   "AU bookies"
+  ],
+  [
+   "kobe sanders",
+   "points",
+   9.5,
+   0.5013333333333333,
+   "AU bookies"
+  ],
+  [
+   "max strus",
+   "threes",
+   1.5,
+   0.582010582010582,
+   "AU bookies"
+  ],
+  [
+   "keaton wagler",
+   "threes",
+   1.5,
+   0.4768392370572208,
+   "AU bookies"
+  ],
+  [
+   "vj edgecombe",
+   "threes",
+   1.5,
+   0.45945945945945943,
+   "AU bookies"
+  ],
+  [
+   "brook lopez",
+   "threes",
+   1.5,
+   0.5040871934604905,
+   "AU bookies"
+  ],
+  [
+   "keaton wagler",
+   "points",
+   15.5,
+   0.49333333333333335,
+   "AU bookies"
+  ],
+  [
+   "brook lopez",
+   "points",
+   11.5,
+   0.5013333333333333,
+   "AU bookies"
+  ],
+  [
+   "joel embiid",
+   "rebounds",
+   6.5,
+   0.4866310160427808,
+   "AU bookies"
+  ],
+  [
+   "aaron gordon",
+   "points",
+   13.5,
+   0.5133689839572192,
+   "AU bookies"
+  ],
+  [
+   "kobe sanders",
+   "rebounds",
+   2.5,
+   0.5466666666666666,
+   "AU bookies"
+  ],
+  [
+   "jaylen brown",
+   "assists",
+   3.5,
+   0.5526315789473685,
+   "AU bookies"
+  ],
+  [
+   "joel embiid",
+   "assists",
+   3.5,
+   0.5093833780160857,
+   "AU bookies"
+  ],
+  [
+   "keaton wagler",
+   "assists",
+   3.5,
+   0.48,
+   "AU bookies"
+  ],
+  [
+   "aaron gordon",
+   "assists",
+   3.5,
+   0.4444444444444444,
+   "AU bookies"
+  ],
+  [
+   "joel embiid",
+   "points",
+   17.5,
+   0.5106951871657753,
+   "AU bookies"
+  ],
+  [
+   "yanic konan niederhauser",
+   "points",
+   6.5,
+   0.5093833780160857,
+   "AU bookies"
+  ],
+  [
+   "max strus",
+   "rebounds",
+   4.5,
+   0.5240641711229947,
+   "AU bookies"
+  ],
+  [
+   "brook lopez",
+   "rebounds",
+   4.5,
+   0.48128342245989303,
+   "AU bookies"
+  ],
+  [
+   "yanic konan niederhauser",
+   "rebounds",
+   4.5,
+   0.528,
+   "AU bookies"
+  ],
+  [
+   "keaton wagler",
+   "rebounds",
+   4.5,
+   0.4666666666666667,
+   "AU bookies"
+  ],
+  [
+   "dean wade",
+   "rebounds",
+   4.5,
+   0.5133689839572192,
+   "AU bookies"
+  ],
+  [
+   "collin sexton",
+   "points",
+   15.5,
+   0.4959785522788205,
+   "AU bookies"
+  ],
+  [
+   "quentin grimes",
+   "rebounds",
+   3.5,
+   0.49061662198391415,
+   "AU bookies"
+  ],
+  [
+   "jake laravia",
+   "rebounds",
+   4.5,
+   0.526595744680851,
+   "AU bookies"
+  ],
+  [
+   "ziaire williams",
+   "rebounds",
+   2.5,
+   0.5013333333333333,
+   "AU bookies"
+  ],
+  [
+   "matisse thybulle",
+   "rebounds",
+   2.5,
+   0.5133689839572192,
+   "AU bookies"
+  ],
+  [
+   "quentin grimes",
+   "threes",
+   1.5,
+   0.6103896103896104,
+   "AU bookies"
+  ],
+  [
+   "collin sexton",
+   "threes",
+   1.5,
+   0.47425474254742545,
+   "AU bookies"
+  ],
+  [
+   "matisse thybulle",
+   "threes",
+   1.5,
+   0.44594594594594594,
    "AU bookies"
   ]
  ]
