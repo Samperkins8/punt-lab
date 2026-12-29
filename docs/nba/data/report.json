@@ -43,5 +43,11 @@
   "SAME_GAME_OTHER": 0.037,
   "WIN_VS_OPPONENT": -0.2
  },
- "rechecked_at": "2026-12-29T15:22:42.091715+11:00"
+ "rechecked_at": "2026-12-29T15:22:42.091715+11:00",
+ "final_games": [
+  "CLE @ BOS",
+  "GS @ PHX",
+  "MIN @ DEN",
+  "NO @ TOR"
+ ]
 }
