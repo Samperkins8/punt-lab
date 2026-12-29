@@ -33,10 +33,10 @@
   "game": "MIN @ DEN",
   "tip": "2:30pm",
   "start": "2026-12-29T14:30:00+11:00",
-  "favourite": "DEN",
-  "spread": -6.5,
-  "total": 230.5,
-  "fav_win_prob": 0.706,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  }
 ]

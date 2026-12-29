@@ -1,21 +1,22 @@
 {
  "slate_date": "2026-12-29",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on TAB $2.25 (needs $2.44). Note: 3-leg $2+ shares 2 players with 4-leg $3+: the slate is thin; only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
- "injuries": "Jaylon Tyson (Out), Nae'Qwan Tomlin (Out), Rui Hachimura (Out), Trevon Brazile (Out), Spencer Jones (Out), Stephen Curry (Out), Draymond Green (Out), De'Anthony Melton (Out), Al Horford (Out), Moses Moody (Out), Jimmy Butler Iii (Out), Kristaps Porzingis (Out) and others",
+ "headline": " Note: no 3-leg combo pays $2, so it's left out; only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "injuries": "Jaylon Tyson (Out), Nae'Qwan Tomlin (Out), Rui Hachimura (Out), Trevon Brazile (Out), Spencer Jones (Out), Will Richard (Out), Stephen Curry (Out), Draymond Green (Out), De'Anthony Melton (Out), Al Horford (Out), Moses Moody (Out), Jimmy Butler Iii (Out) and others",
  "graded": "",
- "next_run": "Built 2:14pm; re-checked before the first tip",
+ "next_run": "Re-checked 3:22pm: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (1 games, 126 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-29T14:14:56.235070+11:00",
+ "updated_at": "2026-12-29T15:22:42.091715+11:00",
  "inj_snapshot": {
   "jaylon tyson": "Out",
   "nae'qwan tomlin": "Out",
   "rui hachimura": "Out",
   "trevon brazile": "Out",
   "spencer jones": "Out",
+  "will richard": "Out",
   "stephen curry": "Out",
   "draymond green": "Out",
   "de'anthony melton": "Out",
@@ -42,8 +43,5 @@
   "SAME_GAME_OTHER": 0.037,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-30T09:38:00+11:00",
- "final_games": [
-  "NO @ TOR"
- ]
+ "rechecked_at": "2026-12-29T15:22:42.091715+11:00"
 }
