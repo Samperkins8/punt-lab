@@ -1,1 +1,71 @@
-[]
+[
+ {
+  "multi": "4-leg $3+",
+  "rank": 1,
+  "leg_ids": [
+   "jaden_mcdaniels_rebounds4",
+   "nikola_jokic_points20",
+   "derrick_jones_jr_threes1",
+   "jamal_murray_points25"
+  ],
+  "legs_text": "Jaden McDaniels 4+ rebounds; Nikola Jokic 20+ points; Derrick Jones Jr. 1+ threes; Jamal Murray 25+ points",
+  "est_hit": 0.2703,
+  "break_even": 3.7,
+  "priced_legs": "4 of 4",
+  "known_price": 3.24,
+  "fair_multi": 4.07,
+  "est_price": 3.26,
+  "book_prices": {
+   "tab": 3.26,
+   "neds": 3.18
+  },
+  "best_book": "tab",
+  "best_book_price": 3.26,
+  "verdict": "skip",
+  "value": -0.1188
+ },
+ {
+  "multi": "3-leg $2+",
+  "rank": 2,
+  "leg_ids": [
+   "jamal_murray_threes1",
+   "nikola_jokic_points20",
+   "den_win"
+  ],
+  "legs_text": "Jamal Murray 1+ threes; Nikola Jokic 20+ points; Denver Nuggets Denver Nuggets to win",
+  "est_hit": 0.485,
+  "break_even": 2.06,
+  "priced_legs": "2 of 3",
+  "known_price": 1.75,
+  "fair_multi": 2.35,
+  "est_price": 2.01,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
+ },
+ {
+  "multi": "Second pick",
+  "rank": 4,
+  "leg_ids": [
+   "den_win",
+   "jamal_murray_points25"
+  ],
+  "legs_text": "Denver Nuggets Denver Nuggets to win; Jamal Murray 25+ points",
+  "est_hit": 0.4103,
+  "break_even": 2.44,
+  "priced_legs": "2 of 2",
+  "known_price": 2.25,
+  "fair_multi": 2.59,
+  "est_price": 2.25,
+  "book_prices": {
+   "tab": 2.25,
+   "neds": 2.24
+  },
+  "best_book": "tab",
+  "best_book_price": 2.25,
+  "verdict": "skip",
+  "value": -0.0768
+ }
+]
