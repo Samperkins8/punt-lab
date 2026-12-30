@@ -1,15 +1,15 @@
 {
  "slate_date": "2026-12-30",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on TAB $2.18 (needs $2.41). Note: only 5 legs are 80%+ likely at $1.15+, so the long multi is short.",
+ "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.16 (needs $2.23). Note: only 7 legs are 80%+ likely at $1.15+, so the long multi is short.",
  "injuries": "Mouhamed Gueye (Out), Aaron Wiggins (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out), Nolan Traore (Out), Kon Knueppel (Out), Coby White (Out), Jalen Smith (Out), Tobi Lawal (Out), P.J. Washington (Out), Kyrie Irving (Out) and others",
  "graded": "",
- "next_run": "Late check 12:49pm — BKN @ POR, PHI @ SAC: no new outs",
+ "next_run": "Re-checked 1:57pm: 4 multi(s) changed: 4-leg $3+, 3-leg $2+, Long multi 8+, Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (3 games, 110 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-30T12:39:17.068492+11:00",
+ "updated_at": "2026-12-30T13:57:37.071599+11:00",
  "inj_snapshot": {
   "mouhamed gueye": "Out",
   "aaron wiggins": "Out",
@@ -25,14 +25,13 @@
   "kyrie irving": "Out",
   "dereck lively ii": "Out",
   "jett howard": "Out",
-  "tari eason": "Day-To-Day",
+  "tari eason": "Out",
   "tyrese haliburton": "Out",
   "quenton jackson": "Out",
   "ben sheppard": "Out",
   "darius garland": "Out",
   "bradley beal": "Out",
   "jordan miller": "Out",
-  "luka doncic": "Day-To-Day",
   "cameron carr": "Out",
   "kris murray": "Out",
   "quinten post": "Out",
@@ -45,6 +44,7 @@
   "jaime jaquez jr.": "Out",
   "kyle kuzma": "Out",
   "myles turner": "Out",
+  "alex caruso": "Day-To-Day",
   "jaylin williams": "Out",
   "ajay mitchell": "Out",
   "jalen williams": "Out",
@@ -58,8 +58,6 @@
   "noah penda": "Out",
   "izaiyah nelson": "Out",
   "jaylen brown": "Out",
-  "joel embiid": "Day-To-Day",
-  "lebron james": "Day-To-Day",
   "ariel hukporti": "Out",
   "vit krejci": "Out",
   "shaedon sharpe": "Out",
@@ -77,13 +75,13 @@
   "SAME_GAME_OTHER": 0.037,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2026-12-31T09:38:00+11:00",
- "close_fetches": 1,
+ "rechecked_at": "2026-12-30T13:57:37.071599+11:00",
  "late_checked": [
   "BKN @ POR",
   "PHI @ SAC"
  ],
  "late_log": [
   "12:49pm BKN @ POR, PHI @ SAC: no new outs"
- ]
+ ],
+ "close_fetches": 1
 }

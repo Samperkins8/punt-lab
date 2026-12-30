@@ -7,7 +7,7 @@
   "stat": "threes",
   "line": 1,
   "market": "1+ threes",
-  "model_prob": 0.9154,
+  "model_prob": 0.9165,
   "books": null,
   "best_price": null,
   "fair_price": 1.21,
@@ -23,11 +23,11 @@
   "stat": "assists",
   "line": 2,
   "market": "2+ assists",
-  "model_prob": 0.9036,
+  "model_prob": 0.9042,
   "books": null,
   "best_price": null,
   "fair_price": 1.27,
-  "questionable": true,
+  "questionable": false,
   "hits": 17,
   "games": 22
  },
@@ -39,7 +39,7 @@
   "stat": "rebounds",
   "line": 4,
   "market": "4+ rebounds",
-  "model_prob": 0.8986,
+  "model_prob": 0.8985,
   "books": null,
   "best_price": null,
   "fair_price": 1.22,
@@ -71,11 +71,11 @@
   "stat": "assists",
   "line": 4,
   "market": "4+ assists",
-  "model_prob": 0.8623,
+  "model_prob": 0.8628,
   "books": null,
   "best_price": null,
   "fair_price": 1.2,
-  "questionable": true,
+  "questionable": false,
   "hits": 22,
   "games": 24
  },
@@ -87,7 +87,7 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.859,
+  "model_prob": 0.8586,
   "books": null,
   "best_price": null,
   "fair_price": 1.2,
@@ -103,29 +103,13 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.8324,
+  "model_prob": 0.8323,
   "books": {
    "tab": 1.14,
    "neds": 1.16
   },
   "best_price": 1.16,
-  "fair_price": 1.23,
-  "questionable": false,
-  "hits": 27,
-  "games": 30
- },
- {
-  "leg_id": "jabari_smith_jr_threes1",
-  "player": "Jabari Smith Jr.",
-  "team": "HOU",
-  "game": "HOU @ LAL",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.8201,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
+  "fair_price": 1.22,
   "questionable": false,
   "hits": 27,
   "games": 30
@@ -166,6 +150,22 @@
   "games": 32
  },
  {
+  "leg_id": "jabari_smith_jr_threes1",
+  "player": "Jabari Smith Jr.",
+  "team": "HOU",
+  "game": "HOU @ LAL",
+  "stat": "threes",
+  "line": 1,
+  "market": "1+ threes",
+  "model_prob": 0.8152,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 27,
+  "games": 30
+ },
+ {
   "leg_id": "vj_edgecombe_points10",
   "player": "VJ Edgecombe",
   "team": "PHI",
@@ -173,7 +173,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.8128,
+  "model_prob": 0.813,
   "books": {
    "tab": 1.18,
    "neds": 1.18
@@ -192,11 +192,11 @@
   "stat": "rebounds",
   "line": 4,
   "market": "4+ rebounds",
-  "model_prob": 0.8103,
+  "model_prob": 0.8123,
   "books": null,
   "best_price": null,
   "fair_price": 1.28,
-  "questionable": true,
+  "questionable": false,
   "hits": 22,
   "games": 25
  },
@@ -208,7 +208,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.8084,
+  "model_prob": 0.8083,
   "books": {
    "neds": 1.2,
    "tab": 1.16
@@ -234,6 +234,22 @@
   "questionable": false,
   "hits": 24,
   "games": 31
+ },
+ {
+  "leg_id": "quentin_grimes_assists2",
+  "player": "Quentin Grimes",
+  "team": "LAL",
+  "game": "HOU @ LAL",
+  "stat": "assists",
+  "line": 2,
+  "market": "2+ assists",
+  "model_prob": 0.7849,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 21,
+  "games": 30
  },
  {
   "leg_id": "day'ron_sharpe_rebounds6",
@@ -262,28 +278,12 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.783,
+  "model_prob": 0.7803,
   "books": null,
   "best_price": null,
   "fair_price": null,
   "questionable": false,
   "hits": 25,
-  "games": 30
- },
- {
-  "leg_id": "quentin_grimes_assists2",
-  "player": "Quentin Grimes",
-  "team": "LAL",
-  "game": "HOU @ LAL",
-  "stat": "assists",
-  "line": 2,
-  "market": "2+ assists",
-  "model_prob": 0.7828,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 21,
   "games": 30
  },
  {
@@ -294,7 +294,7 @@
   "stat": "points",
   "line": 10,
   "market": "10+ points",
-  "model_prob": 0.776,
+  "model_prob": 0.7753,
   "books": {
    "tab": 1.22,
    "neds": 1.22
@@ -338,6 +338,25 @@
   "games": 32
  },
  {
+  "leg_id": "phi_win",
+  "player": "Philadelphia 76ers",
+  "team": "PHI",
+  "game": "PHI @ SAC",
+  "stat": "win",
+  "line": 1,
+  "market": "Philadelphia 76ers to win",
+  "model_prob": 0.7654,
+  "books": {
+   "tab": 1.3,
+   "neds": 1.28
+  },
+  "best_price": 1.3,
+  "fair_price": 1.31,
+  "questionable": false,
+  "hits": 0,
+  "games": 0
+ },
+ {
   "leg_id": "por_win",
   "player": "Portland Trail Blazers",
   "team": "POR",
@@ -364,14 +383,14 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.7592,
+  "model_prob": 0.7594,
   "books": {
    "tab": 1.22,
    "neds": 1.3
   },
   "best_price": 1.3,
   "fair_price": 1.36,
-  "questionable": true,
+  "questionable": false,
   "hits": 17,
   "games": 24
  },
@@ -427,39 +446,20 @@
   "games": 32
  },
  {
-  "leg_id": "phi_win",
-  "player": "Philadelphia 76ers",
-  "team": "PHI",
-  "game": "PHI @ SAC",
-  "stat": "win",
-  "line": 1,
-  "market": "Philadelphia 76ers to win",
-  "model_prob": 0.7508,
-  "books": {
-   "tab": 1.3,
-   "neds": 1.28
-  },
-  "best_price": 1.3,
-  "fair_price": 1.33,
-  "questionable": false,
-  "hits": 0,
-  "games": 0
- },
- {
-  "leg_id": "tari_eason_threes1",
-  "player": "Tari Eason",
-  "team": "HOU",
+  "leg_id": "quentin_grimes_points10",
+  "player": "Quentin Grimes",
+  "team": "LAL",
   "game": "HOU @ LAL",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7473,
+  "stat": "points",
+  "line": 10,
+  "market": "10+ points",
+  "model_prob": 0.7502,
   "books": null,
   "best_price": null,
   "fair_price": null,
-  "questionable": true,
-  "hits": 20,
-  "games": 31
+  "questionable": false,
+  "hits": 16,
+  "games": 30
  },
  {
   "leg_id": "joel_embiid_rebounds6",
@@ -469,14 +469,14 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.7462,
+  "model_prob": 0.747,
   "books": {
    "neds": 1.2,
    "tab": 1.2
   },
   "best_price": 1.2,
   "fair_price": 1.3,
-  "questionable": true,
+  "questionable": false,
   "hits": 19,
   "games": 22
  },
@@ -488,7 +488,7 @@
   "stat": "rebounds",
   "line": 8,
   "market": "8+ rebounds",
-  "model_prob": 0.7413,
+  "model_prob": 0.7435,
   "books": null,
   "best_price": null,
   "fair_price": 1.29,
@@ -497,20 +497,23 @@
   "games": 31
  },
  {
-  "leg_id": "quentin_grimes_points10",
-  "player": "Quentin Grimes",
-  "team": "LAL",
-  "game": "HOU @ LAL",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.7413,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
+  "leg_id": "vj_edgecombe_rebounds4",
+  "player": "VJ Edgecombe",
+  "team": "PHI",
+  "game": "PHI @ SAC",
+  "stat": "rebounds",
+  "line": 4,
+  "market": "4+ rebounds",
+  "model_prob": 0.7414,
+  "books": {
+   "neds": 1.22,
+   "tab": 1.23
+  },
+  "best_price": 1.23,
+  "fair_price": 1.24,
   "questionable": false,
-  "hits": 16,
-  "games": 30
+  "hits": 24,
+  "games": 31
  },
  {
   "leg_id": "trey_murphy_iii_points15",
@@ -527,25 +530,6 @@
   "questionable": false,
   "hits": 3,
   "games": 7
- },
- {
-  "leg_id": "vj_edgecombe_rebounds4",
-  "player": "VJ Edgecombe",
-  "team": "PHI",
-  "game": "PHI @ SAC",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.741,
-  "books": {
-   "neds": 1.22,
-   "tab": 1.23
-  },
-  "best_price": 1.23,
-  "fair_price": 1.24,
-  "questionable": false,
-  "hits": 24,
-  "games": 31
  },
  {
   "leg_id": "ja_morant_threes1",
@@ -567,20 +551,20 @@
   "games": 16
  },
  {
-  "leg_id": "tari_eason_rebounds4",
-  "player": "Tari Eason",
-  "team": "HOU",
+  "leg_id": "quentin_grimes_threes1",
+  "player": "Quentin Grimes",
+  "team": "LAL",
   "game": "HOU @ LAL",
-  "stat": "rebounds",
-  "line": 4,
-  "market": "4+ rebounds",
-  "model_prob": 0.7309,
+  "stat": "threes",
+  "line": 1,
+  "market": "1+ threes",
+  "model_prob": 0.7321,
   "books": null,
   "best_price": null,
-  "fair_price": 1.37,
-  "questionable": true,
-  "hits": 25,
-  "games": 31
+  "fair_price": null,
+  "questionable": false,
+  "hits": 22,
+  "games": 30
  },
  {
   "leg_id": "damian_lillard_points15",
@@ -599,22 +583,6 @@
   "games": 18
  },
  {
-  "leg_id": "quentin_grimes_threes1",
-  "player": "Quentin Grimes",
-  "team": "LAL",
-  "game": "HOU @ LAL",
-  "stat": "threes",
-  "line": 1,
-  "market": "1+ threes",
-  "model_prob": 0.7287,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 22,
-  "games": 30
- },
- {
   "leg_id": "darius_acuff_jr_points20",
   "player": "Darius Acuff Jr.",
   "team": "SAC",
@@ -622,7 +590,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.7255,
+  "model_prob": 0.7253,
   "books": {
    "tab": 1.35,
    "neds": 1.3
@@ -651,25 +619,6 @@
   "questionable": false,
   "hits": 28,
   "games": 32
- },
- {
-  "leg_id": "de'andre_hunter_points10",
-  "player": "De'Andre Hunter",
-  "team": "SAC",
-  "game": "PHI @ SAC",
-  "stat": "points",
-  "line": 10,
-  "market": "10+ points",
-  "model_prob": 0.719,
-  "books": {
-   "tab": 1.35,
-   "neds": 1.3
-  },
-  "best_price": 1.35,
-  "fair_price": 1.39,
-  "questionable": false,
-  "hits": 18,
-  "games": 28
  },
  {
   "leg_id": "scoot_henderson_threes1",
@@ -707,6 +656,25 @@
   "games": 27
  },
  {
+  "leg_id": "de'andre_hunter_points10",
+  "player": "De'Andre Hunter",
+  "team": "SAC",
+  "game": "PHI @ SAC",
+  "stat": "points",
+  "line": 10,
+  "market": "10+ points",
+  "model_prob": 0.7172,
+  "books": {
+   "tab": 1.35,
+   "neds": 1.3
+  },
+  "best_price": 1.35,
+  "fair_price": 1.38,
+  "questionable": false,
+  "hits": 18,
+  "games": 28
+ },
+ {
   "leg_id": "austin_reaves_points20",
   "player": "Austin Reaves",
   "team": "LAL",
@@ -714,7 +682,7 @@
   "stat": "points",
   "line": 20,
   "market": "20+ points",
-  "model_prob": 0.713,
+  "model_prob": 0.7172,
   "books": {
    "tab": 1.32,
    "neds": 1.28
@@ -745,6 +713,22 @@
   "games": 27
  },
  {
+  "leg_id": "luka_doncic_threes3",
+  "player": "Luka Doncic",
+  "team": "LAL",
+  "game": "HOU @ LAL",
+  "stat": "threes",
+  "line": 3,
+  "market": "3+ threes",
+  "model_prob": 0.7106,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 20,
+  "games": 25
+ },
+ {
   "leg_id": "ja_morant_assists4",
   "player": "Ja Morant",
   "team": "POR",
@@ -759,22 +743,6 @@
   "questionable": false,
   "hits": 12,
   "games": 16
- },
- {
-  "leg_id": "luka_doncic_threes3",
-  "player": "Luka Doncic",
-  "team": "LAL",
-  "game": "HOU @ LAL",
-  "stat": "threes",
-  "line": 3,
-  "market": "3+ threes",
-  "model_prob": 0.7059,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": true,
-  "hits": 20,
-  "games": 25
  },
  {
   "leg_id": "jrue_holiday_points10",
@@ -835,7 +803,7 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.629,
+  "model_prob": 0.6288,
   "books": null,
   "best_price": null,
   "fair_price": 1.65,
@@ -851,7 +819,7 @@
   "stat": "rebounds",
   "line": 8,
   "market": "8+ rebounds",
-  "model_prob": 0.603,
+  "model_prob": 0.6024,
   "books": null,
   "best_price": null,
   "fair_price": 1.57,
@@ -867,7 +835,7 @@
   "stat": "rebounds",
   "line": 10,
   "market": "10+ rebounds",
-  "model_prob": 0.5835,
+  "model_prob": 0.5865,
   "books": null,
   "best_price": null,
   "fair_price": 1.66,
@@ -883,10 +851,10 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.5772,
+  "model_prob": 0.5764,
   "books": null,
   "best_price": null,
-  "fair_price": 1.54,
+  "fair_price": 1.53,
   "questionable": false,
   "hits": 21,
   "games": 26
@@ -911,6 +879,25 @@
   "games": 31
  },
  {
+  "leg_id": "joel_embiid_rebounds8",
+  "player": "Joel Embiid",
+  "team": "PHI",
+  "game": "PHI @ SAC",
+  "stat": "rebounds",
+  "line": 8,
+  "market": "8+ rebounds",
+  "model_prob": 0.5419,
+  "books": {
+   "neds": 1.6,
+   "tab": 1.63
+  },
+  "best_price": 1.63,
+  "fair_price": 1.76,
+  "questionable": false,
+  "hits": 13,
+  "games": 22
+ },
+ {
   "leg_id": "michael_porter_jr_threes3",
   "player": "Michael Porter Jr.",
   "team": "BKN",
@@ -925,6 +912,42 @@
   "questionable": false,
   "hits": 16,
   "games": 22
+ },
+ {
+  "leg_id": "joel_embiid_assists4",
+  "player": "Joel Embiid",
+  "team": "PHI",
+  "game": "PHI @ SAC",
+  "stat": "assists",
+  "line": 4,
+  "market": "4+ assists",
+  "model_prob": 0.5201,
+  "books": {
+   "neds": 1.72
+  },
+  "best_price": 1.72,
+  "fair_price": 1.84,
+  "questionable": false,
+  "hits": 11,
+  "games": 22
+ },
+ {
+  "leg_id": "luka_doncic_rebounds6",
+  "player": "Luka Doncic",
+  "team": "LAL",
+  "game": "HOU @ LAL",
+  "stat": "rebounds",
+  "line": 6,
+  "market": "6+ rebounds",
+  "model_prob": 0.5095,
+  "books": {
+   "neds": 1.77
+  },
+  "best_price": 1.77,
+  "fair_price": 1.89,
+  "questionable": false,
+  "hits": 15,
+  "games": 25
  },
  {
   "leg_id": "michael_porter_jr_points20",
@@ -943,6 +966,57 @@
   "games": 22
  },
  {
+  "leg_id": "luka_doncic_threes4",
+  "player": "Luka Doncic",
+  "team": "LAL",
+  "game": "HOU @ LAL",
+  "stat": "threes",
+  "line": 4,
+  "market": "4+ threes",
+  "model_prob": 0.5055,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 17,
+  "games": 25
+ },
+ {
+  "leg_id": "lebron_james_points20",
+  "player": "LeBron James",
+  "team": "PHI",
+  "game": "PHI @ SAC",
+  "stat": "points",
+  "line": 20,
+  "market": "20+ points",
+  "model_prob": 0.5046,
+  "books": {
+   "neds": 1.95,
+   "tab": 1.9
+  },
+  "best_price": 1.95,
+  "fair_price": 2.04,
+  "questionable": false,
+  "hits": 12,
+  "games": 24
+ },
+ {
+  "leg_id": "lebron_james_assists6",
+  "player": "LeBron James",
+  "team": "PHI",
+  "game": "PHI @ SAC",
+  "stat": "assists",
+  "line": 6,
+  "market": "6+ assists",
+  "model_prob": 0.5041,
+  "books": null,
+  "best_price": null,
+  "fair_price": 1.66,
+  "questionable": false,
+  "hits": 15,
+  "games": 24
+ },
+ {
   "leg_id": "darius_acuff_jr_points25",
   "player": "Darius Acuff Jr.",
   "team": "SAC",
@@ -950,7 +1024,7 @@
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.5025,
+  "model_prob": 0.5,
   "books": {
    "tab": 1.95,
    "neds": 1.9
@@ -988,7 +1062,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.4597,
+  "model_prob": 0.451,
   "books": {
    "neds": 1.92,
    "tab": 1.95
@@ -1000,22 +1074,6 @@
   "games": 29
  },
  {
-  "leg_id": "jabari_smith_jr_points15",
-  "player": "Jabari Smith Jr.",
-  "team": "HOU",
-  "game": "HOU @ LAL",
-  "stat": "points",
-  "line": 15,
-  "market": "15+ points",
-  "model_prob": 0.4454,
-  "books": null,
-  "best_price": null,
-  "fair_price": null,
-  "questionable": false,
-  "hits": 12,
-  "games": 30
- },
- {
   "leg_id": "quentin_grimes_points15",
   "player": "Quentin Grimes",
   "team": "LAL",
@@ -1023,7 +1081,7 @@
   "stat": "points",
   "line": 15,
   "market": "15+ points",
-  "model_prob": 0.4425,
+  "model_prob": 0.4486,
   "books": null,
   "best_price": null,
   "fair_price": null,
@@ -1039,7 +1097,7 @@
   "stat": "points",
   "line": 25,
   "market": "25+ points",
-  "model_prob": 0.4398,
+  "model_prob": 0.4437,
   "books": {
    "neds": 1.87,
    "tab": 1.75
@@ -1049,6 +1107,22 @@
   "questionable": false,
   "hits": 15,
   "games": 26
+ },
+ {
+  "leg_id": "jabari_smith_jr_points15",
+  "player": "Jabari Smith Jr.",
+  "team": "HOU",
+  "game": "HOU @ LAL",
+  "stat": "points",
+  "line": 15,
+  "market": "15+ points",
+  "model_prob": 0.442,
+  "books": null,
+  "best_price": null,
+  "fair_price": null,
+  "questionable": false,
+  "hits": 12,
+  "games": 30
  },
  {
   "leg_id": "trey_murphy_iii_points20",
@@ -1090,7 +1164,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.4191,
+  "model_prob": 0.4156,
   "books": null,
   "best_price": null,
   "fair_price": null,
@@ -1141,7 +1215,7 @@
   "stat": "rebounds",
   "line": 6,
   "market": "6+ rebounds",
-  "model_prob": 0.4058,
+  "model_prob": 0.4066,
   "books": {
    "neds": 1.92,
    "tab": 1.89
@@ -1160,7 +1234,7 @@
   "stat": "threes",
   "line": 2,
   "market": "2+ threes",
-  "model_prob": 0.4016,
+  "model_prob": 0.4052,
   "books": null,
   "best_price": null,
   "fair_price": null,

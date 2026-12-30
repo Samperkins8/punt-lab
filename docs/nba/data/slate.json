@@ -74,9 +74,9 @@
   "tip": "2:00pm",
   "start": "2026-12-30T14:00:00+11:00",
   "favourite": "PHI",
-  "spread": -8.5,
+  "spread": -10.5,
   "total": 227.5,
-  "fav_win_prob": 0.761,
+  "fav_win_prob": 0.809,
   "status": "Analysed"
  },
  {
@@ -84,9 +84,9 @@
   "tip": "2:30pm",
   "start": "2026-12-30T14:30:00+11:00",
   "favourite": "HOU",
-  "spread": -3.5,
-  "total": 224.5,
-  "fav_win_prob": 0.615,
+  "spread": -1.5,
+  "total": 225.5,
+  "fav_win_prob": 0.55,
   "status": "Analysed"
  }
 ]
