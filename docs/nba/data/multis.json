@@ -1,1 +1,91 @@
-[]
+[
+ {
+  "multi": "4-leg $3+",
+  "rank": 1,
+  "leg_ids": [
+   "amen_thompson_rebounds4",
+   "domantas_sabonis_points10",
+   "toumani_camara_points10",
+   "julius_randle_points20"
+  ],
+  "legs_text": "Amen Thompson 4+ rebounds; Domantas Sabonis 10+ points; Toumani Camara 10+ points; Julius Randle 20+ points",
+  "est_hit": 0.344,
+  "break_even": 2.91,
+  "priced_legs": "1 of 4",
+  "known_price": 1.22,
+  "fair_multi": 4.15,
+  "est_price": 3.02,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
+ },
+ {
+  "multi": "3-leg $2+",
+  "rank": 2,
+  "leg_ids": [
+   "fred_vanvleet_threes1",
+   "alperen_sengun_rebounds6",
+   "julius_randle_points20"
+  ],
+  "legs_text": "Fred VanVleet 1+ threes; Alperen Sengun 6+ rebounds; Julius Randle 20+ points",
+  "est_hit": 0.4983,
+  "break_even": 2.01,
+  "priced_legs": "0 of 3",
+  "known_price": null,
+  "fair_multi": 2.63,
+  "est_price": 2.05,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
+ },
+ {
+  "multi": "Long multi 8+",
+  "rank": 3,
+  "leg_ids": [
+   "toumani_camara_threes1",
+   "amen_thompson_assists2",
+   "julius_randle_points15",
+   "vj_edgecombe_points10",
+   "kevin_durant_points15"
+  ],
+  "legs_text": "Toumani Camara 1+ threes; Amen Thompson 2+ assists; Julius Randle 15+ points; VJ Edgecombe 10+ points; Kevin Durant 15+ points",
+  "est_hit": 0.3971,
+  "break_even": 2.52,
+  "priced_legs": "3 of 5",
+  "known_price": 1.63,
+  "fair_multi": 3.0,
+  "est_price": 2.32,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
+ },
+ {
+  "multi": "Second pick",
+  "rank": 4,
+  "leg_ids": [
+   "phi_win",
+   "day'ron_sharpe_rebounds8"
+  ],
+  "legs_text": "Philadelphia 76ers Philadelphia 76ers to win; Day'Ron Sharpe 8+ rebounds",
+  "est_hit": 0.415,
+  "break_even": 2.41,
+  "priced_legs": "2 of 2",
+  "known_price": 2.1,
+  "fair_multi": 2.26,
+  "est_price": 2.18,
+  "book_prices": {
+   "tab": 2.18,
+   "neds": 2.02
+  },
+  "best_book": "tab",
+  "best_book_price": 2.18,
+  "verdict": "skip",
+  "value": -0.0953
+ }
+]
