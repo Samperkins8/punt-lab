@@ -83,5 +83,16 @@
  "late_log": [
   "12:49pm BKN @ POR, PHI @ SAC: no new outs"
  ],
- "close_fetches": 1
+ "close_fetches": 1,
+ "final_games": [
+  "BKN @ POR",
+  "CHI @ ATL",
+  "HOU @ LAL",
+  "LAC @ IND",
+  "MIA @ DAL",
+  "MIL @ OKC",
+  "ORL @ CHA",
+  "PHI @ SAC",
+  "SA @ MEM"
+ ]
 }
