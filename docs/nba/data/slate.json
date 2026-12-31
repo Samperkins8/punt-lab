@@ -1,8 +1,8 @@
 [
  {
-  "game": "CHI @ ATL",
+  "game": "NO @ DET",
   "tip": "11:00am",
-  "start": "2026-12-30T11:00:00+11:00",
+  "start": "2026-12-31T11:00:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -10,9 +10,9 @@
   "status": "Started"
  },
  {
-  "game": "ORL @ CHA",
-  "tip": "11:00am",
-  "start": "2026-12-30T11:00:00+11:00",
+  "game": "WSH @ TOR",
+  "tip": "11:30am",
+  "start": "2026-12-31T11:30:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -20,19 +20,9 @@
   "status": "Started"
  },
  {
-  "game": "LAC @ IND",
-  "tip": "11:00am",
-  "start": "2026-12-30T11:00:00+11:00",
-  "favourite": null,
-  "spread": null,
-  "total": null,
-  "fav_win_prob": null,
-  "status": "Started"
- },
- {
-  "game": "MIA @ DAL",
+  "game": "BOS @ CHI",
   "tip": "12:00pm",
-  "start": "2026-12-30T12:00:00+11:00",
+  "start": "2026-12-31T12:00:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -40,53 +30,33 @@
   "status": "Started"
  },
  {
-  "game": "SA @ MEM",
-  "tip": "12:00pm",
-  "start": "2026-12-30T12:00:00+11:00",
-  "favourite": null,
-  "spread": null,
-  "total": null,
-  "fav_win_prob": null,
-  "status": "Started"
- },
- {
-  "game": "MIL @ OKC",
-  "tip": "12:00pm",
-  "start": "2026-12-30T12:00:00+11:00",
-  "favourite": null,
-  "spread": null,
-  "total": null,
-  "fav_win_prob": null,
-  "status": "Started"
- },
- {
-  "game": "BKN @ POR",
-  "tip": "2:00pm",
-  "start": "2026-12-30T14:00:00+11:00",
-  "favourite": "POR",
-  "spread": -9.5,
-  "total": 223.5,
-  "fav_win_prob": 0.786,
+  "game": "PHI @ PHX",
+  "tip": "1:00pm",
+  "start": "2026-12-31T13:00:00+11:00",
+  "favourite": "PHX",
+  "spread": -3.5,
+  "total": 221.5,
+  "fav_win_prob": 0.615,
   "status": "Analysed"
  },
  {
-  "game": "PHI @ SAC",
-  "tip": "2:00pm",
-  "start": "2026-12-30T14:00:00+11:00",
-  "favourite": "PHI",
-  "spread": -10.5,
-  "total": 227.5,
-  "fav_win_prob": 0.809,
+  "game": "NY @ UTAH",
+  "tip": "1:00pm",
+  "start": "2026-12-31T13:00:00+11:00",
+  "favourite": "NY",
+  "spread": -5.5,
+  "total": 224.5,
+  "fav_win_prob": 0.677,
   "status": "Analysed"
  },
  {
-  "game": "HOU @ LAL",
-  "tip": "2:30pm",
-  "start": "2026-12-30T14:30:00+11:00",
+  "game": "HOU @ GS",
+  "tip": "2:00pm",
+  "start": "2026-12-31T14:00:00+11:00",
   "favourite": "HOU",
-  "spread": -1.5,
-  "total": 225.5,
-  "fav_win_prob": 0.55,
+  "spread": -4.5,
+  "total": 220.5,
+  "fav_win_prob": 0.646,
   "status": "Analysed"
  }
 ]

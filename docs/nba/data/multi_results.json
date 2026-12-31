@@ -3201,5 +3201,41 @@
   "landed": false,
   "verdict": "check",
   "price": 2.05
+ },
+ {
+  "slate_date": "2026-12-30",
+  "multi": "4-leg $3+",
+  "legs": "Joel Embiid 2+ assists; Luka Doncic 4+ rebounds; Toumani Camara 10+ points; Julius Randle 20+ points",
+  "est_hit": 0.3623,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.03
+ },
+ {
+  "slate_date": "2026-12-30",
+  "multi": "3-leg $2+",
+  "legs": "Fred VanVleet 1+ threes; Amen Thompson 4+ rebounds; Julius Randle 20+ points",
+  "est_hit": 0.5214,
+  "landed": true,
+  "verdict": "check",
+  "price": 2.07
+ },
+ {
+  "slate_date": "2026-12-30",
+  "multi": "Long multi 8+",
+  "legs": "Joel Embiid 2+ assists; Toumani Camara 1+ threes; Amen Thompson 2+ assists; Julius Randle 15+ points; VJ Edgecombe 10+ points; Luka Doncic 4+ rebounds; Kevin Durant 15+ points",
+  "est_hit": 0.2984,
+  "landed": false,
+  "verdict": "check",
+  "price": 3.2
+ },
+ {
+  "slate_date": "2026-12-30",
+  "multi": "Second pick",
+  "legs": "Philadelphia 76ers Philadelphia 76ers to win; Portland Trail Blazers Portland Trail Blazers to win; LeBron James 15+ points",
+  "est_hit": 0.4477,
+  "landed": true,
+  "verdict": "skip",
+  "price": 2.16
  }
 ]
