@@ -3,7 +3,7 @@
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 3-leg $2+ on Neds $2.03 (needs $2.36). Note: only 6 legs are 80%+ likely at $1.15+, so the long multi is short.",
  "injuries": "Devin Carter (Out), Jalen Smith (Out), John Collins (Out), Taurean Prince (Out), Cade Cunningham (Out), Gary Payton Ii (Out), De'Anthony Melton (Out), Stephen Curry (Out), Anthony Davis (Out), Jimmy Butler Iii (Out), Fred Vanvleet (Out), Kevin Durant (Out) and others",
  "graded": "Yesterday: 23 of 29 legs landed; 4-leg $3+ missed, 3-leg $2+ landed, Long multi 8+ missed, Second pick landed.",
- "next_run": "Built 12:20pm; re-checked before the first tip",
+ "next_run": "Late check 12:37pm — PHI @ PHX, NY @ UTAH: no new outs; 2 new legs worth a look",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (3 games, 94 credits left)",
@@ -63,5 +63,13 @@
   "SAME_GAME_OTHER": 0.037,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2027-01-01T09:38:00+11:00"
+ "recheck_at": "2027-01-01T09:38:00+11:00",
+ "close_fetches": 1,
+ "late_checked": [
+  "NY @ UTAH",
+  "PHI @ PHX"
+ ],
+ "late_log": [
+  "12:37pm PHI @ PHX, NY @ UTAH: no new outs; 2 new legs worth a look"
+ ]
 }
