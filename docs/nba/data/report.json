@@ -1,15 +1,15 @@
 {
  "slate_date": "2026-12-31",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 3-leg $2+ on Neds $2.03 (needs $2.36). Note: only 6 legs are 80%+ likely at $1.15+, so the long multi is short.",
- "injuries": "Devin Carter (Out), Jalen Smith (Out), John Collins (Out), Taurean Prince (Out), Cade Cunningham (Out), Gary Payton Ii (Out), De'Anthony Melton (Out), Stephen Curry (Out), Anthony Davis (Out), Jimmy Butler Iii (Out), Fred Vanvleet (Out), Kevin Durant (Out) and others",
- "graded": "Yesterday: 23 of 29 legs landed; 4-leg $3+ missed, 3-leg $2+ landed, Long multi 8+ missed, Second pick landed.",
- "next_run": "Late check 12:37pm — PHI @ PHX, NY @ UTAH: no new outs; 2 new legs worth a look",
+ "headline": "Skip today: no multi beats its break-even price by 5%. Closest: Second pick on Neds $2.09 (needs $2.17). Note: 3-leg $2+ shares 2 players with 4-leg $3+: the slate is thin; only 1 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "injuries": "Devin Carter (Out), Jalen Smith (Out), John Collins (Out), Taurean Prince (Out), Cade Cunningham (Out), Stephen Curry (Out), Gary Payton Ii (Out), De'Anthony Melton (Out), Anthony Davis (Out), Jimmy Butler Iii (Out), Tari Eason (Out), Fred Vanvleet (Out) and others",
+ "graded": "",
+ "next_run": "Re-checked 1:59pm: 3 multi(s) changed: 4-leg $3+, 3-leg $2+, Second pick",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (3 games, 94 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2026-12-31T12:20:13.562001+11:00",
+ "updated_at": "2026-12-31T13:59:25.680850+11:00",
  "inj_snapshot": {
   "devin carter": "Out",
   "jalen smith": "Out",
@@ -17,21 +17,19 @@
   "john collins": "Out",
   "taurean prince": "Out",
   "cade cunningham": "Out",
-  "gary payton ii": "Out",
-  "will richard": "Day-To-Day",
-  "de'anthony melton": "Out",
   "stephen curry": "Out",
+  "gary payton ii": "Out",
+  "de'anthony melton": "Out",
   "anthony davis": "Out",
   "jimmy butler iii": "Out",
-  "tari eason": "Day-To-Day",
+  "tari eason": "Out",
   "fred vanvleet": "Out",
-  "alperen sengun": "Day-To-Day",
   "kevin durant": "Out",
   "julian phillips": "Day-To-Day",
   "michael porter jr.": "Out",
   "saddiq bey": "Out",
-  "mohamed diawara": "Out",
   "miles mcbride": "Out",
+  "mohamed diawara": "Out",
   "tyler nickel": "Day-To-Day",
   "joel embiid": "Out",
   "lebron james": "Out",
@@ -63,13 +61,13 @@
   "SAME_GAME_OTHER": 0.037,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2027-01-01T09:38:00+11:00",
- "close_fetches": 1,
+ "rechecked_at": "2026-12-31T13:59:25.680850+11:00",
  "late_checked": [
   "NY @ UTAH",
   "PHI @ PHX"
  ],
  "late_log": [
   "12:37pm PHI @ PHX, NY @ UTAH: no new outs; 2 new legs worth a look"
- ]
+ ],
+ "close_fetches": 1
 }

@@ -3,18 +3,18 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "jabari_smith_jr_rebounds4",
-   "ace_bailey_points10",
-   "brandin_podziemski_threes2",
-   "karl-anthony_towns_rebounds12"
+   "jabari_smith_jr_points10",
+   "yaxel_lendeborg_points15",
+   "amen_thompson_points15",
+   "brandin_podziemski_threes2"
   ],
-  "legs_text": "Jabari Smith Jr. 4+ rebounds; Ace Bailey 10+ points; Brandin Podziemski 2+ threes; Karl-Anthony Towns 12+ rebounds",
-  "est_hit": 0.2458,
-  "break_even": 4.07,
+  "legs_text": "Jabari Smith Jr. 10+ points; Yaxel Lendeborg 15+ points; Amen Thompson 15+ points; Brandin Podziemski 2+ threes",
+  "est_hit": 0.275,
+  "break_even": 3.64,
   "priced_legs": "2 of 4",
-  "known_price": 1.89,
+  "known_price": 1.78,
   "fair_multi": null,
-  "est_price": 3.05,
+  "est_price": 3.04,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
@@ -25,44 +25,17 @@
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "lauri_markkanen_points15",
-   "ace_bailey_points10",
-   "jaylen_brown_threes1"
+   "jabari_smith_jr_rebounds4",
+   "amen_thompson_points15",
+   "hou_win"
   ],
-  "legs_text": "Lauri Markkanen 15+ points; Ace Bailey 10+ points; Jaylen Brown 1+ threes",
-  "est_hit": 0.4231,
-  "break_even": 2.36,
-  "priced_legs": "3 of 3",
-  "known_price": 2.03,
-  "fair_multi": 2.42,
-  "est_price": 2.03,
-  "book_prices": {
-   "neds": 2.03,
-   "tab": 2.02
-  },
-  "best_book": "neds",
-  "best_book_price": 2.03,
-  "verdict": "skip",
-  "value": -0.1411
- },
- {
-  "multi": "Long multi 8+",
-  "rank": 3,
-  "leg_ids": [
-   "brandin_podziemski_threes1",
-   "jalen_brunson_threes1",
-   "landry_shamet_threes1",
-   "ace_bailey_threes1",
-   "vj_edgecombe_points10",
-   "collin_gillespie_assists2"
-  ],
-  "legs_text": "Brandin Podziemski 1+ threes; Jalen Brunson 1+ threes; Landry Shamet 1+ threes; Ace Bailey 1+ threes; VJ Edgecombe 10+ points; Collin Gillespie 2+ assists",
-  "est_hit": 0.3766,
-  "break_even": 2.66,
-  "priced_legs": "1 of 6",
-  "known_price": 1.17,
-  "fair_multi": 3.96,
-  "est_price": 2.67,
+  "legs_text": "Jabari Smith Jr. 4+ rebounds; Amen Thompson 15+ points; Houston Rockets Houston Rockets to win",
+  "est_hit": 0.3896,
+  "break_even": 2.57,
+  "priced_legs": "2 of 3",
+  "known_price": 2.09,
+  "fair_multi": null,
+  "est_price": 2.33,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
@@ -73,22 +46,23 @@
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "jalen_brunson_threes1",
-   "vj_edgecombe_rebounds4",
-   "jalen_green_points10",
-   "lauri_markkanen_points15"
+   "amen_thompson_points15",
+   "hou_win"
   ],
-  "legs_text": "Jalen Brunson 1+ threes; VJ Edgecombe 4+ rebounds; Jalen Green 10+ points; Lauri Markkanen 15+ points",
-  "est_hit": 0.4208,
-  "break_even": 2.38,
-  "priced_legs": "1 of 4",
-  "known_price": 1.25,
-  "fair_multi": null,
-  "est_price": 2.01,
-  "book_prices": null,
-  "best_book": null,
-  "best_book_price": null,
-  "verdict": "check",
-  "value": null
+  "legs_text": "Amen Thompson 15+ points; Houston Rockets Houston Rockets to win",
+  "est_hit": 0.4602,
+  "break_even": 2.17,
+  "priced_legs": "2 of 2",
+  "known_price": 2.09,
+  "fair_multi": 2.19,
+  "est_price": 2.09,
+  "book_prices": {
+   "neds": 2.09,
+   "tab": 2.07
+  },
+  "best_book": "neds",
+  "best_book_price": 2.09,
+  "verdict": "skip",
+  "value": -0.0382
  }
 ]
