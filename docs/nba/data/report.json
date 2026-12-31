@@ -69,5 +69,13 @@
  "late_log": [
   "12:37pm PHI @ PHX, NY @ UTAH: no new outs; 2 new legs worth a look"
  ],
- "close_fetches": 1
+ "close_fetches": 1,
+ "final_games": [
+  "BOS @ CHI",
+  "HOU @ GS",
+  "NO @ DET",
+  "NY @ UTAH",
+  "PHI @ PHX",
+  "WSH @ TOR"
+ ]
 }

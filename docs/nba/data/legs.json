@@ -46,7 +46,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910225",
-  "athlete_id": "4709138"
+  "athlete_id": "4709138",
+  "actual": 6.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 5.8 rebounds tonight, needs 4+. This season 6.2 a game over 31 games; last season 6.9 over 77. Plays a bit worse on the road: 0.5 rebounds fewer predicted. GS gives up more to his position than average (+4%). Expected minutes 29.9 vs his usual 31.5.",
@@ -95,7 +100,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910225",
-  "athlete_id": "4432639"
+  "athlete_id": "4432639",
+  "actual": 2.0,
+  "landed": false,
+  "minutes_played": 38,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 13.8 points tonight, needs 10+. This season 14.9 a game over 31 games; last season 15.8 over 77. Smith averaged 16.8 in the 5 games without VanVleet (14.9 across all 31), so he's predicted 0.9 points more tonight. Plays a bit worse on the road: 0.9 points fewer predicted. Slower game expected (-1% for pace). Expected minutes 29.9 vs his usual 31.5.",
@@ -144,7 +154,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910225",
-  "athlete_id": "4432639"
+  "athlete_id": "4432639",
+  "actual": 28.0,
+  "landed": true,
+  "minutes_played": 38,
+  "expected_minutes": 30,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 1.6 threes tonight, needs 1+. This season 1.7 a game over 33 games. Lendeborg averaged 2.2 in the 9 games without Green (1.7 across all 33), so he's predicted 0.3 threes more tonight. Slower game expected (-1% for pace). Tonight's line is 7 points tougher than his team's usual (underdogs by 5.5), so they're expected to score less (-5%). HOU gives up less to his position than average (-4%). Bookies' line: 1.5.",
@@ -193,7 +208,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910225",
-  "athlete_id": "5175737"
+  "athlete_id": "5175737",
+  "actual": 1.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 18.6 points tonight, needs 15+. This season 18.4 a game over 33 games. Lendeborg averaged 20.8 in the 9 games without Green (18.4 across all 33), so he's predicted 1.5 points more tonight. Plays better at home: 0.8 points more predicted. Slower game expected (-1% for pace). Tonight's line is 7 points tougher than his team's usual (underdogs by 5.5), so they're expected to score less (-3%). HOU gives up less to his position than average (-3%). Bookies' line: 18.5.",
@@ -248,7 +268,12 @@
   "step_up": false,
   "note": "",
   "event_id": "401910225",
-  "athlete_id": "5175737"
+  "athlete_id": "5175737",
+  "actual": 19.0,
+  "landed": true,
+  "minutes_played": 36,
+  "expected_minutes": 32,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 7.5 rebounds tonight, needs 6+. This season 7.0 a game over 31 games; last season 7.8 over 79. Thompson averaged 8.0 in the 5 games without VanVleet (7.0 across all 31), so he's predicted 0.5 rebounds more tonight. GS gives up more to his position than average (+3%). Expected minutes 30.9 vs his usual 32.5. Bookies' line: 7.5.",
@@ -303,7 +328,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910225",
-  "athlete_id": "4684740"
+  "athlete_id": "4684740",
+  "actual": 7.0,
+  "landed": true,
+  "minutes_played": 38,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 17.7 points tonight, needs 15+. This season 16.5 a game over 31 games; last season 18.3 over 79. Thompson averaged 19.0 in the 5 games without VanVleet (16.5 across all 31), so he's predicted 1.2 points more tonight. Plays better on the road: 1.0 points more predicted. Slower game expected (-1% for pace). GS gives up less to his position than average (-5%). Expected minutes 30.9 vs his usual 32.5. Bookies' line: 18.5.",
@@ -358,7 +388,12 @@
   "step_up": false,
   "note": "second night of a back-to-back",
   "event_id": "401910225",
-  "athlete_id": "4684740"
+  "athlete_id": "4684740",
+  "actual": 15.0,
+  "landed": true,
+  "minutes_played": 38,
+  "expected_minutes": 31,
+  "minutes_flag": null
  },
  {
   "why": "Predicted 2.7 threes tonight, needs 2+. This season 2.9 a game over 31 games; last season 1.9 over 84. Plays better at home: 0.4 threes more predicted. Slower game expected (-1% for pace). Tonight's line is 7 points tougher than his team's usual (underdogs by 5.5), so they're expected to score less (-5%). HOU gives up more to his position than average (+10%). Bookies' line: 2.5.",
@@ -407,7 +442,12 @@
   "step_up": true,
   "note": "",
   "event_id": "401910225",
-  "athlete_id": "4709138"
+  "athlete_id": "4709138",
+  "actual": 6.0,
+  "landed": true,
+  "minutes_played": 34,
+  "expected_minutes": 33,
+  "minutes_flag": null
  },
  {
   "why": "Houston Rockets are 5.5-point favourites. The bookies' head-to-head prices (margin removed) and the betting line together make that about a 64% chance to win, fair price $1.57. Pays $1.56 at TAB.",
@@ -462,6 +502,8 @@
   "step_up": false,
   "note": "5.5-point favourite",
   "event_id": "401910225",
-  "athlete_id": null
+  "athlete_id": null,
+  "actual": 0,
+  "landed": false
  }
 ]
