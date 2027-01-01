@@ -84,5 +84,16 @@
   "SAME_GAME_OTHER": 0.037,
   "WIN_VS_OPPONENT": -0.2
  },
- "rechecked_at": "2027-01-01T14:08:31.088293+11:00"
+ "rechecked_at": "2027-01-01T14:08:31.088293+11:00",
+ "final_games": [
+  "BKN @ SAC",
+  "DEN @ MIN",
+  "LAC @ CLE",
+  "LAL @ NO",
+  "MIA @ OKC",
+  "MIL @ ATL",
+  "NY @ PHX",
+  "ORL @ IND",
+  "SA @ CHA"
+ ]
 }
