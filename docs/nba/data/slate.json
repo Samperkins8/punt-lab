@@ -83,10 +83,10 @@
   "game": "NY @ PHX",
   "tip": "1:00pm",
   "start": "2027-01-01T13:00:00+11:00",
-  "favourite": "NY",
-  "spread": -1.5,
-  "total": 214.5,
-  "fav_win_prob": 0.55,
-  "status": "Analysed"
+  "favourite": null,
+  "spread": null,
+  "total": null,
+  "fav_win_prob": null,
+  "status": "Started"
  }
 ]

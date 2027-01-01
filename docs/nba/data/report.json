@@ -1,15 +1,15 @@
 {
  "slate_date": "2027-01-01",
- "headline": "3-leg $2+: Karl-Anthony Towns 15+ points; Jalen Green 10+ points; Jalen Brunson 25+ points — about 34% to land, est. price $2.40. No app prices every leg yet: worth it at $2.94+. Note: no 4-leg combo reaches $3.00, so 4-leg $3+ shows the longest-priced one; 3-leg $2+ shares 3 players with 4-leg $3+: the slate is thin; only 1 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "headline": " Note: no 3-leg combo pays $2, so it's left out; only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Mouhamed Gueye (Out), Aaron Wiggins (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out), Nolan Traore (Out), Kon Knueppel (Out), Coby White (Out), Jaylon Tyson (Out), Nae'Qwan Tomlin (Out), Rui Hachimura (Out), Derrick Jones Jr. (Out) and others",
- "graded": "Yesterday: 7 of 9 legs landed; 4-leg $3+ landed, 3-leg $2+ missed, Second pick missed.",
- "next_run": "Built 12:40pm; re-checked before the first tip",
+ "graded": "",
+ "next_run": "Re-checked 2:08pm: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (1 games, 492 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2027-01-01T12:40:45.097849+11:00",
+ "updated_at": "2027-01-01T14:08:31.088293+11:00",
  "inj_snapshot": {
   "jock landale": "Day-To-Day",
   "mouhamed gueye": "Out",
@@ -84,13 +84,5 @@
   "SAME_GAME_OTHER": 0.037,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2027-01-02T09:38:00+11:00",
- "final_games": [
-  "BKN @ SAC",
-  "DEN @ MIN",
-  "LAC @ CLE",
-  "MIL @ ATL",
-  "ORL @ IND",
-  "SA @ CHA"
- ]
+ "rechecked_at": "2027-01-01T14:08:31.088293+11:00"
 }
