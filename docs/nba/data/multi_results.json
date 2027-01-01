@@ -3237,5 +3237,32 @@
   "landed": true,
   "verdict": "skip",
   "price": 2.16
+ },
+ {
+  "slate_date": "2026-12-31",
+  "multi": "4-leg $3+",
+  "legs": "Jabari Smith Jr. 10+ points; Yaxel Lendeborg 15+ points; Amen Thompson 15+ points; Brandin Podziemski 2+ threes",
+  "est_hit": 0.275,
+  "landed": true,
+  "verdict": "check",
+  "price": 3.04
+ },
+ {
+  "slate_date": "2026-12-31",
+  "multi": "3-leg $2+",
+  "legs": "Jabari Smith Jr. 4+ rebounds; Amen Thompson 15+ points; Houston Rockets Houston Rockets to win",
+  "est_hit": 0.3896,
+  "landed": false,
+  "verdict": "check",
+  "price": 2.33
+ },
+ {
+  "slate_date": "2026-12-31",
+  "multi": "Second pick",
+  "legs": "Amen Thompson 15+ points; Houston Rockets Houston Rockets to win",
+  "est_hit": 0.4602,
+  "landed": false,
+  "verdict": "skip",
+  "price": 2.09
  }
 ]

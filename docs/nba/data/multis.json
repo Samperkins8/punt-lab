@@ -3,69 +3,63 @@
   "multi": "4-leg $3+",
   "rank": 1,
   "leg_ids": [
-   "jabari_smith_jr_points10",
-   "yaxel_lendeborg_points15",
-   "amen_thompson_points15",
-   "brandin_podziemski_threes2"
+   "karl-anthony_towns_points15",
+   "jalen_green_points10",
+   "josh_hart_threes1",
+   "jalen_brunson_points25"
   ],
-  "legs_text": "Jabari Smith Jr. 10+ points; Yaxel Lendeborg 15+ points; Amen Thompson 15+ points; Brandin Podziemski 2+ threes",
-  "est_hit": 0.275,
-  "break_even": 3.64,
-  "priced_legs": "2 of 4",
-  "known_price": 1.78,
+  "legs_text": "Karl-Anthony Towns 15+ points; Jalen Green 10+ points; Josh Hart 1+ threes; Jalen Brunson 25+ points",
+  "est_hit": 0.2552,
+  "break_even": 3.92,
+  "priced_legs": "3 of 4",
+  "known_price": 2.38,
   "fair_multi": null,
-  "est_price": 3.04,
+  "est_price": 2.97,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": true
+  "value": null
  },
  {
   "multi": "3-leg $2+",
   "rank": 2,
   "leg_ids": [
-   "jabari_smith_jr_rebounds4",
-   "amen_thompson_points15",
-   "hou_win"
+   "karl-anthony_towns_points15",
+   "jalen_green_points10",
+   "jalen_brunson_points25"
   ],
-  "legs_text": "Jabari Smith Jr. 4+ rebounds; Amen Thompson 15+ points; Houston Rockets Houston Rockets to win",
-  "est_hit": 0.3896,
-  "break_even": 2.57,
+  "legs_text": "Karl-Anthony Towns 15+ points; Jalen Green 10+ points; Jalen Brunson 25+ points",
+  "est_hit": 0.3407,
+  "break_even": 2.94,
   "priced_legs": "2 of 3",
-  "known_price": 2.09,
+  "known_price": 1.92,
   "fair_multi": null,
-  "est_price": 2.33,
+  "est_price": 2.4,
   "book_prices": null,
   "best_book": null,
   "best_book_price": null,
   "verdict": "check",
-  "value": null,
-  "landed": false
+  "value": null
  },
  {
   "multi": "Second pick",
   "rank": 4,
   "leg_ids": [
-   "amen_thompson_points15",
-   "hou_win"
+   "jalen_green_threes1",
+   "jalen_brunson_points25"
   ],
-  "legs_text": "Amen Thompson 15+ points; Houston Rockets Houston Rockets to win",
-  "est_hit": 0.4602,
-  "break_even": 2.17,
-  "priced_legs": "2 of 2",
-  "known_price": 2.09,
-  "fair_multi": 2.19,
-  "est_price": 2.09,
-  "book_prices": {
-   "neds": 2.09,
-   "tab": 2.07
-  },
-  "best_book": "neds",
-  "best_book_price": 2.09,
-  "verdict": "skip",
-  "value": -0.0382,
-  "landed": false
+  "legs_text": "Jalen Green 1+ threes; Jalen Brunson 25+ points",
+  "est_hit": 0.4156,
+  "break_even": 2.41,
+  "priced_legs": "1 of 2",
+  "known_price": 1.6,
+  "fair_multi": null,
+  "est_price": 2.02,
+  "book_prices": null,
+  "best_book": null,
+  "best_book_price": null,
+  "verdict": "check",
+  "value": null
  }
 ]
