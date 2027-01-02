@@ -3,7 +3,7 @@
  "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 3-leg $2+ on TAB $2.05 (needs $2.41). Note: only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Devin Carter (Out), Mitchell Robinson (Out), Jayson Tatum (Out), Caleb Martin (Out), Daniel Gafford (Out), Cooper Flagg (Out), Tobi Lawal (Out), Kyrie Irving (Out), Dereck Lively Ii (Out), P.J. Washington (Out), Jett Howard (Out), John Collins (Out) and others",
  "graded": "",
- "next_run": "Built 12:42pm; re-checked before the first tip",
+ "next_run": "Late check 12:55pm — BOS @ UTAH: no new outs",
  "sources": {
   "stats": "ESPN",
   "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (1 games, 484 credits left)",
@@ -77,5 +77,15 @@
   "SAME_GAME_OTHER": 0.037,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2027-01-03T09:38:00+11:00"
+ "recheck_at": "2027-01-03T09:38:00+11:00",
+ "final_games": [
+  "SA @ WSH"
+ ],
+ "close_fetches": 1,
+ "late_checked": [
+  "BOS @ UTAH"
+ ],
+ "late_log": [
+  "12:55pm BOS @ UTAH: no new outs"
+ ]
 }

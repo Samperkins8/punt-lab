@@ -21,7 +21,8 @@
   "best_book": "tab",
   "best_book_price": 2.05,
   "verdict": "skip",
-  "value": -0.1501
+  "value": -0.1501,
+  "landed": null
  },
  {
   "multi": "Second pick",
@@ -45,6 +46,7 @@
   "best_book": "tab",
   "best_book_price": 2.05,
   "verdict": "skip",
-  "value": -0.1501
+  "value": -0.1501,
+  "landed": null
  }
 ]
