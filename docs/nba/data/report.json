@@ -1,15 +1,15 @@
 {
  "slate_date": "2027-01-02",
- "headline": "Skip today: no multi beats its break-even price by 5%. Closest: 3-leg $2+ on TAB $2.05 (needs $2.41). Note: only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
+ "headline": " Note: no 3-leg combo pays $2, so it's left out; only 0 legs are 80%+ likely at $1.15+, not enough for a long multi.",
  "injuries": "Devin Carter (Out), Mitchell Robinson (Out), Jayson Tatum (Out), Caleb Martin (Out), Daniel Gafford (Out), Cooper Flagg (Out), Tobi Lawal (Out), Kyrie Irving (Out), Dereck Lively Ii (Out), P.J. Washington (Out), Jett Howard (Out), John Collins (Out) and others",
  "graded": "",
- "next_run": "Late check 12:55pm — BOS @ UTAH: no new outs",
+ "next_run": "Re-checked 1:52pm: no changes",
  "sources": {
   "stats": "ESPN",
-  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API (1 games, 484 credits left)",
+  "odds": "OddsPapi (PointsBet, Neds, Unibet) + The Odds API",
   "injury_reading": "Claude"
  },
- "updated_at": "2027-01-02T12:42:25.298417+11:00",
+ "updated_at": "2027-01-02T13:52:57.593403+11:00",
  "inj_snapshot": {
   "devin carter": "Out",
   "mitchell robinson": "Out",
@@ -22,12 +22,14 @@
   "dereck lively ii": "Out",
   "p.j. washington": "Out",
   "jett howard": "Out",
+  "paul reed": "Day-To-Day",
   "ugonna onyenso": "Day-To-Day",
   "john collins": "Out",
   "taurean prince": "Out",
   "cade cunningham": "Out",
   "marcus smart": "Out",
   "julian phillips": "Day-To-Day",
+  "jalen pickett": "Day-To-Day",
   "baba miller": "Out",
   "darius garland": "Out",
   "bradley beal": "Out",
@@ -62,7 +64,7 @@
   "chucky hepburn": "Day-To-Day",
   "harrison ingram": "Day-To-Day",
   "darryn peterson": "Out",
-  "will riley": "Out",
+  "will riley": "Day-To-Day",
   "draymond green": "Out",
   "tristan vukcevic": "Out",
   "kristaps porzingis": "Out",
@@ -77,15 +79,12 @@
   "SAME_GAME_OTHER": 0.037,
   "WIN_VS_OPPONENT": -0.2
  },
- "recheck_at": "2027-01-03T09:38:00+11:00",
- "final_games": [
-  "SA @ WSH"
- ],
- "close_fetches": 1,
+ "rechecked_at": "2027-01-02T13:52:57.593403+11:00",
  "late_checked": [
   "BOS @ UTAH"
  ],
  "late_log": [
   "12:55pm BOS @ UTAH: no new outs"
- ]
+ ],
+ "close_fetches": 1
 }
