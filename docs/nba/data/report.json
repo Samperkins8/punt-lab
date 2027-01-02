@@ -86,5 +86,13 @@
  "late_log": [
   "12:55pm BOS @ UTAH: no new outs"
  ],
- "close_fetches": 1
+ "close_fetches": 1,
+ "final_games": [
+  "BOS @ UTAH",
+  "DAL @ HOU",
+  "LAC @ TOR",
+  "ORL @ DET",
+  "PHI @ MIL",
+  "SA @ WSH"
+ ]
 }
