@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "multi": "3-leg $2+",
+  "rank": 2,
+  "leg_ids": [
+   "lauri_markkanen_points15",
+   "payton_pritchard_assists4",
+   "keyonte_george_points15"
+  ],
+  "legs_text": "Lauri Markkanen 15+ points; Payton Pritchard 4+ assists; Keyonte George 15+ points",
+  "est_hit": 0.4146,
+  "break_even": 2.41,
+  "priced_legs": "3 of 3",
+  "known_price": 2.04,
+  "fair_multi": 2.33,
+  "est_price": 2.05,
+  "book_prices": {
+   "tab": 2.05,
+   "neds": 2.03
+  },
+  "best_book": "tab",
+  "best_book_price": 2.05,
+  "verdict": "skip",
+  "value": -0.1501
+ },
+ {
+  "multi": "Second pick",
+  "rank": 4,
+  "leg_ids": [
+   "lauri_markkanen_points15",
+   "payton_pritchard_assists4",
+   "keyonte_george_points15"
+  ],
+  "legs_text": "Lauri Markkanen 15+ points; Payton Pritchard 4+ assists; Keyonte George 15+ points",
+  "est_hit": 0.4146,
+  "break_even": 2.41,
+  "priced_legs": "3 of 3",
+  "known_price": 2.04,
+  "fair_multi": 2.33,
+  "est_price": 2.05,
+  "book_prices": {
+   "tab": 2.05,
+   "neds": 2.03
+  },
+  "best_book": "tab",
+  "best_book_price": 2.05,
+  "verdict": "skip",
+  "value": -0.1501
+ }
+]

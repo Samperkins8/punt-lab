@@ -1,1 +1,116 @@
-[]
+[
+ {
+  "leg_id": "lauri_markkanen_points15",
+  "player": "Lauri Markkanen",
+  "team": "UTAH",
+  "game": "BOS @ UTAH",
+  "stat": "points",
+  "line": 15,
+  "market": "15+ points",
+  "model_prob": 0.7577,
+  "books": {
+   "neds": 1.26,
+   "tab": 1.26
+  },
+  "best_price": 1.26,
+  "fair_price": 1.36,
+  "questionable": false,
+  "hits": 13,
+  "games": 18
+ },
+ {
+  "leg_id": "bos_win",
+  "player": "Boston Celtics",
+  "team": "BOS",
+  "game": "BOS @ UTAH",
+  "stat": "win",
+  "line": 1,
+  "market": "Boston Celtics to win",
+  "model_prob": 0.7463,
+  "books": {
+   "tab": 1.26,
+   "neds": 1.3
+  },
+  "best_price": 1.3,
+  "fair_price": 1.34,
+  "questionable": false,
+  "hits": 0,
+  "games": 0
+ },
+ {
+  "leg_id": "payton_pritchard_assists4",
+  "player": "Payton Pritchard",
+  "team": "BOS",
+  "game": "BOS @ UTAH",
+  "stat": "assists",
+  "line": 4,
+  "market": "4+ assists",
+  "model_prob": 0.7434,
+  "books": {
+   "tab": 1.18,
+   "neds": 1.22
+  },
+  "best_price": 1.22,
+  "fair_price": 1.22,
+  "questionable": false,
+  "hits": 20,
+  "games": 31
+ },
+ {
+  "leg_id": "keyonte_george_points15",
+  "player": "Keyonte George",
+  "team": "UTAH",
+  "game": "BOS @ UTAH",
+  "stat": "points",
+  "line": 15,
+  "market": "15+ points",
+  "model_prob": 0.7101,
+  "books": {
+   "neds": 1.32,
+   "tab": 1.38
+  },
+  "best_price": 1.38,
+  "fair_price": 1.41,
+  "questionable": false,
+  "hits": 25,
+  "games": 33
+ },
+ {
+  "leg_id": "lauri_markkanen_points20",
+  "player": "Lauri Markkanen",
+  "team": "UTAH",
+  "game": "BOS @ UTAH",
+  "stat": "points",
+  "line": 20,
+  "market": "20+ points",
+  "model_prob": 0.4983,
+  "books": {
+   "neds": 1.88,
+   "tab": 1.88
+  },
+  "best_price": 1.88,
+  "fair_price": 2.01,
+  "questionable": false,
+  "hits": 9,
+  "games": 18
+ },
+ {
+  "leg_id": "keyonte_george_points20",
+  "player": "Keyonte George",
+  "team": "UTAH",
+  "game": "BOS @ UTAH",
+  "stat": "points",
+  "line": 20,
+  "market": "20+ points",
+  "model_prob": 0.4295,
+  "books": {
+   "tab": 2.1,
+   "neds": 1.98
+  },
+  "best_price": 2.1,
+  "fair_price": 2.22,
+  "questionable": false,
+  "hits": 15,
+  "games": 33
+ }
+]

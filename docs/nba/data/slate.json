@@ -1,8 +1,8 @@
 [
  {
-  "game": "SA @ CHA",
-  "tip": "5:00am",
-  "start": "2027-01-01T05:00:00+11:00",
+  "game": "SA @ WSH",
+  "tip": "9:00am",
+  "start": "2027-01-02T09:00:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -10,9 +10,9 @@
   "status": "Started"
  },
  {
-  "game": "MIL @ ATL",
-  "tip": "7:00am",
-  "start": "2027-01-01T07:00:00+11:00",
+  "game": "ORL @ DET",
+  "tip": "11:30am",
+  "start": "2027-01-02T11:30:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -20,9 +20,9 @@
   "status": "Started"
  },
  {
-  "game": "LAC @ CLE",
-  "tip": "7:00am",
-  "start": "2027-01-01T07:00:00+11:00",
+  "game": "LAC @ TOR",
+  "tip": "11:30am",
+  "start": "2027-01-02T11:30:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -30,39 +30,9 @@
   "status": "Started"
  },
  {
-  "game": "ORL @ IND",
-  "tip": "7:00am",
-  "start": "2027-01-01T07:00:00+11:00",
-  "favourite": null,
-  "spread": null,
-  "total": null,
-  "fav_win_prob": null,
-  "status": "Started"
- },
- {
-  "game": "DEN @ MIN",
-  "tip": "8:00am",
-  "start": "2027-01-01T08:00:00+11:00",
-  "favourite": null,
-  "spread": null,
-  "total": null,
-  "fav_win_prob": null,
-  "status": "Started"
- },
- {
-  "game": "BKN @ SAC",
-  "tip": "10:00am",
-  "start": "2027-01-01T10:00:00+11:00",
-  "favourite": null,
-  "spread": null,
-  "total": null,
-  "fav_win_prob": null,
-  "status": "Started"
- },
- {
-  "game": "LAL @ NO",
+  "game": "PHI @ MIL",
   "tip": "12:00pm",
-  "start": "2027-01-01T12:00:00+11:00",
+  "start": "2027-01-02T12:00:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -70,9 +40,9 @@
   "status": "Started"
  },
  {
-  "game": "MIA @ OKC",
-  "tip": "12:00pm",
-  "start": "2027-01-01T12:00:00+11:00",
+  "game": "DAL @ HOU",
+  "tip": "12:30pm",
+  "start": "2027-01-02T12:30:00+11:00",
   "favourite": null,
   "spread": null,
   "total": null,
@@ -80,13 +50,13 @@
   "status": "Started"
  },
  {
-  "game": "NY @ PHX",
-  "tip": "1:00pm",
-  "start": "2027-01-01T13:00:00+11:00",
-  "favourite": null,
-  "spread": null,
-  "total": null,
-  "fav_win_prob": null,
-  "status": "Started"
+  "game": "BOS @ UTAH",
+  "tip": "1:30pm",
+  "start": "2027-01-02T13:30:00+11:00",
+  "favourite": "BOS",
+  "spread": -8.5,
+  "total": 224.5,
+  "fav_win_prob": 0.761,
+  "status": "Analysed"
  }
 ]
